@@ -1,0 +1,467 @@
+[
+ {
+  "role": "user",
+  "text": "[RESEARCH GOAL] Research popular and effective ethical hacking and penetration testing tools, including network scanning, vulnerability assessment, password cracking, and pentesting software, with descriptions and authentic download links, formatted for WhatsApp.\n[THE PLAN]\n  1. What are the standard network scanning and packet analysis tools and their official download sources?  (done)\n  2. What are the primary vulnerability assessment tools and their official download sources?  (done)\n  3. What are the most popular password auditing and cracking tools and their official download sources?  (done)\n  4. What are the essential penetration testing and web application assessment frameworks and their official download links?\n\n[NOW: QUESTION 4] What are the essential penetration testing and web application assessment frameworks and their official download links?\nSuggested searches: metasploit framework official download rapid7; burp suite portswigger official download link; owasp zap official download website; sqlmap official website github\nTime for this question: about 1.9 minutes, 30 rounds."
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_5634323197922556392",
+    "name": "search_web",
+    "args": {
+     "query": "metasploit framework official download rapid7"
+    },
+    "sig": "EqQBCqEBAVjVB3ur2aeciXEB4PHDJ7NhgMkDGBgBpv2rhb8f6yelqWwAnrupwAcMZVOVoO+qMLS3B0stVjUDmWRms783pkQA2+nrbl10tCBqT9hzAAGg/+xzrruPXtJo7bKVSsCb07FQW+NhDotiBnO9LbiuMtyZcNsHzwZelawl33bMzP6bM84ztlMDpkMtIPG8sD8fYic68xNZic1H5/OozKsgEjU="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_5634323197922556392",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: metasploit framework official download rapid7\n1. Metasploit Download: Most Used Pen Testing Tool - Rapid7\n   https://www.rapid7.com/products/metasploit/download/\n   Test your organization's defenses with a free download of Metasploit, the world's most used pen testing tool.Attackers are constantly creating new exploits and attack methods—Rapid7's penetration testing tool, Metasploit, lets you use their own weapons against them.\n2. Download Metasploit: World's Most Used Penetration Testing Tool\n   https://www.metasploit.com/download\n   Download Metasploit to safely simulate attacks on your network and uncover weaknesses.Virtual machines full of intentional security vulnerabilities. Exploit at will! Metasploitable is essentially a penetration testing lab in a box created by the Rapid7 Metasploit team.\n3. GitHub - rapid7/metasploit-framework: Metasploit Framework\n   https://github.com/rapid7/metasploit-framework\n   Contribute to rapid7/metasploit-framework development by creating an account on GitHub.We recommend installation with the official Metasploit installers on Linux or macOS. Metasploit is also pre-installed with Kali. For a manual setup, consult the Dev Environment Setup guide.\n4. How To Install Metasploit Framework On Windows - YouTube\n   https://www.youtube.com/watch?v=qgfyv9U0h1E\n   How to install metasploit-framework in windows10 2022| mestasploit complete tutorialTech ShadowZone1.7K views • 4 years agoLivePlaylist ()Mix (50+).\n5. Metasploitable - Browse /Metasploitable2 at SourceForge.net\n   https://sourceforge.net/projects/metasploitable/files/Metasploitable2/\n   Download Latest Version metasploitable-linux-2.0.0.zip (865.1 MB).Never expose this VM to an untrusted network (use NAT or Host-only mode if you have any questions what that means). To contact the developers, please send email to msfdev@metasploit.com.\n6. Install Metasploit In Android using Termux (without Root)\n   https://www.learntermux.tech/2020/01/how-to-download-metasploit-in-android-using-Termux-without-Root-2020.html\n   Now, download the Metasploit script using the following command: curl -LO raw.githubusercontent.com/Hax4us/Metasploit_termux/master/metasploit.sh.\n7. An introduction to the main components of the Metasploit Framework.\n   https://tryhackme.com/room/metasploitintro\n   Metasploit has two main versions: Metasploit Pro: The commercial version that facilitates the automation and management of tasks. This version has a graphical user interface (GUI). Metasploit Framework: The open-source version that works from the command line.\n8. How to Install and use Metasploit on Ubuntu 20.04 - Eldernode Blog\n   https://blog.eldernode.com/install-and-use-metasploit-on-ubuntu/\n   Metasploit is a very powerful framework with many features. This tool was created as a result of the efforts of the Rapid7 community. With Metasploit, you can perform pre-identified attacks such as password-free victim logging, webcam hacking, web server hacking, email server hacking...\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_13676463167115704834",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://www.rapid7.com/products/metasploit/download/"
+    },
+    "sig": "EqQBCqEBAVjVB3uuEAFdyO5osuax0Z/hmYbkTWlbogAl+nWlR+DQt5jVJgYTK3IKW9Z8R781mSELFhvTNXWVsxkXAaFgOcIdw1xlu7fkLldOp/7YY+3yDPUsWeoFAy0fcd62tBqHSbQl7pWpHoui/OLSthB277jlvcveem0vENTnLbs1FZ2cKSr4GbhE5XRp7hwoNQd4kgP/dhaO9ufftFS/e9um8hM="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_13676463167115704834",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://www.rapid7.com/products/metasploit/download/\nTITLE: Metasploit Download: Most Used Pen Testing Tool - Rapid7\n\nmetasploit\n\n## Free Penetration Testing Tool\nTest your defenses with the world's leading penetration testing tool.\nAttackers are constantly creating new exploits and attack methods—Rapid7's penetration testing tool, Metasploit, lets you use their own weapons against them. Tables? Turned. Utilizing an ever-growing database of exploits maintained by the security community, Metasploit helps you safely simulate real-world attacks on your network to train your team to spot and stop the real thing. See for yourself: Get a free trial of our penetration testing tool below.\nrecommended\n\n## Metasploit Pro\nFor penetration testers and other security professionals.\nBasic\n\n## Metasploit Framework\nFor developers and security researches.\nrecommended\n\n## Metasploit Pro\nFor penetration testers and other security professionals.\nBasic\n\n## Metasploit Framework\nFor developers and security researches.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_15661112822965867409",
+    "name": "record_finding",
+    "args": {
+     "quote": "Metasploit Framework: For developers and security researches. ... GitHub - rapid7/metasploit-framework: Metasploit Framework https://github.com/rapid7/metasploit-framework",
+     "stance": "supports",
+     "source_title": "Metasploit Download: Most Used Pen Testing Tool - Rapid7",
+     "claim": "Metasploit is a popular penetration testing framework provided by Rapid7, available in both a commercial version (Metasploit Pro) and an open-source/developer version (Metasploit Framework), downloadable from Rapid7 and GitHub.",
+     "source_url": "https://www.rapid7.com/products/metasploit/download/"
+    },
+    "sig": "EqQBCqEBAVjVB3v6qU8xjBSiGCxQwE7dLxBzoRmvM9CdPUdCgoIe2LZbzbM6iqgrb08hA3kaGOMJ3e2HKaEdbfCkg7smjeKRdsyA9bz6GEp2Mx1qL6hgcO89nZFKxcI9JwZdIzGizbZHwc31n88AIcgCfwWe6ygXDAUI9aBOIyMQ6vjtmfymWsPYPO4AnEQ3KpHwTVtOsRNEVOZiqZp48iKaHGrYS+0="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_15661112822965867409",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=9 quote_check=missing -- That quote is not on the page. Copy the exact words from the page, or this finding counts as unverified."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_2765915979849161424",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://github.com/rapid7/metasploit-framework"
+    },
+    "sig": "EqQBCqEBAVjVB3sOH6RqTq5TRzpgkdmmh4FoD5Xud9eNpQQ/jX933NrrtLGqR8aD4tS/bTcB3NGe2bkYsd1+sSI800df33hShq5lNsqicledr9KrQis6EVr4cuCAIegsUdnxJT9ikZewKgDAOfyM4fjn1crqrFjXtyngtT8V07f2OxgfHAaWrkHGT1AvOWsVA7yl2byb21wgy6GnShvxQyYWxCCs/oQ="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_2765915979849161424",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://github.com/rapid7/metasploit-framework\nTITLE: GitHub - rapid7/metasploit-framework: Metasploit Framework · GitHub\n\n## Metasploit Framework\nThe Metasploit Framework is an open-source tool released under a BSD-style license. For detailed licensing information, refer to the COPYING file.\n\n## Latest Version\nAccess the latest version of Metasploit from the Nightly Installers page.\n\n## Documentation\nComprehensive documentation, including usage guides, is available at Metasploit Docs .\n\n## Development Environment\nTo set up a development environment, visit the Development Setup Guide .\n\n## Bug and Feature Requests\nSubmit bugs and feature requests via the GitHub Issues tracker. New submissions can be made through the MSF-BUGv1 form .\n\n## API Documentation\nFor information on writing modules, refer to the API Documentation .\n\n## Support and Communication\nFor questions and suggestions, you can:\n- Join our GitHub Discussions for community support and general questions\n- Join the Metasploit Slack for real-time chat\n- Submit GitHub Issues for bug reports and feature requests\n- Follow @metasploit on X or @metasploit@infosec.exchange on Mastodon for updates\n\n## Installing Metasploit\n\n## Recommended Installation\nWe recommend installation with the official Metasploit installers on Linux or macOS. Metasploit is also pre-installed with Kali.\nFor a manual setup, consult the Dev Environment Setup guide.\n\n## Using Metasploit\nTo get started with Metasploit:\n- Start msfconsole : This is the primary interface for interacting with Metasploit.\n- Explore Resources: Visit the Using Metasploit section of the documentation.\n- Visit the Using Metasploit section of the documentation.\n\n## Contributing\nTo contribute to Metasploit:\n- Setup Development Environment: Follow the instructions in the Development Setup Guide on GitHub.\n- Clone the Repository: Obtain the source code from the official repository.\n- Submit a Pull Request: After making changes, submit a pull request for review. Additional details can be found in the Contributing Guide .\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_15098144553349214438",
+    "name": "record_finding",
+    "args": {
+     "source_title": "GitHub - rapid7/metasploit-framework: Metasploit Framework · GitHub",
+     "stance": "supports",
+     "quote": "The Metasploit Framework is an open-source tool released under a BSD-style license.",
+     "claim": "The Metasploit Framework is an open-source penetration testing tool with source code and installation instructions hosted on GitHub by Rapid7.",
+     "source_url": "https://github.com/rapid7/metasploit-framework"
+    },
+    "sig": "EqQBCqEBAVjVB3t0BDe98GAhqrNBL7xs71jgXWQoeXO1BIYZU2/ZxVkQZM0NmGU7cGNyda54B+Xj7CjncBY78q1m89mKduTqnirH7R7QoShNQ0vBbWCq0zvjO+E9/TpMSA5hGe2m8d69RPs0RFd8P62ksS2DGQgMCJtdguX+X6RRk/5D1czuQVksq/IKUGM6dBf1GIASG6dKr1aPE0KnPuDr1fMY6lY="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_15098144553349214438",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=10 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_17609218865879178349",
+    "name": "search_web",
+    "args": {
+     "query": "burp suite portswigger official download link"
+    },
+    "sig": "EqQBCqEBAVjVB3ufVTFk0i1uidCRzkpdrddAA9sZiTI2PHnV+ae5mCJFCAD6VuBgZOmA7Wx8uuS8d0EMj5CSa+O1QI+TlriEbuDMHz+W+nIU2ld2JqdBZgr29HEqW8qX00vrZXQUaFPpnw0T73796Q174DHcH9DKrLZTup9HwNxC6DCD1lAg8hVnpchkC0wOz7QhsJnJK1RIoPV0fqlnAxneHtIUzCU="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_17609218865879178349",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: burp suite portswigger official download link\n1. Download Burp Suite - PortSwigger\n   https://portswigger.net/burp/downloads\n   PortSwigger offers tools for web application security, testing & scanning. Choose from a wide range of security tools & identify the very latest vulnerabilities.Burp Suite Community EditionThe best manual tools to start web security testing. Get started.\n2. Installing Burp Suite Professional / Community Edition - PortSwigger\n   https://portswigger.net/burp/documentation/desktop/getting-started/download-and-install\n   How to get started with Burp Suite Professional / Burp Suite Community Edition. Step one - installing the software on your machine.Use the links below to download the latest version of Burp Suite Professional or Community Edition.\n3. Download Burp Suite Community Edition - PortSwigger\n   https://portswigger.net/burp/communitydownload\n   Burp Suite Community Edition is PortSwigger's essential manual toolkit for learning about web security testing. Free download.Burp Suite Community EditionThe best manual tools to start web security testing. Get started.\n4. How to Install and Set Up Burp Suite on Linux\n   https://www.makeuseof.com/install-set-up-burp-suite-on-linux/\n   Here are the steps to download and install Burp Suite on your Linux system: Fire up a browser and open the official PortSwigger website and navigate to the download page. Or, simply click the download link above.\n5. Download Burp Suite Community Edition 2026.3.3 and older versions\n   https://everyversion.net/burp-suite-community/\n   Every download button links to the official download package, we host no files. Downloads. Change log Older versions Alternatives. Description. Burp Suite Community Edition is PortSwigger's essential manual toolkit for learning about web securit...\n6. How to Download & Install Burp Suite on Kali Linux 2025 !! - YouTube\n   https://www.youtube.com/watch?v=oPZCqFdULLM\n   Copy link. Info. Shopping. Kali Linux comes with Burp Suite pre-installed in most versions, but you can also download the latest version from the official site or set up manually if needed. 2 Download Burp Suite Go to the official PortSwigger website...\n7. GitHub - Esther7171/BurpSuite-Toolkit: Burp Suite 2026 latest crack...\n   https://github.com/Esther7171/BurpSuite-Toolkit\n   JAR Detection & Browse: Automatically detects Burp Suite JAR files or lets you select one manually. Official Download Links: Quick access to PortSwigger's official Community and Professional downloads.\n8. Burp Suite Tutorial: Intercept, Modify & Scan Traffic\n   https://www.pynt.io/learning-hub/burp-suite-guides/burp-suite-tutorial-intercepting-modifying-scanning-http-traffic\n   Download Burp Suite: You can choose between the Professional Edition and the Community Edition, depending on your needs. Visit the official PortSwigger website to access the download links. Install Burp Suite: After downloading the installer, run it to install Burp Suite on your system.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_2140944302573328442",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://portswigger.net/burp/communitydownload"
+    },
+    "sig": "EqQBCqEBAVjVB3u8yoL72ACoGNltGemArblutQ7mk4vr+BYJJAFTiibXub3KtQKN29Z57LP9KTTPZcYNDhSzNOWpO1tU0xSHMty3RYnVrAjJnF0/qRAzBS++Z5dlceMEI1vzipHfS1AuHDvSoWYFPCT2ixakSuzBgn9jpU0qVpn4uWUp+VRKcQfUaboMdpP5XaRqPvjHrI6jvMOWvz6OyA+ECi6IthI="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_2140944302573328442",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://portswigger.net/burp/communitydownload\nTITLE: Download Burp Suite Community Edition - PortSwigger\n\n## Burp Suite Community Edition\n\n## Start your web security testing journey for free - download our essential manual toolkit.\n\n## Want faster, more reliable testing?\n\n## Try Burp Suite Professional for free\n- Speed up your testing - with powerful automated tools and workflows.\nSpeed up your testing - with powerful automated tools and workflows.\n- Increase productivity - with features designed for busy workloads.\nIncrease productivity - with features designed for busy workloads.\n- Customize your experience - with Pro-specific BApps, a powerful API, and other user options.\nCustomize your experience - with Pro-specific BApps, a powerful API, and other user options.\n\n## Chosen by over 70,000 security professionals , worldwide\nBurp Suite enables its users to accelerate application security testing, no matter what their use case. But if you carry out security testing as part of your job, then there are a whole host of reasons you'll love Burp Suite Professional.\n\n## Automation gives you more time\nIntegrate automated and semi-automated processes with manual tooling - find more vulnerabilities while saving time.\n\n## Productivity tools for busy workloads\nBenefit from the toolkit designed and used by professional testers. Test, report, and remediate more effectively.\n\n## Customize your experience\nA toolkit made to be customized. Build on automated Burp Suite features using BApp extensions and a powerful API.\n\n## Burp Suite Community Edition vs. Burp Suite Professional\nBurp Suite Professional builds on the basic toolkit provided in Burp Suite Community Edition, to give you the edge when test speed and reliability are vital to success.\nEssential manual toolkit - perfect for learning more about AppSec.\nFaster, more reliable security testing for AppSec professionals.\n\n## What's included?\n- HTTP(s) / WebSockets proxy and history.\nHTTP(s) / WebSockets proxy and history.\n- Essential tools - Repeater, Decoder, Sequencer, and Comparer.\nEssential tools - Repeater, Decoder, Sequencer, and Comparer.\n- Burp Intruder (demo).\nBurp Intruder (demo).\n- Everything in Community Edition, plus ...\nEverything in Community Edition, plus ...\n- Project files (save your work).\nProject files (save your work).\n- Orchestrate custom attacks (Burp Intruder - full version).\nOrchestrate custom attacks (Burp Intruder - full version).\n- Web vulnerability scanner.\nWeb vulnerability scanner.\n- Pro-exclusive BApp extensions.\nPro-exclusive BApp extensions.\n- Search function.\nSearch function.\n- Auto and manual OAST testing (Burp Collaborator).\nAuto and manual OAST testing (Burp Collaborator).\n- Automatically crawl and discover content to test.\nAutomatically crawl and discover content to test.\n- And much more ...\nAnd much more ...\nBuy now -\nFind out more\n\n## \"Best in class for security testing\"\n\n## \"A must-have tool for security engineers\"\n\n## Discover faster, more reliable security testing\n\n## Try Pro for free\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_11542235764185683419",
+    "name": "record_finding",
+    "args": {
+     "source_title": "Download Burp Suite Community Edition - PortSwigger",
+     "claim": "Burp Suite Community Edition is a popular manual web application security testing toolkit provided by PortSwigger, downloadable from their official site.",
+     "quote": "Burp Suite Community Edition is PortSwigger's essential manual toolkit for learning about web security testing. Free download.",
+     "source_url": "https://portswigger.net/burp/communitydownload",
+     "stance": "supports"
+    },
+    "sig": "EqQBCqEBAVjVB3u4k6X955j0ik+qIbCtfiB8PfF3IcZaCrBAFJUUCPXof7b9dVQ5PABP76I8fLcZ1tDqXTDgcSvJpNw0YUKdv/qYOzJc9TtbX1PoMZTaS2nT+M8jwmNwaAF/FwTezs/+fmY6ZWKrDuw3QRO9BV3fCd0aUc7Ww8SQrrlqIWao/FLfo4U/jz/8Mmh/vgQEZk0h65zz3bObnGYjgQ5k4VE="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_11542235764185683419",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=11 quote_check=missing -- That quote is not on the page. Copy the exact words from the page, or this finding counts as unverified."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_14547957990669731679",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://portswigger.net/burp/downloads"
+    },
+    "sig": "EqQBCqEBAVjVB3siKsU9ulp5Y1eFgOz83M/ftvey38DbrUyVeDMBnyJjeyOST5kmYk43oOcWvNOD1Y2EZouQeJwg6Ek0PNS7/GZanLLsLpxsCUWc7eYr1RlpTtWbxcrMVTS4K/rfuGE0KVngs8WU0sYPtuVYSfeDESyVI8aYFnEUzUdIochixEr39a3IcBtovgeMmJf7eAWwZ0AoRKP/LaCMNiVkc8Q="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_14547957990669731679",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://portswigger.net/burp/downloads\nTITLE: Download Burp Suite - PortSwigger\n\n## Download\nAvailable for Windows , Linux , and macOS .\n\n## Which download do I need?\nWe detect your OS automatically. You just need to make sure the processor shown in the selected download matches your device:\nInstaller\nSuitable for\nWindows (x64)\nMost Windows devices\nWindows (ARM)\nWindows devices with ARM processors\nmacOS (Apple silicon)\nMacs with Apple silicon chips (e.g. Apple M1)\nmacOS (Intel)\nMacs with Intel processors\nLinux (x64)\nMost Linux systems\nLinux (ARM)\nARM64 Linux systems\nJAR\nCustom Java installations\n\n## Still not sure?\n- On Windows, Windows (x64) is the correct installer for most Windows devices. To confirm, open Settings > System > About and check if System type shows x64-based processor or ARM-based processor.\n- On Mac, open About This Mac and check whether your device is using Apple silicon (Apple M1 or newer) or Intel.\n- On Linux, run uname -m . If this returns x86_64 , select Linux (x64) . For aarch64 or arm64 , select Linux (ARM) .\n2026.12.4 . Released 16 Dec 2026. Release notes\n\n## Checksums\n\n## All platforms\n\n## How do I install Burp Suite?\nBurp Suite uses a single installer for both Community Edition and Professional.\nDuring installation, you're prompted to choose an edition:\n- Community Edition : Our core manual testing toolkit. Ideal for learning and hands-on\n                        testing.\n- Professional : The gold standard toolkit for penetration testers. Built for efficient,\n                        automated testing, and advanced workflows.\nIf you're upgrading from an earlier version of Burp Suite, your configuration is migrated\n                    automatically, so you can continue working without interruption.\nHaving trouble installing Burp Suite? Contact our support team at support@portswigger.net .\nNote: We updated the Burp Suite installer in version 2026.4 to use a single installer for all\n                    editions. If your automation or scripts reference earlier installers or their file paths, you’ll\n                    need to update them.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_10062901558514487386",
+    "name": "record_finding",
+    "args": {
+     "source_url": "https://portswigger.net/burp/downloads",
+     "quote": "Burp Suite uses a single installer for both Community Edition and Professional. During installation, you're prompted to choose an edition: Community Edition, Professional.",
+     "stance": "supports",
+     "source_title": "Download Burp Suite - PortSwigger",
+     "claim": "PortSwigger provides downloads for Burp Suite (supporting Community and Professional editions) across Windows, Linux, and macOS platforms on their official downloads page."
+    },
+    "sig": "EqQBCqEBAVjVB3sjRQkbc009yd7HM6dXoqFUVT7qi6abQ1UUqMh81Bb8WE+2DiUfkOhRqajeT0iSrsEpnD/MU5Jlq1f0EgS+cyuVu/E41iZbsF2+eWae4rH0w/IYw3J36H2Vm2eA3pdkPUBsj0+5Vejv+sCyTT/mT/sg919XVZTXrJ6nJoPjMjULaijM8TlmYgbpJ/oOPQgVjUhknMmIF7ybJMLUUa0="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_10062901558514487386",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=12 quote_check=partial"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_5645052683547570345",
+    "name": "search_web",
+    "args": {
+     "query": "owasp zap official download website"
+    },
+    "sig": "EqQBCqEBAVjVB3suhJeS624ppsOXju409sfVqHn/Y2vrcKsIzMMYPm7zmvDTb5VnHkjFk9GzTbOtMSSmGcldmqP8MQN7wx5+NAiQGsxflEigskr+4zsiYa3fc/6p/wrCL3KgfH2pOnhDggxNTvuY5dGtyv50R3rkz1fyHRgSsvADznX7x9gwvi6L78c8KF3jRKMU1iGu/T7+j2h9OTcHrc0uZjUnY9k="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_5645052683547570345",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: owasp zap official download website\n1. ZAP – Download\n   https://www.zaproxy.org/download/\n   The world’s most widely used web app scanner. Free and open source.For more details see Why does my Antivirus Tool Flag ZAP? Checksums for all of the ZAP downloads are maintained on the 2.17.1 Release Page and in the relevant version files.\n2. TryHackMe | Introduction to OWASP ZAP\n   https://tryhackme.com/room/learnowaspzap\n   Automated Web Application Scan: This will automatically passively and actively scan a web application, build a sitemap, and discover vulnerabilities. This is a paid feature in Burp. Web Spidering: You can passively build a website map with Spidering.\n3. OWASP Foundation - The Open Source Foundation for Application...\n   https://owasp.org/\n   OWASP is the nonprofit behind the Top 10, ASVS, ZAP, and hundreds more free application security projects. Explore our tools, standards, local chapters, global events, and news from a community of 250+ chapters worldwide.\n4. OWASP ZAP: 6 Key Capabilities and a Quick Tutorial | HackerOne\n   https://www.hackerone.com/knowledge-center/owasp-zap-6-key-capabilities-and-quick-tutorial\n   OWASP ZAP performs multiple security functions including: Passively scanning web requests. Using dictionary lists to search for files and folders on web servers. Using crawlers to identify a site’s structure and retrieve all links and URLs.\n5. ZAP download | SourceForge.net\n   https://sourceforge.net/projects/zap.mirror/\n   The OWASP Zed Attack Proxy (ZAP) is one of the world’s most popular free security tools and is actively maintained by a dedicated international team of volunteers. It can help you automatically find security vulnerabilities in your web applications w...\n6. OWASP ZAP: An Open-Source Web Security Testing Tool, Explained\n   https://www.ipcrime.com/tools/owasp-zap/\n   Inspect web traffic and assess authorized web applications. Supporting evidence.ZAP is an open-source web application security testing tool that can help developers and authorized testers examine web traffic and potential weaknesses. How the platform works.\n7. ZAP Review 2026: Best Free DAST Scanner? | AppSec Santa\n   https://appsecsanta.com/zap\n   The tool earned OWASP Flagship Project status and has been a GitHub Top 1000 project. The OWASP Testing Guide lists ZAP as a reference tool for dynamic application security testing.zap-stable, zap-weekly. CI/CD. Official GitHub Actions, GitLab templates. Output formats.\n8. owasp zap github\n   https://soboly.com/owasp-zap-github\n   Download ZAP.Website security scanning with GitHub Actions and OWASP ZAP. zimmergren.net. Best Practices for Securing Your Repository.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_17459280148163259685",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://www.zaproxy.org/download/"
+    },
+    "sig": "EqQBCqEBAVjVB3sRMRJ5e/05dgXjwM3bebxNV4hxe+ua5YLUiR7sVhCqF1UctR43NEWycpel4I84UIvyvP6UnlvUqj/MYaimzBzNWjhLyuA9+QPLaiwhkL5NCAVC7fhdlHY9M3D34+oxaJiBy+LDS0cSk6QRMsomzT9m88DnFEv9aXbd5eujOnHc68+zFmVEHMtj7X9Kk7kuAJLaLx2KvMEACu1VgiI="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_17459280148163259685",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://www.zaproxy.org/download/\nTITLE: ZAP – Download\n\n## Download ZAP\n⚠️ Warning - Browsers may flag the ZAP releases as potentially dangerous. There does not appear to be much we can do about this. For more details see Why does my Antivirus Tool Flag ZAP?\n⚠️ Warning - Browsers may flag the ZAP releases as potentially dangerous.\nThere does not appear to be much we can do about this. For more details see Why does my Antivirus Tool Flag ZAP?\nChecksums for all of the ZAP downloads are maintained on the 2.17.1 Release Page and in the relevant version files .\nAs with all software we strongly recommend that ZAP is only installed and used on operating systems and JREs that are fully patched and actively maintained.\n\n## ZAP 2.17.1\nWindows (64) Installer\n253 MB\nDownload\nWindows (32) Installer\n253 MB\nDownload\nLinux Installer\n244 MB\nDownload\nLinux Package\n241 MB\nDownload\nmacOS (Intel - amd64) Installer\n270 MB\nDownload\nmacOS (Apple Silicon - aarch64) Installer\n274 MB\nDownload\nCross Platform Package\n290 MB\nDownload\nCore Cross Platform Package\n105 MB\nDownload\n- Most of the files contain the default set of functionality, and you can add more functionality at any time via the ZAP Marketplace .\n- The core package contains the minimal set of functionality you need to get you started.\n- The Windows and Linux versions require Java 17 or higher to run.\n- The macOS version includes Java 17 - you can use the Linux or Cross Platform versions if you do not want to download this.\n- The installers are built using a multi-platform installer builder which provides an unattended mode .\n- For more information about this release see the release notes .\nLaunch the installation wizard by double clicking on the downloaded executable file\nRead the License agreement and click 'Accept' to continue the installation\nSelect 'Standard' or 'Custom' installation\nClick 'Finish' to exit set up\n\n## Docker\nStable\nThe standard release\ndocker pull ghcr.io/zaproxy/zaproxy:stable docker pull zaproxy/zap-stable\nGHCR Page Docker Hub Page\nBare\nMinimal release, ideal for CI\ndocker pull ghcr.io/zaproxy/zaproxy:bare docker pull zaproxy/zap-bare\nGHCR Page Docker Hub Page\nWeekly\nUpdated every week\ndocker pull ghcr.io/zaproxy/zaproxy:weekly docker pull zaproxy/zap-weekly\nGHCR Page Docker Hub Page\nNightly\nThe very latest source code\ndocker pull ghcr.io/zaproxy/zaproxy:nightly docker pull zaproxy/zap-nightly\nGHCR Page Docker Hub Page\n- See Docker for more information.\n\n## ZAP Weekly\nWeekly Cross Platform Package\n318 MB\nDownload\n- We generate weekly releases of ZAP from the main branch, typically every Monday.\n- These are just intended for people who want to use all of the features we’ve added since the last ‘full’ release but don’t want the hassle of building ZAP from the source code.\n- While we endeavor to ensure that weekly releases are robust, things may be broken or only partially implemented.\n- It is cross platform (Windows, Linux and macOS) but does not include any installers.\n- It requires Java 17 or higher to run.\n\n## Officially Supported Repos\n\n## Linux Repos\n- The official ZAP Linux Repos\n- Maintained by the ZAP Team\n\n## Flathub\n- On Linux systems you can also use Flathub .\n- To install: flatpak install flathub org.zaproxy.ZAP\n- To run: flatpak run org.zaproxy.ZAP\n- Maintained by the ZAP Team\n\n## Snapcraft\n- On Linux systems you can use Snapcraft .\n- To install: snap install zaproxy --classic\n- To run: zaproxy\n- Maintained by the ZAP Team\n\n## Microsoft Store\n- On Windows systems you can install ZAP from the Microsoft Store .\n- Maintained by the ZAP Team\n\n## Windows Package Manager\n- On Windows systems you can also use Windows Package Manager .\n- To install: winget install --id=ZAP.ZAP  -e\n- Updated by the ZAP Team\n\n## Homebrew Cask\n- On macOS you can also install ZAP using Homebrew Cask\n- To install: brew install --cask zap\n- Updated by the ZAP Team\n\n## Scoop\n- On Windows systems you can also use Scoop .\n- To install: scoop install zaproxy\n- Updated by the ZAP Team\n\n## 3rd Party Repos (Unsupported)\n\n## FreeBSD\n- On FreeBSD systems you can also use the zaproxy package.\n- Dependency lines: zaproxy>0:security/zaproxy\n- To install the port: cd /usr/ports/security/zaproxy/ && make install clean\n- To add the package run: pkg install zaproxy\n\n## Chocolatey\n- On Windows systems you can use Chocolatey .\n- To install: choco install zap\n\n## Latest Versions\n- We maintain a set of pages containing XML with links to the latest ZAP release files\n- You can use them to automatically pull down the latest ZAP release for the platform you need.\n- ZAP uses similar URLs when checking for updates.\n- The file https://raw.githubusercontent.com/zaproxy/zap-admin/master/ZapVersions.xml is version independent and always points to the latest release.\n- There are also version specific files that define the add-ons on the ZAP Marketplace for that release stream.\n- The 2.17 release stream uses https://raw.githubusercontent.com/zaproxy/zap-admin/master/ZapVersions-2.17.xml\n- The development code uses https://raw.githubusercontent.com/zaproxy/zap-admin/master/ZapVersions-dev.xml\n- These files are usually the same, but it does allow us to release add-ons which depend on core features which have been added since the current stable release.\n- See 3rd Party Package Maintenance for details of how 3rd party packages which wrap ZAP are maintained.\n\n## Older Versions\n- We can only support the very latest ZAP full release.\n- The previous full release and the last 4 weekly releases are available via https://github.com/zaproxy/zaproxy/releases\n- Older full releases are available via https://github.com/zaproxy/zap-archive\n- Older Docker stable images are available via https://github.com/zaproxy/zap-archive/pkgs/container/zap-archives:zap2docker-stable\n- Older weekly releases will be deleted.\n\n## Client Configuration\n\n## Setting up Zap for Android\n\n## Setting up Zap for iPad\n\n## Seeting up Zap for Client Application\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_14452648615930844629",
+    "name": "record_finding",
+    "args": {
+     "source_url": "https://www.zaproxy.org/download/",
+     "source_title": "ZAP – Download",
+     "stance": "supports",
+     "claim": "OWASP ZAP (Zed Attack Proxy) is a free and open-source web application security scanner, downloadable from its official website zaproxy.org.",
+     "quote": "The world’s most widely used web app scanner. Free and open source."
+    },
+    "sig": "EqQBCqEBAVjVB3tZ6VTTGMuvsvFH9rYqgdvnJhClwfl0ssgtnukJ1fI63zBjXyRGw3PX/dkVVgX7ib9hr8HscQNHylwHUOSGo0UWdNCk0BxlQHSlfnuny0nGCvAhRELZLs1Hioi+LC2qgsUYgfuIWDKq6tUbK+DtMNqa5ubIcLFWufrk54zkbwfyacrO7yaljmPSAa3vhHQTffMXcOde4q9tweB1UoY="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_14452648615930844629",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=13 quote_check=missing -- That quote is not on the page. Copy the exact words from the page, or this finding counts as unverified."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_9437562667130712870",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://www.zaproxy.org/download/"
+    },
+    "sig": "EqQBCqEBAVjVB3syIPpui9g7Gh3XEMdYDW4ShIRClZOUXcgcjwB9JwOqwHyzFZBB65+rXpDR04GtP28Crxw6UAk6b2OPuAiViKidvLqHc2NIFODeZRyUF2BQ6+8NGG7b9MNbJoalbMKQK+CVAd42CTND5oLna3LYbwQsbycixt62ufRa4tecYq/LKzkkSv7Q0BfLsvDMsheIOUFMbXyNhk34yGpzyaU="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_9437562667130712870",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://www.zaproxy.org/download/\nTITLE: ZAP – Download\n\n## Download ZAP\n⚠️ Warning - Browsers may flag the ZAP releases as potentially dangerous. There does not appear to be much we can do about this. For more details see Why does my Antivirus Tool Flag ZAP?\n⚠️ Warning - Browsers may flag the ZAP releases as potentially dangerous.\nThere does not appear to be much we can do about this. For more details see Why does my Antivirus Tool Flag ZAP?\nChecksums for all of the ZAP downloads are maintained on the 2.17.1 Release Page and in the relevant version files .\nAs with all software we strongly recommend that ZAP is only installed and used on operating systems and JREs that are fully patched and actively maintained.\n\n## ZAP 2.17.1\nWindows (64) Installer\n253 MB\nDownload\nWindows (32) Installer\n253 MB\nDownload\nLinux Installer\n244 MB\nDownload\nLinux Package\n241 MB\nDownload\nmacOS (Intel - amd64) Installer\n270 MB\nDownload\nmacOS (Apple Silicon - aarch64) Installer\n274 MB\nDownload\nCross Platform Package\n290 MB\nDownload\nCore Cross Platform Package\n105 MB\nDownload\n- Most of the files contain the default set of functionality, and you can add more functionality at any time via the ZAP Marketplace .\n- The core package contains the minimal set of functionality you need to get you started.\n- The Windows and Linux versions require Java 17 or higher to run.\n- The macOS version includes Java 17 - you can use the Linux or Cross Platform versions if you do not want to download this.\n- The installers are built using a multi-platform installer builder which provides an unattended mode .\n- For more information about this release see the release notes .\nLaunch the installation wizard by double clicking on the downloaded executable file\nRead the License agreement and click 'Accept' to continue the installation\nSelect 'Standard' or 'Custom' installation\nClick 'Finish' to exit set up\n\n## Docker\nStable\nThe standard release\ndocker pull ghcr.io/zaproxy/zaproxy:stable docker pull zaproxy/zap-stable\nGHCR Page Docker Hub Page\nBare\nMinimal release, ideal for CI\ndocker pull ghcr.io/zaproxy/zaproxy:bare docker pull zaproxy/zap-bare\nGHCR Page Docker Hub Page\nWeekly\nUpdated every week\ndocker pull ghcr.io/zaproxy/zaproxy:weekly docker pull zaproxy/zap-weekly\nGHCR Page Docker Hub Page\nNightly\nThe very latest source code\ndocker pull ghcr.io/zaproxy/zaproxy:nightly docker pull zaproxy/zap-nightly\nGHCR Page Docker Hub Page\n- See Docker for more information.\n\n## ZAP Weekly\nWeekly Cross Platform Package\n318 MB\nDownload\n- We generate weekly releases of ZAP from the main branch, typically every Monday.\n- These are just intended for people who want to use all of the features we’ve added since the last ‘full’ release but don’t want the hassle of building ZAP from the source code.\n- While we endeavor to ensure that weekly releases are robust, things may be broken or only partially implemented.\n- It is cross platform (Windows, Linux and macOS) but does not include any installers.\n- It requires Java 17 or higher to run.\n\n## Officially Supported Repos\n\n## Linux Repos\n- The official ZAP Linux Repos\n- Maintained by the ZAP Team\n\n## Flathub\n- On Linux systems you can also use Flathub .\n- To install: flatpak install flathub org.zaproxy.ZAP\n- To run: flatpak run org.zaproxy.ZAP\n- Maintained by the ZAP Team\n\n## Snapcraft\n- On Linux systems you can use Snapcraft .\n- To install: snap install zaproxy --classic\n- To run: zaproxy\n- Maintained by the ZAP Team\n\n## Microsoft Store\n- On Windows systems you can install ZAP from the Microsoft Store .\n- Maintained by the ZAP Team\n\n## Windows Package Manager\n- On Windows systems you can also use Windows Package Manager .\n- To install: winget install --id=ZAP.ZAP  -e\n- Updated by the ZAP Team\n\n## Homebrew Cask\n- On macOS you can also install ZAP using Homebrew Cask\n- To install: brew install --cask zap\n- Updated by the ZAP Team\n\n## Scoop\n- On Windows systems you can also use Scoop .\n- To install: scoop install zaproxy\n- Updated by the ZAP Team\n\n## 3rd Party Repos (Unsupported)\n\n## FreeBSD\n- On FreeBSD systems you can also use the zaproxy package.\n- Dependency lines: zaproxy>0:security/zaproxy\n- To install the port: cd /usr/ports/security/zaproxy/ && make install clean\n- To add the package run: pkg install zaproxy\n\n## Chocolatey\n- On Windows systems you can use Chocolatey .\n- To install: choco install zap\n\n## Latest Versions\n- We maintain a set of pages containing XML with links to the latest ZAP release files\n- You can use them to automatically pull down the latest ZAP release for the platform you need.\n- ZAP uses similar URLs when checking for updates.\n- The file https://raw.githubusercontent.com/zaproxy/zap-admin/master/ZapVersions.xml is version independent and always points to the latest release.\n- There are also version specific files that define the add-ons on the ZAP Marketplace for that release stream.\n- The 2.17 release stream uses https://raw.githubusercontent.com/zaproxy/zap-admin/master/ZapVersions-2.17.xml\n- The development code uses https://raw.githubusercontent.com/zaproxy/zap-admin/master/ZapVersions-dev.xml\n- These files are usually the same, but it does allow us to release add-ons which depend on core features which have been added since the current stable release.\n- See 3rd Party Package Maintenance for details of how 3rd party packages which wrap ZAP are maintained.\n\n## Older Versions\n- We can only support the very latest ZAP full release.\n- The previous full release and the last 4 weekly releases are available via https://github.com/zaproxy/zaproxy/releases\n- Older full releases are available via https://github.com/zaproxy/zap-archive\n- Older Docker stable images are available via https://github.com/zaproxy/zap-archive/pkgs/container/zap-archives:zap2docker-stable\n- Older weekly releases will be deleted.\n\n## Client Configuration\n\n## Setting up Zap for Android\n\n## Setting up Zap for iPad\n\n## Seeting up Zap for Client Application\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_14658848579633040743",
+    "name": "record_finding",
+    "args": {
+     "quote": "Windows (64) Installer Linux Installer macOS (Intel - amd64) Installer",
+     "source_url": "https://www.zaproxy.org/download/",
+     "stance": "supports",
+     "claim": "OWASP ZAP offers downloads for Windows, Linux, and macOS platforms on their official website (zaproxy.org).",
+     "source_title": "ZAP – Download"
+    },
+    "sig": "EqQBCqEBAVjVB3vVxejocjoBqv8/BWC6WD7I6s4xhtf0+7kavj0VleJHSdCGqbyv8oydWvXwoUyyce8UTmHL3OKI0W49yLUwwnjnJhhhB6/O681CxX6SsP6YlO/LmnX/8D/Z09iil4+abRsm78t44J6CiJIaBui1zP9J7X3bt63LV8bknJngnPDtKnLZZjEdLuJtxrmAtXjuD78H1MNJ4cD9eeFHU0o="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_14658848579633040743",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=13 quote_check=missing -- That quote is not on the page. Copy the exact words from the page, or this finding counts as unverified."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_7208017383981269883",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://www.zaproxy.org/download/"
+    },
+    "sig": "EqQBCqEBAVjVB3s8Pz+Beq+x+BK4dlW/s5cXTQppnvc/1haoewecYebMZB8Hy2bEDwzHqlhMckPV4SB1XgoSRINfFHFwcv6IeRZVJfyqbXFQPEForBDVvvcQqtBFM+jvwddp0NGTc3WHQ5fqWGLg/ogtxC1BPZcDirkAJsTMBQmUOYdQwDLIpoELi5zq1jc6v4YT5o7yH7vEKo7Yg9qAqkdk40O3IvA="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_7208017383981269883",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://www.zaproxy.org/download/\nTITLE: ZAP – Download\n\n## Download ZAP\n⚠️ Warning - Browsers may flag the ZAP releases as potentially dangerous. There does not appear to be much we can do about this. For more details see Why does my Antivirus Tool Flag ZAP?\n⚠️ Warning - Browsers may flag the ZAP releases as potentially dangerous.\nThere does not appear to be much we can do about this. For more details see Why does my Antivirus Tool Flag ZAP?\nChecksums for all of the ZAP downloads are maintained on the 2.17.1 Release Page and in the relevant version files .\nAs with all software we strongly recommend that ZAP is only installed and used on operating systems and JREs that are fully patched and actively maintained.\n\n## ZAP 2.17.1\nWindows (64) Installer\n253 MB\nDownload\nWindows (32) Installer\n253 MB\nDownload\nLinux Installer\n244 MB\nDownload\nLinux Package\n241 MB\nDownload\nmacOS (Intel - amd64) Installer\n270 MB\nDownload\nmacOS (Apple Silicon - aarch64) Installer\n274 MB\nDownload\nCross Platform Package\n290 MB\nDownload\nCore Cross Platform Package\n105 MB\nDownload\n- Most of the files contain the default set of functionality, and you can add more functionality at any time via the ZAP Marketplace .\n- The core package contains the minimal set of functionality you need to get you started.\n- The Windows and Linux versions require Java 17 or higher to run.\n- The macOS version includes Java 17 - you can use the Linux or Cross Platform versions if you do not want to download this.\n- The installers are built using a multi-platform installer builder which provides an unattended mode .\n- For more information about this release see the release notes .\nLaunch the installation wizard by double clicking on the downloaded executable file\nRead the License agreement and click 'Accept' to continue the installation\nSelect 'Standard' or 'Custom' installation\nClick 'Finish' to exit set up\n\n## Docker\nStable\nThe standard release\ndocker pull ghcr.io/zaproxy/zaproxy:stable docker pull zaproxy/zap-stable\nGHCR Page Docker Hub Page\nBare\nMinimal release, ideal for CI\ndocker pull ghcr.io/zaproxy/zaproxy:bare docker pull zaproxy/zap-bare\nGHCR Page Docker Hub Page\nWeekly\nUpdated every week\ndocker pull ghcr.io/zaproxy/zaproxy:weekly docker pull zaproxy/zap-weekly\nGHCR Page Docker Hub Page\nNightly\nThe very latest source code\ndocker pull ghcr.io/zaproxy/zaproxy:nightly docker pull zaproxy/zap-nightly\nGHCR Page Docker Hub Page\n- See Docker for more information.\n\n## ZAP Weekly\nWeekly Cross Platform Package\n318 MB\nDownload\n- We generate weekly releases of ZAP from the main branch, typically every Monday.\n- These are just intended for people who want to use all of the features we’ve added since the last ‘full’ release but don’t want the hassle of building ZAP from the source code.\n- While we endeavor to ensure that weekly releases are robust, things may be broken or only partially implemented.\n- It is cross platform (Windows, Linux and macOS) but does not include any installers.\n- It requires Java 17 or higher to run.\n\n## Officially Supported Repos\n\n## Linux Repos\n- The official ZAP Linux Repos\n- Maintained by the ZAP Team\n\n## Flathub\n- On Linux systems you can also use Flathub .\n- To install: flatpak install flathub org.zaproxy.ZAP\n- To run: flatpak run org.zaproxy.ZAP\n- Maintained by the ZAP Team\n\n## Snapcraft\n- On Linux systems you can use Snapcraft .\n- To install: snap install zaproxy --classic\n- To run: zaproxy\n- Maintained by the ZAP Team\n\n## Microsoft Store\n- On Windows systems you can install ZAP from the Microsoft Store .\n- Maintained by the ZAP Team\n\n## Windows Package Manager\n- On Windows systems you can also use Windows Package Manager .\n- To install: winget install --id=ZAP.ZAP  -e\n- Updated by the ZAP Team\n\n## Homebrew Cask\n- On macOS you can also install ZAP using Homebrew Cask\n- To install: brew install --cask zap\n- Updated by the ZAP Team\n\n## Scoop\n- On Windows systems you can also use Scoop .\n- To install: scoop install zaproxy\n- Updated by the ZAP Team\n\n## 3rd Party Repos (Unsupported)\n\n## FreeBSD\n- On FreeBSD systems you can also use the zaproxy package.\n- Dependency lines: zaproxy>0:security/zaproxy\n- To install the port: cd /usr/ports/security/zaproxy/ && make install clean\n- To add the package run: pkg install zaproxy\n\n## Chocolatey\n- On Windows systems you can use Chocolatey .\n- To install: choco install zap\n\n## Latest Versions\n- We maintain a set of pages containing XML with links to the latest ZAP release files\n- You can use them to automatically pull down the latest ZAP release for the platform you need.\n- ZAP uses similar URLs when checking for updates.\n- The file https://raw.githubusercontent.com/zaproxy/zap-admin/master/ZapVersions.xml is version independent and always points to the latest release.\n- There are also version specific files that define the add-ons on the ZAP Marketplace for that release stream.\n- The 2.17 release stream uses https://raw.githubusercontent.com/zaproxy/zap-admin/master/ZapVersions-2.17.xml\n- The development code uses https://raw.githubusercontent.com/zaproxy/zap-admin/master/ZapVersions-dev.xml\n- These files are usually the same, but it does allow us to release add-ons which depend on core features which have been added since the current stable release.\n- See 3rd Party Package Maintenance for details of how 3rd party packages which wrap ZAP are maintained.\n\n## Older Versions\n- We can only support the very latest ZAP full release.\n- The previous full release and the last 4 weekly releases are available via https://github.com/zaproxy/zaproxy/releases\n- Older full releases are available via https://github.com/zaproxy/zap-archive\n- Older Docker stable images are available via https://github.com/zaproxy/zap-archive/pkgs/container/zap-archives:zap2docker-stable\n- Older weekly releases will be deleted.\n\n## Client Configuration\n\n## Setting up Zap for Android\n\n## Setting up Zap for iPad\n\n## Seeting up Zap for Client Application\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_15023361773335142057",
+    "name": "record_finding",
+    "args": {
+     "source_url": "https://www.zaproxy.org/download/",
+     "claim": "OWASP ZAP offers installers and packages for Windows, Linux, and macOS on its official download site.",
+     "stance": "supports",
+     "source_title": "ZAP – Download",
+     "quote": "Windows (64) Installer"
+    },
+    "sig": "EqQBCqEBAVjVB3tzAjxPww+51B+2qWhF6dYL3N68xoS3TUqTexRMaKLdeLnukQgFHUJ670rQkvVgKO93GAWFqp93DH5DSg52xmnjswFCI4JJZUTHhuBuSyPSkpsVDmnOHJyIZXoIaak/hBcHnlO+Gi9c/YtLE2U/wWDLNCDT8Jeao5sZnxP2BJZ06kw42Ua2rdTaJ6hG7wDHBQzCZwzQKWhkuQy6qZM="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_15023361773335142057",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=13 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_2392893511750549809",
+    "name": "subquestion_done",
+    "args": {
+     "confidence": "high",
+     "summary": "Identified key penetration testing and web application assessment frameworks like Metasploit, Burp Suite, and OWASP ZAP along with their official download links."
+    },
+    "sig": "EqQBCqEBAVjVB3vI2hwOM0Ou9ZiObaesPFlXpmcyVPFjFWuVZzklBJHSiuKDVqDe9dLYKTyNiiOef6Mq5Q4MOIZpoqAhLVm7jU/qrTojOCoZQ1eUQJ89apChzX9iALMfAMT/NLnYOFjhH0+3A2pr2TEQQk/cW8tgNd/sB7Zkb98LUC1TRcmipMYcoq5x7Rsog0cOe74W+8wPj2BRCfiUiPw+58gk3VU="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_2392893511750549809",
+    "name": "subquestion_done",
+    "result": "status=done action=subquestion_done question=4"
+   }
+  ]
+ }
+]

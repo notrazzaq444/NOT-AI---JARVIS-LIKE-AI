@@ -1,0 +1,206 @@
+## Hardware Recommendations for DaVinci Resolve
+We have tested DaVinci Resolve performance across numerous processors and video cards in order to give you the most reliable hardware recommendations.
+
+## Puget Labs Certified
+These hardware configurations have been developed and verified through frequent testing by our Labs team. Click here for more details .
+- Hardware Recommendations
+- Suggested Systems
+- Mobile Workstation
+- H.264 / HEVC
+- High Performance
+
+## DaVinci Resolve System Requirements and Benchmarks
+Quickly Jump To: Processor (CPU) • Video Card (GPU) • Memory (RAM) • Storage (Drives) • Audio • FAQ
+While Blackmagic maintains a Hardware Selection and Configuration Guide for DaVinci Resolve that is much better than the simple “Hardware Requirements” list most developers provide, it contains some information that in our experience is either dated or simply not the best practice for a solid and reliable workstation. In addition, it lacks specific information on performance between different hardware options such as what the benefit actually is between different models or numbers of GPUs.
+To offset this missing information, we’ve taken the time to perform our own testing to determine both what hardware runs DaVinci Resolve the best and exactly what kind of performance you can expect from different hardware options.
+
+## Processor (CPU)
+While DaVinci Resolve heavily relies on the performance of your GPU (especially when using OpenFX or noise reduction), the processor (or CPU) is still a critical component in your system. While many other parts of the system impact performance to some degree, the CPU is the core piece of hardware that is a part of absolutely anything and everything you do.
+
+## What CPU is best for color grading and editing in DaVinci Resolve?
+The best CPU for Resolve depends primarily on your budget. The absolute fastest processors for editing are AMD’s Threadripper™ 9000 Series, but those are quite expensive and fall behind less costly models in Fusion and some other niche workloads. For more affordable options, both Intel’s Core™ Ultra 200 Series and AMD’s Ryzen™ 9000 series are solid choices. Intel’s Core line is particularly well-suited for working with H.264 and H.265 (HEVC) footage, thanks to Intel Quick Sync technology, though that is less important when paired with a modern NVIDIA GeForce RTX™ 50 Series GPU.
+
+## What CPU is best for Fusion in Resolve?
+Fusion was integrated into DaVinci Resolve relatively recently and currently is quite a bit different than the rest of Resolve. Here, you are better off with a CPU that has a high frequency than one with a lot of cores.
+
+## Do more CPU cores make DaVinci Resolve faster?
+To a certain extent, more cores should improve performance, although more complex projects with OpenFX and noise reduction will often be influenced more by the performance of your GPU(s) than your processor. In addition, Resolve is in many ways a collection of different software packages combined together and some (like Fusion) much prefer a CPU with higher per-core performance than one with a lot of cores.
+Keep in mind that core count is just one of many different specifications that affect performance. Because of this, we highly recommend that you look at straight benchmark performance for different CPUs rather than trying to pick a CPU based on core count (or any other specification) alone.
+
+## Does Intel Quick Sync benefit DaVinci Resolve?
+Some Intel processors feature on-board graphics chips with enhanced video encoding and decoding capabilities, a feature known as Quick Sync. Most modern video cards offer similar functionality, but Intel’s Core processors have additional levels of hardware decoding for H.265 footage that aren’t available from contemporary GPUs. The downside is that those mainstream CPUs are limited in terms of core count and support for multiple video cards, so higher-end processors will still offer better overall performance, but models like the Intel Core Ultra 7 270K Plus can be good price:performance options for those working with H.265 in DaVinci Resolve.
+
+## Are dual CPU systems faster for Resolve?
+While dual Xeon workstations used to be ideal for DaVinci Resolve in the past as they were often required for higher GPU counts, recent changes in both hardware and software make this no longer the case. In nearly every instance, a single CPU workstation should easily match or beat a dual Xeon system at a much lower cost.
+
+## Recent DaVinci Resolve CPU Articles:
+- Intel Xeon 600 Workstation Content Creation Review
+- AMD Ryzen 9 9950X3D2 Dual Edition Review
+- 7200 vs 5600 Mbps RAM For Core Ultra 200S Plus Processors
+- Intel Core Ultra 200S Plus Content Creation Review
+
+## Looking for a DaVinci Resolve Workstation?
+We build computers tailor-made for your workflow.
+
+## Don’t know where to start? We can help!
+Get in touch with our technical consultants today.
+
+## Looking for a DaVinci Resolve workstation?
+We build computers that are tailor-made for your workflow.
+
+## Don’t know where to start? We can help!
+Get in touch with one of our technical consultants today.
+
+## Video Card (GPU)
+DaVinci Resolve heavily leverages the video card(s) in your system to improve playback and rendering performance. Because of this, your choice of GPU has a direct impact on how well your system performs. One key thing to note is that while the Free Edition of Resolve can utilize powerful cards like NVIDIA’s GeForce RTX™ 5090, it is limited to just a single GPU. The Studio Edition, however, can technically utilize up to eight GPUs – although in our testing the performance typically peaks at around 3-4 GPUs.
+In addition, the Studio version includes GPU-accelerated H.264 encoding and decoding which can often result in a significant increase in performance when working with that type of media.
+
+## What GPU (video card) is best for DaVinci Resolve?
+DaVinci Resolve benefits greatly from using a GPU and currently the NVIDIA GeForce RTX 5090 is the best card you can get for Resolve – performing about on par with three RTX 4090 GPUs from the previous generation. If you are on a bit more of a budget, the GeForce RTX 5070 Ti and 5080 also give terrific performance.
+Dual GPUs are also an option in select systems and combinations, but keep in mind that Fusion performance can degrade with multiple GPUs.
+
+## Do multiple GPUs improve performance in DaVinci Resolve?
+Yes, in most areas – but there are caveats. First, you must be using DaVinci Resolve Studio, as the free version only supports a single GPU. Second, not all processing and tasks within Resolve sees improvement with a second (or third) GPU. For example: BRAW and ARRIRAW see solid gains, as do most GPU effects, but AI tasks are a mixed bag with some gains and some small drops when running multiple video cards. Fusion is especially hard hit in this regard, with most tasks we tested seeing substantial decreases in performance when using more than one graphics card. Because of this, it is important to consider your overall workflow and budget when deciding if a multi-GPU configuration would be worthwhile.
+
+## Which GPUs support hardware decoding in DaVinci Resolve?
+GPU-based hardware decoding in Resolve depends not only on which video card you have, but also what codec, bit depth, and chroma subsampling level your footage is. This topic is too complicated to address in a FAQ like this, so we have a whole article dedicated to answering this question .
+
+## How much VRAM (video card memory) does DaVinci Resolve need?
+Straight performance is not the only thing to consider when choosing a GPU, it is also essential that your video card has enough VRAM or video card memory for your projects. This can change based on the length and complexity of your timeline, grade, and effects, but in general we recommend having at least the following amounts of VRAM depending on the resolution of your timeline:
+Timeline Resolution
+1080p
+4K
+6K/8K
+Minimum VRAM capacity
+8GB
+12GB
+20GB+
+
+## Does VRAM add together with multiple GPUs?
+At the moment, if you have two GPUs with 8GB of VRAM you still only get 8GB of usable video memory. The reason for this is that in order for each GPU to do it’s share of the processing, it needs to have access to all of the data, so each card needs to have it’s own copy.
+
+## Does DaVinci Resolve need an RTX PRO (formerly Quadro) card?
+DaVinci Resolve works great with NVIDIA RTX PRO™ graphics cards – formerly branded as “Quadro” – but for most users a GeForce card is the better option. Not only are GeForce cards much more affordable, they are able to match or beat the performance of the pro-grade cards. The main benefit to using a professional card in Resolve is that you can get much higher VRAM capacities, though, which can be essential for those working with >8K media.
+
+## Can you mix GeForce and RTX PRO cards for DaVinci Resolve?
+Technically, yes. But, while Resolve itself should work just fine as long as you have it configured correctly, many other applications (especially ones from Adobe like Photoshop) tend to get confused and can give errors with mixed GPU configurations. Because of this and general driver conflicts that can occur, we recommend against doing so if possible.
+
+## Is DaVinci Resolve faster with NVIDIA or AMD?
+Dollar-for-dollar, we have found that NVIDIA cards currently give better performance in Resolve. We have also found that NVIDIA cards tend to be slightly more reliable (both from a hardware and driver standpoint), which is why we typically use NVIDIA over AMD unless there is a clear benefit to using an AMD card.
+
+## Does DaVinci Resolve support NVLink?
+No, NVLink does not work in DaVinci Resolve and will actually significantly reduce performance! Right now, in order to enable NVLink you have to turn on SLI which currently means that Resolve can only effectively see and use one of the two installed GPUs. This means that even if you have two GPUs, with NVLink on you will only get the performance of one card.
+
+## How do I get 10-bit HDMI or SDI display support for DaVinci Resolve?
+While all the video cards in our DaVinci Resolve workstations support 10-bit displays, if color accuracy is concern we recommend using a Blackmagic DeckLink Mini Monitor 4K and the Studio 4K 6G-SDI PCI-E cards. These video monitoring cards are specifically designed to deliver unaltered video signals to your display, resulting in the best possible video and color quality. Note that you will need a dedicated, highly accurate display that is capable of handling the FPS and resolution of your project in order to take full advantage of these cards.
+
+## Recent DaVinci Resolve GPU Articles:
+- AMD Radeon RX 9070 GRE Content Creation Review
+- Intel Arc Pro B70 Review
+- 2025 Professional GPU Content Creation Roundup
+- DaVinci Resolve Studio v20 GPU Scaling Analysis
+
+## Looking for a DaVinci Resolve Workstation?
+We build computers tailor-made for your workflow.
+
+## Don’t know where to start? We can help!
+Get in touch with our technical consultants today.
+
+## Looking for a DaVinci Resolve workstation?
+We build computers that are tailor-made for your workflow.
+
+## Don’t know where to start? We can help!
+Get in touch with one of our technical consultants today.
+
+## Memory (RAM)
+The exact amount of RAM you need is going to depend on the resolution, length, and complexity of your project, but Resolve in general is fairly light on RAM requirements. However, keep in mind that if you often work with multiple programs at the same time, you may want to have even more RAM in your system as each program will need its own chunk of RAM.
+
+## How much RAM does DaVinci Resolve need?
+The exact amount you need will depend on exactly what you are doing, but we do have a general guideline depending on the different resolutions you work with:
+Footage Resolution
+1080p
+4K
+6K
+8K
+12K
+Minimum RAM capacity
+64GB
+96GB
+128GB
+192GB
+256GB
+
+## Storage (Hard Drives)
+Storage is a commonly overlooked aspect of a video editing workstation. While the CPU or video card may be what does all the processing, if your storage isn’t able to keep up it doesn’t matter how fast those components are. What makes storage complicated is the fact that not only do you have to deal with the various types of drives available today, you also want to have them configured in a way that will maximize performance in DaVinci Resolve
+
+## What type of storage drive should I use for DaVinci Resolve?
+There are three main types of drives you might use for a video editing workstation: SSD, NVMe, and the traditional platter drive. Of these three, traditional platter drives are the slowest but are extremely affordable and available in much larger capacities than SSD or NVMe drives. Due to this, they make excellent long-term storage drives, but in most cases are not ideal to working directly off of.
+SATA SSDs are several times faster than a platter drive but are also more expensive. These drives are excellent for a wide range of tasks such as holding your OS and applications, storing media and projects you are actively working on, or as a cache/scratch drive.
+NVMe drives come in two flavors (M.2 and U.2), but either one will be significantly faster than even an SSD drive. They are about 30% more expensive than an SSD, but in return are up to five times faster! However, in most cases you will not see much of a performance increase with a NVMe drive since a modern standard SSD is already fast enough that it is rarely a performance bottleneck. High bitrate footage (~2,000 mbps or higher) is typically the only time where having your media on NVMe drive is necessary for DaVinci Resolve.
+
+## What storage configuration works best in DaVinci Resolve?
+We recommend at least a three drive configuration , with the drive types and sizes depending on your budget and desired performance level:
+- OS & Applications (SSD or NVMe) – Includes your operating system and the base DaVinci Resolve installation. An SSD is highly recommended as it will greatly improve how fast the OS and programs startup, but you can also upgrade to a faster NVMe drive for a small performance benefit.
+- Project Files (SSD, NVMe or NAS) – Keeping the project files and assets on their own drive is mostly about organization, but it does also make things easier if you ever need to either restore or reinstall your operating system. Since all the important files are on their own drive, they should be safe even if your OS becomes corrupt. In many cases, you can use either an SSD or NVMe drive for your project files, with the difference coming down to your budget and whether you need it in order to handle the bitrate of your source media for your workflow. A high-speed network storage drive is also an option, especially if you need to share access with other users in an organization.
+- Media Cache & Scratch (NVMe) – The drive that we most highly recommend defaulting to an NVMe drive is for the cache/scratch files, but even then a standard SATA SSD can certainly get the job done if using an NVMe would put you over budget. Having a dedicated drive for your media cache and scratch files can improve performance when playing and scrubbing through compositions. It also isolates high-stress cache and scratch files away from other data, so that if they cause the drive to fail prematurely all you lose is temporary data that your applications can easily regenerate as needed.
+- Optional Storage Drives (SSD or HDD) – In addition to the three drives above, some people also opt to add a number of other drives to their system. It may be multiple drives for their project files and assets, or a traditional HDD to act as an intermediate backup/archival layer before copying the data to an external drive or to an offsite backup.
+
+## Can you work from an external drive for DaVinci Resolve?
+Technically, you could keep your footage and projects on an external drive and edit directly from that drive. However, this is one of the most common causes of performance and stability issues we hear about from our customers. We highly recommend having a large enough internal drive so that you can copy all your files to a local drive before editing. External drives are terrific for backup and archiving, but not ideal to work off of.
+That analysis changes if you are looking at high-performance network-attached storage , rather than just a basic external hard drive. A serious software-defined storage system, especially one utilizing exclusively flash-based drives (rather than spinning disk drives), can absolutely be fast enough to edit directly from! We offer those types of solutions, both in the form of our Puget Storage line of servers as well as more bespoke options for high-end installations. This approach also facilitates easy sharing between various users in a studio and provides redundancy in case of a drive failure. It is important to make sure your network infrastructure is up to the challenge too!
+
+## Audio Device
+While audio may not be the primary concern for all video editors and colorists, depending what you are doing in DaVinci Resolve it can be a critical part of your editing workstation. There are a wide range of audio options to choose from including the onboard audio that is built into the motherboard, a discrete PCI-E sound card, or a USB DAC.
+
+## Is onboard audio good enough for DaVinci Resolve?
+The quality of onboard audio that comes on most motherboards has improved dramatically over the years. However, since the audio chip is on the same PCB as the rest of the motherboard, there can sometimes be issues with signal noise which can degrade the audio quality. This is not a factor if you use digital outputs for stereo or 5.1, but if you use headphones or analog speakers the quality may not be as good as what other dedicated audio devices can provide.
+
+## Is a PCI-E sound card or USB DAC better for DaVinci Resolve??
+USB DAC’s are currently our top recommendation for editing/grading workstations. Not only is the quality excellent, but there are rarely any driver conflicts with DaVinci Resolve and there are a wide range of options to choose from depending on the inputs and outputs you need. While Sound cards can provide excellent sound quality at a relatively low cost, the required software is often bloated and can sometimes cause issues with Resolve.
+
+## Frequently Asked Questions
+
+## I’m thinking of moving from Mac to PC. Can you help?
+Absolutely! Over the years we have helped quite a few of our customer make the move from Mac to PC. In fact, it is a large enough number that we have a dedicated Moving from Mac to PC? FAQ page to answer some of the more common questions we receive.
+
+## Will these systems work for the Free version of Resolve?
+From a hardware perspective, the main limitation of the free edition is that it only supports a single GPU. Either of our Resolve workstations should work great for the free edition of Resolve – just don’t waste your budget on multiple GPUs that you will not be able to use.
+
+## Are there any AI-powered features in DaVinci Resolve?
+Yes! DaVinci Resolve version 16 first introduced Blackmagic’s Neural Engine, the umbrella under which most of their features powered by machine learning reside. Many of these AI-driven tools provide ways to free up your time by automating tedious tasks: analyzing and sorting audio clips, transcribing subtitles, and smart masking or reframing just to name a few. Other features leverage AI to do a better job with processes like removing background noise from voice recordings, stabilizing video footage, and upscaling media. Blackmagic continues to include more of those tools with each update to Resolve, and all of them use local processing on your workstation.
+
+## Can I use a laptop for DaVinci Resolve?
+Yes, high-end laptops are available with sufficient speed to run Resolve well – though performance will be lower than a comparably-priced desktop workstation . As of early 2024, our Puget Mobile Workstation is a solid option for this use case, and it outperforms the MacBook Pro M3 in this application .
+
+## Do any Puget Systems support Thunderbolt?
+Yes! Our “QuickSync” Resolve workstation natively supports Intel Thunderbolt 4 – as does our new, mobile laptop workstation. Unfortunately, our other Resolve configurations do not offer that functionality at this time. If that is important for you, please check with your consultant to make sure you get the right system.
+
+## Do Puget Systems support 10-bit HDMI or SDI displays?
+Yes, our workstations support 10-bit displays! In the past, you needed to use an NVIDIA professional-grade (formerly “Quadro”) video card or a Blackmagic Decklink card to enable 10-bit support, but as of July 29th 2019 , the GeForce “Studio Driver” also supports 10-bit displays. However, if you are using a calibrated display for film or broadcast, we recommend using a Blackmagic Decklink cards as video cards do not always give 100% accurate color. We offer a variety of Decklink cards, so if you are unsure which you need, please talk with your consultant about the outputs and capabilities you need.
+
+## These systems are too big. Do you have anything more compact?
+We can certainly configure a more compact workstation if you need something that either fits in a smaller space or is easier to transport. However, be aware that they will be limited to a maximum of one GPU and potentially less total RAM & drive capacity – so they will not be quite as powerful as the systems we specifically target for DaVinci Resolve. If that interests you, we recommend contacting one of our consultants to discuss your situation .
+
+## Can I use Linux instead of Windows for DaVinci Resolve?
+While Linux can at times be the right choice, in our DaVinci Resolve 14 Performance: Windows vs Linux testing we actually found that Windows should overall give you slightly better performance. In addition, there are a number of major considerations that should be taken into account such as the learning curve of of a new operating system (if you are coming from Windows), lack of support for some hardware features, and the fact that you may need to use a Decklink or Intensity card if you want to have audio through DaVinci Resolve. Overall, we strongly recommend using Windows for this applications – but if you have a specific need for Linux, please talk to our consultants about compatibility with our systems.
+
+## I’m not sure what system hardware I should use for DaVinci Resolve. Help!
+Depending on how much you want to dig into hardware and system specs, we have a couple different ways to help. First, we have a Hardware Recommendations page specifically for DaVinci Resolve that goes over all the different major hardware components and why you would use one part over another. Alternatively, you can always contact one of our consultants and we can help you configure a system that is perfectly tailored for your workflow.
+
+## Looking for a DaVinci Resolve workstation?
+We build computers that are tailor-made for your workflow.
+
+## Don’t know where to start? We can help!
+Get in touch with one of our technical consultants today.
+
+## Related Content
+- Intel Xeon 600 Workstation Content Creation Review
+- AMD Radeon RX 9070 GRE Content Creation Review
+- When Does RAM Capacity Impact Performance?
+- Intel Arc Pro B70 Review
+
+## Latest Content
+- Photoshop On-Device Remove Tool Performance Analysis
+- How Many People Can One NVIDIA DGX Station GB300 Serve?
+- Intel Xeon 600 Workstation Content Creation Review
+- Houdini Hardware Performance: CPU and GPU Benchmarks

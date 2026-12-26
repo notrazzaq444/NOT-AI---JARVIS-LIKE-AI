@@ -1,0 +1,42 @@
+## Rules of Engagement
+Rules of engagement (ROE) in penetration testing define the contractual, technical, and legal boundaries within which an authorized security assessment must operate. These documents govern what testers may do, which systems are in scope, what techniques are permitted, and what procedures apply when a critical finding is discovered mid-engagement. Without a formally executed ROE, any offensive security activity â regardless of intent â risks crossing into unauthorized computer access under statutes including the Computer Fraud and Abuse Act ( 18 U.S.C. Â§ 1030 ).
+
+## Definition and scope
+Rules of engagement constitute the operational charter of a penetration test. They are distinct from the broader statement of work or master services agreement, though the three documents are typically executed together. Where the statement of work defines deliverables and timelines, and the master services agreement governs commercial terms, the ROE document specifies the precise operational permissions granted to the testing team.
+NIST SP 800-115, Technical Guide to Information Security Testing and Assessment , published by the National Institute of Standards and Technology, identifies planning and authorization as foundational prerequisites for any security testing engagement. The document frames authorization as a formal agreement that must identify the assessment boundaries, the individuals with authority to authorize the test, and the constraints on testing methods â all core elements of an ROE.
+The scope of an ROE can extend across network infrastructure, web applications, physical access controls, social engineering vectors, and cloud environments. Scope boundaries also define what is explicitly excluded â third-party systems, production databases containing live customer records, or specific IP ranges belonging to shared hosting providers. Exclusions carry equal legal weight as inclusions. Testers operating on penetration-testing-providers in regulated industries must account for sector-specific constraints imposed by frameworks such as PCI DSS (Payment Card Industry Data Security Standard, Requirement 11.4 ) and HIPAA ( 45 C.F.R. Â§ 164.306 ), which set baseline expectations for the depth and frequency of testing.
+
+## How it works
+A formally structured ROE is developed during pre-engagement and must be signed by an authorized representative of the target organization â not merely an IT contact â before any testing begins. The development process follows a defined sequence:
+- Scoping call and asset inventory â The client organization identifies all in-scope assets, including IP ranges, domain names, application URLs, and physical locations.
+- Authorization chain verification â The testing firm confirms that the signatory has legal authority to authorize testing, particularly for cloud-hosted assets where the infrastructure owner (e.g., an IaaS provider) may impose separate usage policies.
+- Technique classification â Permitted methods are enumerated. Commonly, ROE documents distinguish between passive reconnaissance, active scanning, exploitation, and post-exploitation lateral movement â each tier requiring explicit approval.
+- Emergency stop procedures â A named emergency contact and a defined escalation path are established. If a tester discovers active compromise by a third party or causes unintended service disruption, these procedures govern immediate notification and activity suspension.
+- Data handling protocols â Rules governing the retention, encryption, and destruction of any sensitive data encountered or extracted during the engagement are codified.
+- Reporting timelines and distribution â The ROE specifies who receives the final report, whether findings may be shared with third parties, and the retention period for raw testing artifacts.
+The PTES (Penetration Testing Execution Standard) pre-engagement phase documentation provides a widely referenced framework for ROE construction in the commercial sector, covering intelligence gathering boundaries, scope limitations, and authorization language.
+
+## Common scenarios
+ROE structures differ substantially depending on the engagement model and sector context.
+Black-box vs. white-box engagements represent the most fundamental classification distinction. In a black-box test, the tester receives minimal information â typically just a target domain or IP range â and the ROE restricts them to externally observable attack surfaces. In a white-box test, the client provides full architecture documentation, source code access, and credential sets; the ROE must explicitly enumerate what level of access is pre-granted versus earned through exploitation.
+Red team operations require more complex ROE than standard penetration tests. A red team engagement, as defined by the MITRE ATT&CK framework and operationalized in guidance from CISA , involves sustained adversarial simulation across multiple kill-chain phases. The ROE for red team operations typically designates a "white cell" â a small group of organizational defenders who know the exercise is underway â and defines conditions under which the exercise is paused or terminated (known as "no-go" conditions).
+Cloud-hosted environments introduce a tripartite authorization requirement. AWS, Microsoft Azure, and Google Cloud each publish penetration testing policies that define what testing activities are permitted on their shared infrastructure without prior approval. The ROE for cloud-scoped engagements must document compliance with the relevant cloud provider's policy alongside the client's authorization â a requirement that the AWS Penetration Testing Policy makes explicit for its platform.
+Social engineering engagements â phishing simulations, vishing campaigns, and physical intrusion tests â require separate ROE annexes that define geographic limits, identify employee categories excluded from targeting (e.g., personnel on medical leave), and specify whether deceptive pretexts may reference real executives by name.
+
+## Decision boundaries
+ROE documents establish hard decision thresholds that govern tester behavior in real time. Three boundary categories recur across professional practice.
+Destructive testing limits define whether denial-of-service techniques, data deletion, or ransomware simulation are in scope. Most commercial ROE documents explicitly prohibit destructive actions unless the client has a dedicated isolated test environment. This aligns with the guidance framework in NIST SP 800-115 , which separates "intrusive" from "non-intrusive" techniques as a planning variable.
+Third-party system boundaries require testers to halt when an attack path crosses into infrastructure owned by entities not party to the agreement. This is a legal threshold, not a preference â unauthorized access to a third-party system is a CFAA violation regardless of whether the path was discovered during an authorized engagement.
+Critical finding escalation thresholds define what severity level triggers immediate notification to the client outside of normal reporting cycles. Findings such as active ransomware deployment, exposed credentials granting access to financial systems, or evidence of prior compromise by an external actor typically trigger mandatory real-time escalation. The penetration-testing-provider network-purpose-and-scope context for these decisions reflects how different service providers operationalize escalation protocols in their standard engagement documentation.
+Understanding how ROE documents are structured, and where the boundaries between authorization and unauthorized access fall, is essential for both procurement teams selecting providers and organizations reviewing engagement outputs. A detailed examination of how providers document these standards is available through the how-to-use-this-penetration-testing-resource reference on this site.
+·    ·
+
+## References
+- 18 U.S.C. Â§ 1030
+- NIST SP 800-115, Technical Guide to Information Security Testing and Assessment
+- Requirement 11.4
+- 45 C.F.R. Â§ 164.306
+- PTES (Penetration Testing Execution Standard)
+- MITRE ATT&CK framework
+- CISA
+- AWS Penetration Testing Policy

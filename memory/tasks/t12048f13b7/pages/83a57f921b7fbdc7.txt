@@ -1,0 +1,48 @@
+This is a potential security issue, you are being redirected to https://csrc.nist.gov .
+Official websites use .gov A .gov website belongs to an official government
+                            organization in the United States.
+Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to
+                            the .gov website. Share sensitive information only on official,
+                            secure websites.
+- Projects
+- Publications Expand or Collapse Drafts for Public Comment All Public Drafts NIST Special Publications (SPs) FIPS NIST interagency/internal reports (NISTIRs) ITL Bulletins White Papers Journal Articles Conference Papers Books
+- Drafts for Public Comment
+- All Public Drafts
+- NIST Special Publications (SPs)
+- FIPS
+- NIST interagency/internal reports (NISTIRs)
+- ITL Bulletins
+- White Papers
+- Journal Articles
+- Conference Papers
+- Books
+- Topics Expand or Collapse Security & Privacy Applications Technologies Sectors Laws & Regulations Activities & Products
+- Security & Privacy
+- Applications
+- Technologies
+- Sectors
+- Laws & Regulations
+- Activities & Products
+- News & Updates
+- Events
+- Glossary
+- FAQ
+- About CSRC Expand or Collapse Computer Security Division Cryptographic Technology Software Security Group Hardware Security Group Security Engineering and Risk Management Applied Cybersecurity Division Cybersecurity and Privacy Applications National Cybersecurity Center of Excellence (NCCoE) National Initiative for Cybersecurity Education (NICE) Contact Us
+- Cryptographic Technology
+- Software Security Group
+- Hardware Security Group
+- Security Engineering and Risk Management
+- Cybersecurity and Privacy Applications
+- National Cybersecurity Center of Excellence (NCCoE)
+- National Initiative for Cybersecurity Education (NICE)
+
+## Red Team/Blue Team Approach
+A group of people authorized and organized to emulate a potential adversary’s attack or exploitation capabilities against an enterprise’s security posture. The Red Team’s objective is to improve enterprise Information Assurance by demonstrating the impacts of successful attacks and by demonstrating what works for the defenders (i.e., the Blue Team) in an operational environment.
+1. The group responsible for defending an enterprise’s use of information systems by maintaining its security posture against a group of mock attackers (i.e., the Red Team). Typically the Blue Team and its supporters must defend against real or simulated attacks 1) over a significant period of time, 2) in a representative operational context (e.g., as part of an operational exercise), and 3) according to rules established and monitored with the help of a neutral group refereeing the simulation or exercise (i.e., the White Team).  
+2. The term Blue Team is also used for defining a group of individuals that conduct operational network vulnerability evaluations and provide mitigation techniques to customers who have a need for an independent technical review of their network security posture. The Blue Team identifies security threats and risks in the operating environment, and in cooperation with the customer, analyzes the network environment and its current state of security readiness. Based on the Blue Team findings and expertise, they provide recommendations that integrate into an overall community security solution to increase the customer's cyber security readiness posture. Often a Blue Team is employed by itself or prior to a Red Team employment to ensure that the customer's networks are as secure as possible before having the Red Team test the systems. Sources: NISTIR 7622
+
+## About
+See the identified Source document to understand each term-definition pair in its proper context.
+Send inquiries about terminology to the Source's authors; NIST publications will usually include a contact email for that Source.
+For other inquiries, such as comments about the Glossary's presentation and functionality, use this link .
+See the Glossary homepage for more guidance.

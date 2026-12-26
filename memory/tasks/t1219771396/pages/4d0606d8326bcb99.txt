@@ -1,0 +1,49 @@
+- Downloads
+- Login
+- Tenable Cloud
+- Tenable Community & Support
+- Tenable University
+- Login
+- Settings
+- Theme
+- Tenable Nessus
+- Tenable Nessus Agent
+- Tenable Network Monitor
+- Tenable Security Center
+- Tenable Cloud Security
+- Integrations
+- Sensor Proxy
+- Tenable Core
+- Tenable OT Security
+- Tenable Identity Exposure
+- Frictionless
+- Compliance & Audit Files
+- Tenable Patch Management
+- Tenable Nessus
+- Tenable Nessus Agent
+- Tenable Network Monitor
+- Tenable Security Center
+- Tenable Cloud Security
+- Integrations
+- Sensor Proxy
+- Tenable Core
+- Tenable OT Security
+- Tenable Identity Exposure
+- Frictionless
+- Compliance & Audit Files
+- Tenable Patch Management
+
+## Tenable Nessus
+
+## Download and Install Nessus
+
+## Start and Setup Nessus
+Open Nessus and follow setup wizard to finish setting up Nessus
+
+## Getting Started
+Check out our documentation for Nessus
+
+## Summary
+Release Date: Nov 17, 2026
+Release Notes: Tenable Nessus 10.12.7 Release Notes
+Signing Keys:

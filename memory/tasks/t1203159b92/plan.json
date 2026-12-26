@@ -1,0 +1,49 @@
+{
+ "goal": "Research major global ocean conservation organizations, their primary initiatives, and recent achievements.",
+ "language": "Hinglish",
+ "complete": "A summary of top global ocean conservation organizations (like Oceana, Mission Blue, WWF, Ocean Conservancy), their core initiatives, and their latest major achievements or milestones.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What are the major global ocean conservation organizations?",
+   "queries": [
+    "major global ocean conservation organizations",
+    "top marine conservation NGOs worldwide"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What are the primary initiatives and recent achievements of Oceana and Ocean Conservancy?",
+   "queries": [
+    "Oceana campaigns and recent achievements ocean conservation",
+    "Ocean Conservancy recent accomplishments and initiatives"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What are the key programs and recent successes of WWF marine and Mission Blue?",
+   "queries": [
+    "WWF marine program recent achievements ocean conservation",
+    "Mission Blue Hope Spots recent updates achievements"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

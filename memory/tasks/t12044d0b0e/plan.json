@@ -1,0 +1,65 @@
+{
+ "goal": "Research and categorize common cybersecurity tools while emphasizing ethical use and practical application for a grey-hat perspective.",
+ "language": "Hinglish",
+ "complete": "A detailed report covering key hacking tools across reconnaissance, scanning, exploitation, and cracking categories, including their educational purpose, legal boundaries, and ethical guidelines for grey-hat practitioners.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What are the core categories of ethical hacking tools and their primary use cases?",
+   "queries": [
+    "standard categories of ethical hacking tools",
+    "reconaissance scanning exploitation post-exploitation tools list"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What is the legal and ethical framework for using tools like Nmap, Metasploit, and Burp Suite?",
+   "queries": [
+    "legal vs illegal use of hacking tools",
+    "ethical hacking authorization requirements",
+    "grey hat hacker ethical boundaries"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "How do practitioners safely learn and test these tools?",
+   "queries": [
+    "best platforms to practice ethical hacking legally",
+    "how to build a home lab for cybersecurity practice",
+    "legal sandbox for pen testing"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "What are the common tools in reconnaissance, scanning, exploitation, and cracking?",
+   "queries": [
+    "Nmap Wireshark Metasploit Burp Suite John the Ripper practical applications",
+    "top open source cybersecurity tools for education"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

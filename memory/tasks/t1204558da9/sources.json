@@ -1,0 +1,121 @@
+{
+ "https://www.blackmagicdesign.com/products/davinciresolve": {
+  "n": 1,
+  "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+  "title": "DaVinci Resolve | Blackmagic Design",
+  "read": true,
+  "page": "88507c29239d5b57.txt"
+ },
+ "https://www.videohelp.com/software/DaVinci-Resolve": {
+  "n": 2,
+  "url": "https://www.videohelp.com/software/DaVinci-Resolve",
+  "title": "VideoHelp",
+  "read": true,
+  "page": "7d5be879895768aa.txt"
+ },
+ "https://learn.oreateai.com/learn/7-best-free-photo-editing-software-for-every-skill-level-in-2026": {
+  "n": 3,
+  "url": "https://learn.oreateai.com/learn/7-best-free-photo-editing-software-for-every-skill-level-in-2026",
+  "title": "7 Best Free Photo Editing Software for Every Skill Level in 2026 | Oreate AI Guides",
+  "read": true,
+  "page": "379592c2b00afb7e.txt"
+ },
+ "https://petapixel.com/best-free-raw-editing-programs": {
+  "n": 4,
+  "url": "https://petapixel.com/best-free-raw-editing-programs/",
+  "title": "The Best Free RAW Photo Editing Programs in 2026 | PetaPixel",
+  "read": true,
+  "page": "01c4b83380366784.txt"
+ },
+ "https://code.visualstudio.com": {
+  "n": 5,
+  "url": "https://code.visualstudio.com/",
+  "title": "Visual Studio Code - Build what comes next",
+  "read": true,
+  "page": "be6b5fa4cbe5a9ad.txt"
+ },
+ "https://vscodium.com": {
+  "n": 6,
+  "url": "https://vscodium.com/",
+  "title": "VSCodium - Open Source Binaries of VSCode",
+  "read": true,
+  "page": "efdfbbe140cfbde4.txt"
+ },
+ "https://www.itechguides.com/compare/vscodium-vs-cursor": {
+  "n": 7,
+  "url": "https://www.itechguides.com/compare/vscodium-vs-cursor/",
+  "title": "VSCodium vs Cursor (2026): Which Is Better?",
+  "read": false,
+  "page": ""
+ },
+ "https://code.visualstudio.com/Docs/supporting/requirements": {
+  "n": 8,
+  "url": "https://code.visualstudio.com/Docs/supporting/requirements",
+  "title": "Requirements for Visual Studio Code",
+  "read": true,
+  "page": "43ef15de556a6cfa.txt"
+ },
+ "https://www.blackmagicdesign.com/products/davinciresolve/techspecs": {
+  "n": 9,
+  "url": "https://www.blackmagicdesign.com/products/davinciresolve/techspecs",
+  "title": "DaVinci Resolve – Tech Specs | Blackmagic Design",
+  "read": true,
+  "page": "fb299f28b7d7e33e.txt"
+ },
+ "https://www.pugetsystems.com/solutions/video-editing-workstations/davinci-resolve/hardware-recommendations": {
+  "n": 10,
+  "url": "https://www.pugetsystems.com/solutions/video-editing-workstations/davinci-resolve/hardware-recommendations/",
+  "title": "Hardware Recommendations for DaVinci Resolve | Puget Systems",
+  "read": true,
+  "page": "45573a121cda1b36.txt"
+ },
+ "https://gimp.cc/faq/gimp-ram-requirements.html": {
+  "n": 11,
+  "url": "https://gimp.cc/faq/gimp-ram-requirements.html",
+  "title": "How Much RAM Does GIMP Need? Real Requirements | GIMP.cc",
+  "read": true,
+  "page": "89050aab18aa7627.txt"
+ },
+ "https://ramcharts.com/guides/how-much-ram-for-programming": {
+  "n": 12,
+  "url": "https://ramcharts.com/guides/how-much-ram-for-programming/",
+  "title": "How much RAM do you need for programming and software development?",
+  "read": true,
+  "page": "293a4a983ca37383.txt"
+ },
+ "https://maketecheasier.com/visual-studio-code-vs-vscodium": {
+  "n": 13,
+  "url": "https://maketecheasier.com/visual-studio-code-vs-vscodium/",
+  "title": "Visual Studio Code vs VSCodium: What's the Difference? - Make Tech Easier",
+  "read": true,
+  "page": "f7aff896fcf01b0f.txt"
+ },
+ "https://github.com/VSCodium/vscodium": {
+  "n": 14,
+  "url": "https://github.com/VSCodium/vscodium",
+  "title": "GitHub - VSCodium/vscodium: binary releases of VS Code without MS branding/telemetry/licensing · GitHub",
+  "read": true,
+  "page": "002098cb7d1ccc85.txt"
+ },
+ "https://aicodereview.cc/blog/codiumai-vs-codium": {
+  "n": 15,
+  "url": "https://aicodereview.cc/blog/codiumai-vs-codium/",
+  "title": "CodiumAI vs Codium (Open Source): They Are NOT the Same | ACR",
+  "read": true,
+  "page": "6f07d732907b5c7b.txt"
+ },
+ "https://www.provideocoalition.com/the-new-davinci-resolve-21-photo-page": {
+  "n": 16,
+  "url": "https://www.provideocoalition.com/the-new-davinci-resolve-21-photo-page/",
+  "title": "The New DaVinci Resolve 21 Photo Page by Oliver Peters - ProVideo Coalition",
+  "read": true,
+  "page": "e2014594a957a980.txt"
+ },
+ "https://tech.yahoo.com/computing/articles/did-davinci-resolve-just-kill-060000480.html": {
+  "n": 17,
+  "url": "https://tech.yahoo.com/computing/articles/did-davinci-resolve-just-kill-060000480.html",
+  "title": "Did DaVinci Resolve just kill Lightroom with its new photo editing tools?",
+  "read": true,
+  "page": "5993c2916e67b1f7.txt"
+ }
+}

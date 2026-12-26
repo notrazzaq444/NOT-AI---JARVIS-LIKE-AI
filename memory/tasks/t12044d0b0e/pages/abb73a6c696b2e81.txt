@@ -1,0 +1,24 @@
+Understanding how malicious actors infiltrate networks is the first step to building resilient infrastructure.
+To help developers and aspiring security analysts learn the fundamentals of offensive security legally and safely, we just released How Ethical Hackers Actually Break Into Systems on the freeCodeCamp.org YouTube channel.
+Taught by cybersecurity instructor Declan Middleton, this 2.5 hour crash course walks through terminal navigation, target reconnaissance, vulnerability assessment, web exploitation, and automation scripting against a dedicated Capture The Flag (CTF) virtual machine.
+
+## Core Skills Covered
+- Linux and Terminal Operations Master command line navigation, permission modeling, user management, and process execution inside Parrot OS.
+- Network Reconnaissance with Nmap Scan target IPs to identify active hosts, open ports, running services, and specific software versions using stealth and decoy flags.
+- Web Content Discovery and Fuzzing Enumerate hidden directories, files, and endpoints using tools such as Dirsearch, FFuF, WhatWeb, and Nikto.
+- Request Analysis and Exploitation with Burp Suite Intercept, inspect, and modify HTTP requests to audit authentication workflows and execute file upload attacks with webshells.
+- Automated Security Tooling in Bash and Python Write custom reconnaissance scripts to automate socket connections, banner grabbing, and HTTP header parsing without manual overhead.
+Watch the full tutorial on the freeCodeCamp.org YouTube channel to set up your isolated lab and practice ethical hacking techniques from scratch (3-hour watch).
+Recommended courses from our partners (sidebar)
+- On Scrimba Command Line Basics Ajo Borgvold 1h 41m 1 hour 41 minutes Beginner View course (opens in a new tab)
+- On Scrimba Learn Class Components in React Bob Ziroll 1h 20m 1 hour 20 minutes Intermediate Certificate View course (opens in a new tab)
+- On Udemy Start Ethical Hacking with Parrot Security OS (Alt. to Kali) Seyed Farshid Miri and Seyed Farhad Miri 4.6 out of 5 stars (576) from 576 ratings 2h 2 hours Beginner View course (opens in a new tab)
+- On Udemy Complete Ethical Hacking Bootcamp Andrei Neagoie and Aleksa Tamburkovski 4.6 out of 5 stars (19,492) from 19,492 ratings 1d 4h 1 day 4 hours 45 minutes Beginner Certificate View course (opens in a new tab)
+I'm a teacher and developer with freeCodeCamp.org. I run the freeCodeCamp.org YouTube channel.
+If this article was helpful, .
+Learn to code for free. freeCodeCamp's open source curriculum has helped more than 40,000 people get jobs as developers. Get started
+Recommended courses from our partners
+- On Scrimba Command Line Basics Ajo Borgvold 1h 41m 1 hour 41 minutes Beginner View course (opens in a new tab)
+- On Scrimba Learn Class Components in React Bob Ziroll 1h 20m 1 hour 20 minutes Intermediate Certificate View course (opens in a new tab)
+- On Udemy Start Ethical Hacking with Parrot Security OS (Alt. to Kali) Seyed Farshid Miri and Seyed Farhad Miri 4.6 out of 5 stars (576) from 576 ratings 2h 2 hours Beginner View course (opens in a new tab)
+- On Udemy Complete Ethical Hacking Bootcamp Andrei Neagoie and Aleksa Tamburkovski 4.6 out of 5 stars (19,492) from 19,492 ratings 1d 4h 1 day 4 hours 45 minutes Beginner Certificate View course (opens in a new tab)

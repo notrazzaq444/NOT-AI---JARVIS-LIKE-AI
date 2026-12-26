@@ -1,0 +1,49 @@
+{
+ "goal": "Research different types of hacking, key concepts, and basic methodologies for educational purposes.",
+ "language": "Hinglish",
+ "complete": "A comprehensive educational overview explaining different types of hackers (white hat, black hat, grey hat), key cybersecurity and hacking concepts (vulnerability, exploit, payload, threat), and the standard multi-step penetration testing methodology (reconnaissance, scanning, gaining access, maintaining access, covering tracks).",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What are the different types of hackers based on their intent?",
+   "queries": [
+    "types of hackers white hat black hat grey hat definitions",
+    "ethical hacking vs malicious hacking categories"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What are the key concepts and terminology in ethical hacking?",
+   "queries": [
+    "key concepts in ethical hacking vulnerability exploit payload",
+    "cybersecurity core terminology threat risk attack vector"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What is the basic methodology or phases of ethical hacking / penetration testing?",
+   "queries": [
+    "phases of ethical hacking penetration testing methodology CEH",
+    "reconnaissance scanning gaining access maintaining access covering tracks"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+- Report this post
+Common Terms in Cyber Security #Vulnerability - **Definition**: A vulnerability is a weakness in a system, software, or network that can be exploited by a threat actor to gain unauthorized access, cause damage, or perform malicious activities. 
+  - **Examples**: Unpatched software, misconfigured systems, or weak passwords. #Exploit - **Definition**: An exploit is a piece of code or a method used to take advantage of a vulnerability in a system. The exploit can enable the attacker to execute malicious actions, such as gaining control over the system, stealing data, or disrupting services.
+  - **Examples**: Exploits can target specific vulnerabilities like a buffer overflow, SQL injection, or cross-site scripting (XSS). #Payload - **Definition**: A payload is the component of an exploit that carries out the intended malicious activity after the vulnerability has been exploited. The payload might install malware, create a backdoor, or steal sensitive information.
+  - **Examples**: Payloads can be a piece of malware, a shellcode, or any other form of malicious software that is executed after the exploit is successful. #Daisy Chaining
+  - **Definition**: Daisy chaining refers to the process where attackers exploit multiple vulnerabilities in a sequence to gain deeper access into a system or network. Each vulnerability exploited leads to the discovery or exploitation of another, often escalating privileges or moving laterally within the network.
+  - **Examples**: An attacker might first exploit a weak password to gain access to a user account, then exploit a vulnerability in the system to gain admin privileges, and finally, use those privileges to deploy ransomware across the network. #Zero -Day Attack
+  - **Definition**: A zero-day attack targets a vulnerability that is unknown to the software vendor or security community. Since no patch or fix is available, these attacks are particularly dangerous. The term "zero-day" refers to the fact that the vendor has had zero days to address and fix the vulnerability.
+  - **Examples**: An attacker discovers a vulnerability in widely used software and immediately exploits it, often before the vendor is even aware of the flaw. #Summary - **Vulnerability**: The weakness.
+- **Exploit**: The method or tool used to attack the vulnerability.
+- **Payload**: The malicious code delivered by the exploit.
+- **Daisy Chaining**: Chaining multiple exploits to achieve greater access.
+- **Zero-Day Attack**: Exploiting an unknown vulnerability before a patch is available.
+- Report this comment
+Useful tips👍
+To view or add a comment, sign in

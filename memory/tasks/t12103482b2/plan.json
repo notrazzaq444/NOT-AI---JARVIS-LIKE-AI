@@ -1,0 +1,48 @@
+{
+ "goal": "Compare 5 major productivity software tools on key features, limitations, and workflow simplification, and recommend one for BOSS.",
+ "language": "Hinglish",
+ "complete": "A comparison of 5 major productivity software tools (e.g., Notion, ClickUp, Asana, Monday.com, Todoist or similar), highlighting features, limitations, workflow simplification impact, a comparison table, and a clear recommendation for BOSS.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "Identify 5 major productivity software tools and their core features and limitations.",
+   "queries": [
+    "top productivity software 2026 features limitations",
+    "best productivity tools comparison"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "Analyze how each tool simplifies workflows and integrates features.",
+   "queries": [
+    "how productivity tools simplify workflows comparison",
+    "best workflow management software features"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "Formulate a tailored recommendation for BOSS based on efficiency.",
+   "queries": [
+    "best productivity app for efficient workflow automation"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

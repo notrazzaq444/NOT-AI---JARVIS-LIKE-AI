@@ -1,0 +1,61 @@
+- Courses
+- Tutorials
+- Interview Prep
+- DSA
+- Practice Problems
+- C
+- C++
+- Java
+- Python
+- JavaScript
+- Data Science
+- Machine Learning
+- Courses
+- Linux
+- DevOps
+
+## Hackers and Their Types
+Hackers are individuals who exploit technical skills to access computer systems or networks, either to cause harm or to strengthen security. Recognizing different hacker types and their methods is key to safeguarding data and systems.
+
+## Primary Types of Hackers
+Hackers can target systems for various reasons, such as stealing money, accessing confidential data, showcasing technical skills or collecting intelligence. They are commonly categorized into three main types.
+
+## Black Hat Hackers
+Black hat hackers are malicious individuals who break into systems to steal information, damage networks or gain financial benefits.
+- Carry out illegal hacking activities by exploiting system vulnerabilities for personal profit, financial gain, or reputation.
+- Example: A hacker deploys ransomware to encrypt company servers and demand Bitcoin payment.
+
+## White Hat Hackers
+White hat hackers, also known as ethical hackers, use their hacking skills to help organizations improve cybersecurity by identifying vulnerabilities before attackers can exploit them.
+- Work legally and ethically to strengthen organizational security by performing penetration testing and comprehensive security assessments.
+- Example: An ethical hacker uses penetration testing tools like Metasploit to detect security flaws in a web application.
+
+## Gray Hat Hackers
+Gray hat hackers operate between ethical and malicious hacking. They may access systems without permission but usually do not intend to cause harm.
+- May violate policies to identify vulnerabilities but typically disclose discovered security flaws responsibly or publicly to improve security awareness.
+- Example: A hacker discovers an exposed database online and privately reports the vulnerability to the organization.
+
+## Other Types of Hackers
+Beyond the main categories, hackers can take diverse forms depending on their skills, motivations and targets.
+- Script Kiddies : Inexperienced hackers who rely on pre-made tools or scripts to carry out attacks, often motivated by curiosity, thrill or recognition rather than expertise.
+- Green Hat Hackers : Beginners eager to learn hacking and cybersecurity, frequently seeking mentorship from experienced hackers to develop their skills.
+- Blue Hat Hackers : External security testers brought in to identify vulnerabilities before software or systems are launched, helping prevent potential exploits.
+- Red Hat Hackers : Vigilante hackers who target malicious actors directly, using aggressive methods to disrupt or neutralize cybercriminal activities.
+- State or Nation-Sponsored Hackers : Highly trained professionals employed by governments to conduct cyber operations for intelligence, espionage or national security purposes.
+- Hacktivists : Individuals who leverage hacking to promote political, social or environmental causes, often by disrupting organizations or exposing sensitive information.
+- Malicious Insiders or Whistleblowers : People within an organization who exploit legitimate access to internal systems, potentially leaking data for personal gain, protest or ethical reasons.
+
+## Devices That Are Most Vulnerable To Hacking
+- Smart Devices : Smartphones and IoT gadgets are easy targets due to constant connectivity and software variations.
+- Webcams : Hackers use Remote Access Trojans (RATs) to spy, record and steal on-camera activity.
+- Routers : Compromised routers allow attackers to control network traffic, launch DDoS attacks or steal data.
+- Jailbroken or Rooted Phones: Removing system restrictions exposes devices to apps and threats outside secure app stores.
+
+## Prevention From Getting Hacked
+- Software Updates : Turn on automatic updates to fix vulnerabilities before hackers exploit them.
+- Use Different Passwords : Strong, unique passwords reduce the impact if one account is compromised.
+- HTTPS Encryption : Check for “https://” to ensure the website encrypts your data.
+- Avoid Strange Links : Do not click suspicious ads, email links or unknown attachments.
+- Change Default Passwords : Replace default device passwords to prevent attackers from easily breaking in.
+
+## Explore

@@ -1,0 +1,64 @@
+{
+ "goal": "Provide a comprehensive educational overview of different types of hacking, core cybersecurity concepts, and standard penetration testing/ethical hacking methodologies.",
+ "language": "English",
+ "complete": "A detailed educational guide explaining the categories of hackers (White Hat, Black Hat, Grey Hat, Red/Blue Teams), foundational cybersecurity concepts (CIA Triad, Vulnerability vs. Exploit, Zero-Day, Attack Vectors), standard ethical hacking methodologies (NIST SP 800-115, CEH 5-phase methodology, MITRE ATT&CK framework), common attack categories (Web Application, Network, Social Engineering), and legal/ethical boundary guidelines.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What are the primary classifications of hackers and security roles in ethical hacking?",
+   "queries": [
+    "hacker classifications white hat black hat grey hat ethical hacking",
+    "red team blue team purple team cybersecurity roles"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What are the foundational key concepts and terminology in cybersecurity and ethical hacking?",
+   "queries": [
+    "core cybersecurity terminology CIA triad vulnerability exploit payload",
+    "zero day attack vector attack surface threat modeling definitions"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What are the standard methodologies and phases of ethical hacking and penetration testing?",
+   "queries": [
+    "ethical hacking methodology reconnaissance scanning exploitation persistence reporting",
+    "NIST SP 800-115 technical guide to information security testing and assessment",
+    "MITRE ATT&CK enterprise tactics technique overview"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "What are the main categories of cyber attacks and common technical vectors?",
+   "queries": [
+    "OWASP top 10 web application security risks overview",
+    "common network attack vectors phishing SQL injection cross site scripting man in the middle"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

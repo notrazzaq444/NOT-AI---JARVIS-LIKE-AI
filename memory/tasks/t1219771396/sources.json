@@ -1,0 +1,107 @@
+{
+ "https://nmap.org/download": {
+  "n": 1,
+  "url": "https://nmap.org/download",
+  "title": "Download the Free Nmap Security Scanner for Linux/Mac/Windows",
+  "read": true,
+  "page": "875c2820d1a34ea2.txt"
+ },
+ "https://www.wireshark.org/download.html": {
+  "n": 2,
+  "url": "https://www.wireshark.org/download.html",
+  "title": "Wireshark • Go Deep | Download",
+  "read": true,
+  "page": "aead88986998f061.txt"
+ },
+ "https://github.com/robertdavidgraham/masscan": {
+  "n": 3,
+  "url": "https://github.com/robertdavidgraham/masscan",
+  "title": "GitHub - robertdavidgraham/masscan: TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes. · GitHub",
+  "read": true,
+  "page": "d6905a459052b537.txt"
+ },
+ "https://openvas.org": {
+  "n": 4,
+  "url": "https://openvas.org/",
+  "title": "OPENVAS - Open Vulnerability Assessment Scanner",
+  "read": true,
+  "page": "48d414fdb30177c5.txt"
+ },
+ "https://www.greenbone.net/en/openvas-free": {
+  "n": 5,
+  "url": "https://www.greenbone.net/en/openvas-free/",
+  "title": "OPENVAS FREE: Get Your Free Download",
+  "read": true,
+  "page": "fc2d9f98202219d8.txt"
+ },
+ "https://www.tenable.com/downloads/nessus?loginAttempted=true": {
+  "n": 6,
+  "url": "https://www.tenable.com/downloads/nessus?loginAttempted=true",
+  "title": "Download Tenable Nessus | Tenable®",
+  "read": true,
+  "page": "4d0606d8326bcb99.txt"
+ },
+ "https://www.tenable.com/downloads/nessus": {
+  "n": 6,
+  "url": "https://www.tenable.com/downloads/nessus?loginAttempted=true",
+  "title": "Download Tenable Nessus | Tenable®",
+  "read": true,
+  "page": "4d0606d8326bcb99.txt"
+ },
+ "https://github.com/sullo/nikto": {
+  "n": 7,
+  "url": "https://github.com/sullo/nikto",
+  "title": "GitHub - sullo/nikto: Nikto web server scanner · GitHub",
+  "read": true,
+  "page": "279144e43a544bd4.txt"
+ },
+ "https://hashcat.net/hashcat": {
+  "n": 8,
+  "url": "https://hashcat.net/hashcat/",
+  "title": "hashcat - advanced password recovery",
+  "read": true,
+  "page": "63cca7d334c0f645.txt"
+ },
+ "https://hashcat.net": {
+  "n": 8,
+  "url": "https://hashcat.net/hashcat/",
+  "title": "hashcat - advanced password recovery",
+  "read": true,
+  "page": "63cca7d334c0f645.txt"
+ },
+ "https://www.rapid7.com/products/metasploit/download": {
+  "n": 9,
+  "url": "https://www.rapid7.com/products/metasploit/download/",
+  "title": "Metasploit Download: Most Used Pen Testing Tool - Rapid7",
+  "read": true,
+  "page": "c24967bb4fd60619.txt"
+ },
+ "https://github.com/rapid7/metasploit-framework": {
+  "n": 10,
+  "url": "https://github.com/rapid7/metasploit-framework",
+  "title": "GitHub - rapid7/metasploit-framework: Metasploit Framework · GitHub",
+  "read": true,
+  "page": "1935fe06f61a7dc0.txt"
+ },
+ "https://portswigger.net/burp/communitydownload": {
+  "n": 11,
+  "url": "https://portswigger.net/burp/communitydownload",
+  "title": "Download Burp Suite Community Edition - PortSwigger",
+  "read": true,
+  "page": "05ab7b0866039d97.txt"
+ },
+ "https://portswigger.net/burp/downloads": {
+  "n": 12,
+  "url": "https://portswigger.net/burp/downloads",
+  "title": "Download Burp Suite - PortSwigger",
+  "read": true,
+  "page": "fc3988948b2ede14.txt"
+ },
+ "https://www.zaproxy.org/download": {
+  "n": 13,
+  "url": "https://www.zaproxy.org/download/",
+  "title": "ZAP – Download",
+  "read": true,
+  "page": "bedae499628150ea.txt"
+ }
+}

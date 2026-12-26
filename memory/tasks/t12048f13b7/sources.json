@@ -1,0 +1,121 @@
+{
+ "https://www.avast.com/c-hacker-types": {
+  "n": 1,
+  "url": "https://www.avast.com/c-hacker-types",
+  "title": "Hacker Types: Black Hat, White Hat, Gray Hat & More",
+  "read": true,
+  "page": "261ea879dd2ace15.txt"
+ },
+ "https://csrc.nist.gov/glossary/term/Red_Team_Blue_Team_Approach": {
+  "n": 2,
+  "url": "https://csrc.nist.gov/glossary/term/Red_Team_Blue_Team_Approach",
+  "title": "Red Team/Blue Team Approach - Glossary | CSRC",
+  "read": true,
+  "page": "83a57f921b7fbdc7.txt"
+ },
+ "https://www.sentinelone.com/cybersecurity-101/cybersecurity/cia-triad": {
+  "n": 3,
+  "url": "https://www.sentinelone.com/cybersecurity-101/cybersecurity/cia-triad/",
+  "title": "What is the CIA (Confidentiality, Integrity and Availability) Triad?",
+  "read": true,
+  "page": "fbfb2eb6321a71f2.txt"
+ },
+ "https://nhimg.org/cia-triad-guide": {
+  "n": 4,
+  "url": "https://nhimg.org/cia-triad-guide",
+  "title": "CIA Triad: Confidentiality, Integrity and Availability",
+  "read": true,
+  "page": "b6ee513917713c89.txt"
+ },
+ "https://www.linkedin.com/posts/faiqa-qadeer-0279a821b_vulnerability-exploit-payload-activity-7229806916091211776-ZKKd": {
+  "n": 5,
+  "url": "https://www.linkedin.com/posts/faiqa-qadeer-0279a821b_vulnerability-exploit-payload-activity-7229806916091211776-ZKKd",
+  "title": "#vulnerability #exploit #payload #daisy #zero #summary | Faiqa Qadeer",
+  "read": true,
+  "page": "f0077634ec89478d.txt"
+ },
+ "https://www.techtarget.com/news/virus-computer-virus/837319": {
+  "n": 6,
+  "url": "https://www.techtarget.com/news/virus-computer-virus/837319/",
+  "title": "virus (computer virus) | TechTarget",
+  "read": true,
+  "page": "f398554c6f497ad4.txt"
+ },
+ "https://zvelo.com/network-security-malicious-threats-and-common-computer-definitions": {
+  "n": 7,
+  "url": "https://zvelo.com/network-security-malicious-threats-and-common-computer-definitions/",
+  "title": "Network Security, Malicious Threats, and Common Computer Definitions",
+  "read": true,
+  "page": "80885319e12c9da9.txt"
+ },
+ "https://github.com/paulveillard/cybersecurity-zero-day": {
+  "n": 8,
+  "url": "https://github.com/paulveillard/cybersecurity-zero-day",
+  "title": "GitHub - paulveillard/cybersecurity-zero-day: An ongoing & curated collection of awesome software best practices and techniques, libraries and frameworks, E-books and videos, websites, blog posts, links to github Repositories, technical guidelines and important resources about Zero-day attack and ex",
+  "read": true,
+  "page": "d2ddebe4cf576b93.txt"
+ },
+ "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf": {
+  "n": 9,
+  "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf",
+  "title": "Technical Guide to Information Security Testing and Assessment (NIST SP 800-115)",
+  "read": true,
+  "page": "9e4ad2d94963dc1e.txt"
+ },
+ "https://kirkpatrickprice.com/blog/stages-of-penetration-testing-according-to-ptes": {
+  "n": 10,
+  "url": "https://kirkpatrickprice.com/blog/stages-of-penetration-testing-according-to-ptes/",
+  "title": "The 7 Stages of Penetration Testing According to PTES I KirkpatrickPrice",
+  "read": true,
+  "page": "d5d6717728db8109.txt"
+ },
+ "https://attack.mitre.org/tactics/enterprise": {
+  "n": 11,
+  "url": "https://attack.mitre.org/tactics/enterprise/",
+  "title": "Tactics - Enterprise | MITRE ATT&CK®",
+  "read": true,
+  "page": "be34fb5f9dbeea9f.txt"
+ },
+ "https://phoenixnap.com/blog/types-of-cyber-attacks": {
+  "n": 12,
+  "url": "https://phoenixnap.com/blog/types-of-cyber-attacks",
+  "title": "16 Types of Cyber Attacks",
+  "read": true,
+  "page": "82bba5b9809d26d5.txt"
+ },
+ "https://phoenixnap.com/blog/https://phoenixnap.com/blog/types-of-cyber-attacks": {
+  "n": 13,
+  "url": "https://phoenixnap.com/blog/https://phoenixnap.com/blog/types-of-cyber-attacks",
+  "title": "16 Types of Cyber Attacks | phoenixNAP Blog",
+  "read": false,
+  "page": ""
+ },
+ "https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks": {
+  "n": 14,
+  "url": "https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/",
+  "title": "Types of Cyberattacks",
+  "read": true,
+  "page": "d6e8087ada99e02d.txt"
+ },
+ "https://www.fortect.com/malware-damage/12-common-cyberattacks-and-how-to-prevent-them": {
+  "n": 15,
+  "url": "https://www.fortect.com/malware-damage/12-common-cyberattacks-and-how-to-prevent-them/",
+  "title": "12 Common Cyberattacks and How to Prevent Them",
+  "read": true,
+  "page": "08f52e8015667334.txt"
+ },
+ "https://penetrationtestingauthority.com/rules-of-engagement-penetration-testing": {
+  "n": 16,
+  "url": "https://penetrationtestingauthority.com/rules-of-engagement-penetration-testing/",
+  "title": "Rules of Engagement in Penetration Testing | Penetration Testing",
+  "read": true,
+  "page": "ddb41a3bcd71660c.txt"
+ },
+ "https://ctfacademy.github.io/other/ethics.htm": {
+  "n": 17,
+  "url": "https://ctfacademy.github.io/other/ethics.htm",
+  "title": "CTF Academy : Cybersecurity Ethics",
+  "read": true,
+  "page": "c1e5feee6673cdc7.txt"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "goal": "Identify the best free software for video editing, photo editing, and coding.",
+ "language": "Hinglish",
+ "complete": "A comprehensive list of top-rated, completely free software for each category, explaining why each is the best choice, including pros, cons, and system requirements.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What is the best free professional-grade video editing software?",
+   "queries": [
+    "best free video editing software for PC 2026",
+    "DaVinci Resolve vs Shotcut vs Kdenlive 2026"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What is the best free photo editing software for professional work?",
+   "queries": [
+    "best free photo editing software like Photoshop 2026",
+    "GIMP vs Paint.NET vs Photopea review"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What is the best free code editor/IDE for developers?",
+   "queries": [
+    "best free code editor for programming 2026",
+    "VS Code vs Cursor vs VSCodium pros and cons"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

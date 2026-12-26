@@ -1,0 +1,329 @@
+{
+ "id": "t1203159b92",
+ "agent": "researcher",
+ "title": "Research major global ocean conservation organizations and summariz…",
+ "task": "Research major global ocean conservation organizations and summarize their primary initiatives and recent achievements.",
+ "origin": "desk",
+ "deliver": "voice",
+ "status": "done",
+ "created": 1796319097.348685,
+ "started": 1796319097.417464,
+ "finished": 1796319528.918431,
+ "not_before": 0.0,
+ "budget": {
+  "minutes": 10,
+  "rounds": 300
+ },
+ "used": {
+  "rounds": 42,
+  "seconds": 430.8
+ },
+ "attempts": 0,
+ "quota_until": 0.0,
+ "wrap_up": false,
+ "notes_in": [],
+ "events": [
+  {
+   "t": 1796319097.3536987,
+   "kind": "state",
+   "text": "queued"
+  },
+  {
+   "t": 1796319097.4255316,
+   "kind": "state",
+   "text": "running"
+  },
+  {
+   "t": 1796319112.2299156,
+   "kind": "progress",
+   "text": "Plan: 3 questions — What are the major global ocean conservation organizations? | What are the primary initiatives and recent achievements of Oceana and Ocean Conservancy? | What are the key programs and recent successes of WWF marine and Mission Blue?"
+  },
+  {
+   "t": 1796319112.2464883,
+   "kind": "progress",
+   "text": "Question 1: What are the major global ocean conservation organizations?"
+  },
+  {
+   "t": 1796319114.9011054,
+   "kind": "tool",
+   "text": "search_web major global ocean conservation organizations"
+  },
+  {
+   "t": 1796319121.5034025,
+   "kind": "tool",
+   "text": "search_web top marine conservation NGOs worldwide global ocean organizations"
+  },
+  {
+   "t": 1796319132.7348123,
+   "kind": "tool",
+   "text": "search_web major international ocean conservation organizations WWF Mission Blue Oceana"
+  },
+  {
+   "t": 1796319154.6833525,
+   "kind": "tool",
+   "text": "fetch_page https://oceana.org/"
+  },
+  {
+   "t": 1796319160.043264,
+   "kind": "tool",
+   "text": "fetch_page https://oceanconservancy.org/"
+  },
+  {
+   "t": 1796319166.4171677,
+   "kind": "finding",
+   "text": "[1] Oceana is the largest international advocacy organization focused solely on ocean conservation, utilizing law, science, and advocacy to win policy changes."
+  },
+  {
+   "t": 1796319170.110515,
+   "kind": "finding",
+   "text": "[2] Ocean Conservancy is a prominent global organization working to protect the ocean from today's greatest global challenges, focusing on biodiversity, climate solutions, and preventing ocean plastics."
+  },
+  {
+   "t": 1796319175.9130328,
+   "kind": "tool",
+   "text": "fetch_page https://wwf.panda.org/discover/oceans/ (to check a quote)"
+  },
+  {
+   "t": 1796319177.6860704,
+   "kind": "finding",
+   "text": "[3] WWF (World Wide Fund for Nature) works globally to protect and restore priority ocean habitats, build networks of marine protected areas, and promote sustainable blue food systems."
+  },
+  {
+   "t": 1796319181.4019895,
+   "kind": "tool",
+   "text": "fetch_page https://wwf.panda.org/discover/oceans/"
+  },
+  {
+   "t": 1796319187.6057327,
+   "kind": "finding",
+   "text": "[3] WWF Oceans Practice consists of over 550 marine conservation experts across 60 countries working to halt and reverse the loss of marine species and habitats."
+  },
+  {
+   "t": 1796319190.6976357,
+   "kind": "progress",
+   "text": "Question 2: What are the primary initiatives and recent achievements of Oceana and Ocean Conservancy?"
+  },
+  {
+   "t": 1796319199.1122684,
+   "kind": "tool",
+   "text": "search_web Oceana campaigns and recent achievements ocean conservation"
+  },
+  {
+   "t": 1796319209.4972978,
+   "kind": "tool",
+   "text": "fetch_page https://oceana.org/campaigns/"
+  },
+  {
+   "t": 1796319213.594094,
+   "kind": "finding",
+   "text": "[4] Oceana is the largest international advocacy organization dedicated solely to ocean conservation, winning over 350 victories and protecting more than 4 million square miles of ocean habitat since 2001."
+  },
+  {
+   "t": 1796319217.7412953,
+   "kind": "finding",
+   "text": "[4] Oceana campaigns around the world for science-based policies targeting overfishing, habitat protection, transparency, climate/energy, plastic pollution, aquaculture, and protected species."
+  },
+  {
+   "t": 1796319220.6391637,
+   "kind": "finding",
+   "text": "[4] Recent 2026 achievements for Oceana include Peru passing a new law to protect artisanal fishers, California enacting a law against new federal offshore drilling, and Oregon approving testing of on-demand crabbing gear."
+  },
+  {
+   "t": 1796319223.3386166,
+   "kind": "tool",
+   "text": "search_web Ocean Conservancy primary initiatives and recent achievements"
+  },
+  {
+   "t": 1796319230.998058,
+   "kind": "tool",
+   "text": "search_web site:oceanconservancy.org initiatives achievements"
+  },
+  {
+   "t": 1796319247.1132221,
+   "kind": "tool",
+   "text": "fetch_page https://oceanconservancy.org/story/ocean-wins/"
+  },
+  {
+   "t": 1796319254.1800327,
+   "kind": "finding",
+   "text": "[5] Ocean Conservancy is a US-based organization operating globally with over 50 years of history, focusing on evidence-based solutions for ocean health, climate change, plastic pollution, and fisheries."
+  },
+  {
+   "t": 1796319258.7668073,
+   "kind": "finding",
+   "text": "[5] Ocean Conservancy operates globally with over 50 years of delivering evidence-based solutions for ocean health."
+  },
+  {
+   "t": 1796319262.9892423,
+   "kind": "finding",
+   "text": "[5] Ocean Conservancy's recent initiatives and achievements include advancing offshore wind energy at COP28 and COP29, publishing microplastics research in 2024, protecting Arctic environments from drilling and shipping, and running the International Coastal Cleanup (ICC) and Global Ghost Gear Initi"
+  },
+  {
+   "t": 1796319272.0478814,
+   "kind": "progress",
+   "text": "Question 3: What are the key programs and recent successes of WWF marine and Mission Blue?"
+  },
+  {
+   "t": 1796319284.7483814,
+   "kind": "tool",
+   "text": "search_web WWF marine program recent achievements ocean conservation"
+  },
+  {
+   "t": 1796319290.3641198,
+   "kind": "tool",
+   "text": "search_web WWF oceans programs initiatives recent achievements success"
+  },
+  {
+   "t": 1796319300.5514832,
+   "kind": "tool",
+   "text": "search_web WWF marine work ocean goals successes world wildlife fund"
+  },
+  {
+   "t": 1796319313.9012501,
+   "kind": "tool",
+   "text": "search_web site:worldwildlife.org oceans initiatives achievements"
+  },
+  {
+   "t": 1796319339.0673406,
+   "kind": "tool",
+   "text": "fetch_page https://www.worldwildlife.org/initiatives/oceans/"
+  },
+  {
+   "t": 1796319344.2429583,
+   "kind": "tool",
+   "text": "fetch_page https://www.worldwildlife.org/our-work/oceans/"
+  },
+  {
+   "t": 1796319349.7294362,
+   "kind": "tool",
+   "text": "search_web World Wildlife Fund oceans initiatives priorities success stories"
+  },
+  {
+   "t": 1796319360.5571988,
+   "kind": "tool",
+   "text": "search_web Mission Blue Hope Spots initiative achievements Sylvia Earle"
+  },
+  {
+   "t": 1796319368.3638856,
+   "kind": "tool",
+   "text": "search_web site:missionblue.org about hope spots achievements"
+  },
+  {
+   "t": 1796319377.931128,
+   "kind": "tool",
+   "text": "fetch_page https://missionblue.org/hope-spots/conservation-wins/"
+  },
+  {
+   "t": 1796319386.3803198,
+   "kind": "tool",
+   "text": "search_web \"Mission Blue\" \"Conservation Wins\" hope spots success"
+  },
+  {
+   "t": 1796319457.7794905,
+   "kind": "tool",
+   "text": "search_web Mission Blue Hope Spots total number achievements"
+  },
+  {
+   "t": 1796319463.87731,
+   "kind": "tool",
+   "text": "fetch_page https://www.worldwildlife.org/initiatives/oceans/ (to check a quote)"
+  },
+  {
+   "t": 1796319466.083199,
+   "kind": "finding",
+   "text": "[6] The World Wildlife Fund (WWF) marine program focuses on ocean conservation, protecting marine wildlife, supporting sustainable fisheries, and building resilient ocean ecosystems that benefit both people and nature."
+  },
+  {
+   "t": 1796319469.9763248,
+   "kind": "tool",
+   "text": "fetch_page https://mezha.net/eng/bukvy/acce92db_sylvia_earle_and/ (to check a quote)"
+  },
+  {
+   "t": 1796319473.538282,
+   "kind": "finding",
+   "text": "[7] Mission Blue, founded by legendary oceanographer Dr. Sylvia Earle in 2009, leads the global Hope Spot initiative to ignite community-led conservation and protect critical marine ecosystems."
+  },
+  {
+   "t": 1796319486.4925623,
+   "kind": "tool",
+   "text": "fetch_page https://missionblue.org/hope-spots/ (to check a quote)"
+  },
+  {
+   "t": 1796319489.334848,
+   "kind": "finding",
+   "text": "[8] Mission Blue Hope Spots are special areas of the ocean that are critical to its health, and the initiative aligns science, community leadership, and global advocacy to deliver measurable, lasting conservation outcomes."
+  },
+  {
+   "t": 1796319508.1148114,
+   "kind": "progress",
+   "text": "Review: the evidence covers the question"
+  },
+  {
+   "t": 1796319528.8746684,
+   "kind": "progress",
+   "text": "Verified: the report stays within its findings"
+  },
+  {
+   "t": 1796319528.923485,
+   "kind": "state",
+   "text": "done"
+  }
+ ],
+ "files": [],
+ "result": "BOSS, yeh lijiye major global ocean conservation organizations, unke primary initiatives, aur recent achievements par research report:\n\n### Summary\nMajor global ocean conservation organizations mein Oceana, Ocean Conservancy, WWF (World Wide Fund for Nature), aur Mission Blue shaamil hain [1, 2, 3, 7]. Yeh organizations overfishing rokne, plastic pollution hatane, marine habitats aur biodiversity ko protect karne, aur policy changes lane ke liye kaam karti hain [1, 2, 4].\n\n---\n\n### Major Organizations aur Unke Initiatives & Achievements\n\n* **Oceana**\n  * **Initiatives:** Yeh sabse badi international advocacy organization hai jo sirf ocean conservation par focus karti hai [1]. Yeh law, science, grassroots activism aur strategic communications ka use karke overfishing, habitat destruction, plastic pollution aur climate change ke khilaaf policy changes jeetne ke liye campaigns chalati hai [1, 4]. (Note: \"Oceana is the largest international advocacy organization...\" ka quote partly verified hai [1, 4].)\n  * **Recent Achievements:** 2001 se leke abhi tak Oceana ne 350 se zyada victories jeeti hain aur 4 million square miles se zyada ocean habitat ko protect kiya hai [4]. Unki 2026 ki recent achievements mein Peru ka artisanal fishers ko protect karne ke liye naya law paas karna, California ka naye federal offshore drilling ko rokne ke liye law enact karna, aur Oregon ka whale entanglements ko kam karne ke liye on-demand crabbing gear ki testing ko approve karna shaamil hai [4].\n\n* **Ocean Conservancy**\n  * **Initiatives:** Yeh ek US-based organization hai jo globally kaam karti hai aur ocean health, biodiversity, climate solutions (jaise offshore wind energy), aur plastic pollution ko rokne par focus karti hai [2, 5]. (Note: Organisation ki history aur trusted first call hone ke baare mein quote verified hai [5], jabki kuch details unverified hain [5].)\n  * **Recent Achievements:** Unhone COP28 aur COP29 mein offshore wind energy ko advance kiya, microplastics research publish ki, aur Arctic environments ko drilling aur shipping se protect kiya [5]. Iske alawa, woh International Coastal Cleanup (ICC) run karte hain aur Global Ghost Gear Initiative (GGGI) ke zariye end-of-life fishing gear ko recycle karte hain [5].\n\n* **WWF (World Wide Fund for Nature)**\n  * **Initiatives:** WWF ki Oceans Practice mein 60 countries mein 550 se zyada marine conservation experts hain jo marine species aur habitats ke loss ko rokte hain [3]. Unka marine program tropical reefs se lekar polar seas tak priority ocean habitats ko conserve aur restore karne, marine protected areas ka network banane, sustainable blue food systems promote karne, aur sustainable fisheries ko support karne par kaam karta hai [3]. (Note: WWF oceans team aur experts ke baare mein quote verified hai [3], jabki ocean program ka kuch detail unverified hai [3, 6].)\n\n* **Mission Blue**\n  * **Initiatives:** Ise 2009 mein oceanographer Dr. Sylvia Earle ne establish kiya tha [7]. Yeh community-led conservation aur global movement ke zariye ocean ke critical ecosystems ko protect karne ka kaam karti hai [7]. \n  * **Key Programs:** Yeh \"Hope Spot\" initiative ko lead karti hai jo highly protected areas ko prioritise karta hai, effective management ko strengthen karta hai, aur science, community leadership, aur global advocacy ko align karke lasting outcomes deliver karta hai [7, 8].\n\n---\n\n### Where Sources Disagree and What Remains Uncertain\n* Kuch sources aur quotes primary pages par directly match nahi hue, jise unverified ya partly verified mark kiya gaya hai [1, 3, 5, 7].\n* WWF aur Mission Blue ke kuch specific program descriptions ke pages fully read nahi ho sake, isliye unke kuch details unverified hain [3, 6, 8].\n\n## Sources\n\n1. Oceana | Protecting the World's Oceans — https://oceana.org/\n2. Homepage - Ocean Conservancy — https://oceanconservancy.org/\n3. Oceans | WWF — https://wwf.panda.org/discover/oceans/\n4. Oceana Campaigns | Oceana — https://oceana.org/campaigns/\n5. Ocean Wins - Ocean Conservancy — https://oceanconservancy.org/story/ocean-wins/\n6. Ocean and Marine Wildlife Conservation Initiatives | World Wildlife Fund — https://www.worldwildlife.org/initiatives/oceans/  *(search result only)*\n7. Sylvia Earle and Titouan Bernicot outline five ways to save the ocean | Межа — https://mezha.net/eng/news/acce92db_sylvia_earle_and/\n8. Hope Spots® - Mission Blue — https://missionblue.org/hope-spots/  *(search result only)*\n\n## Method\n\n13 findings from 8 sources (6 read in full); 8 of 13 quotes verified against the page; 1 review cycle(s).\n\n- What are the major global ocean conservation organizations? · high\n- What are the primary initiatives and recent achievements of Oceana and Ocean Conservancy? · high\n- What are the key programs and recent successes of WWF marine and Mission Blue? · high",
+ "report": "D:\\Projects\\NOT\\reports\\2026-12-03-research-major-global-ocean-conservation-t1203159b92.md",
+ "error": "",
+ "research": {
+  "phase": "done",
+  "plan": {
+   "goal": "Research major global ocean conservation organizations, their primary initiatives, and recent achievements.",
+   "language": "Hinglish",
+   "complete": "A summary of top global ocean conservation organizations (like Oceana, Mission Blue, WWF, Ocean Conservancy), their core initiatives, and their latest major achievements or milestones.",
+   "subqs": [
+    {
+     "id": 1,
+     "q": "What are the major global ocean conservation organizations?",
+     "queries": [
+      "major global ocean conservation organizations",
+      "top marine conservation NGOs worldwide"
+     ],
+     "status": "done",
+     "rounds": 11,
+     "summary": "Major global ocean conservation organizations include Oceana (the largest international advocacy group solely focused on ocean conservation), Ocean Conservancy (focusing on biodiversity, climate, and plastics), WWF (World Wide Fund for Nature, with an extensive global oceans team working across 60 countries), and Mission Blue.",
+     "confidence": "high",
+     "nudged": false,
+     "gap": false
+    },
+    {
+     "id": 2,
+     "q": "What are the primary initiatives and recent achievements of Oceana and Ocean Conservancy?",
+     "queries": [
+      "Oceana campaigns and recent achievements ocean conservation",
+      "Ocean Conservancy recent accomplishments and initiatives"
+     ],
+     "status": "done",
+     "rounds": 12,
+     "summary": "Oceana and Ocean Conservancy are two major global ocean conservation organizations. Oceana focuses on science-based advocacy campaigns to stop overfishing, curb plastic pollution, protect habitats, and advance policy victories (over 350 wins and 4M+ square miles protected). Ocean Conservancy focuses on evidence-based policy, climate solutions like offshore wind, combating plastic pollution via th…",
+     "confidence": "high",
+     "nudged": false,
+     "gap": false
+    },
+    {
+     "id": 3,
+     "q": "What are the key programs and recent successes of WWF marine and Mission Blue?",
+     "queries": [
+      "WWF marine program recent achievements ocean conservation",
+      "Mission Blue Hope Spots recent updates achievements"
+     ],
+     "status": "done",
+     "rounds": 16,
+     "summary": "WWF's marine program focuses on sustainable fisheries, marine protected areas, and ocean climate action, while Mission Blue leads the global Hope Spot initiative championed by Dr. Sylvia Earle to empower local communities in protecting critical marine ecosystems.",
+     "confidence": "high",
+     "nudged": false,
+     "gap": false
+    }
+   ]
+  },
+  "cycle": 1
+ }
+}

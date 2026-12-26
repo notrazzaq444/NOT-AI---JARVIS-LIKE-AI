@@ -1,0 +1,2 @@
+- [22:16] Found core roadmaps: roadmap.sh/cyber-security and sundowndev/hacker-roadmap on GitHub.
+- [22:16] Identified core areas for grey hat hacking: Fundamentals (Networking, Linux, Python/Bash), Web Security (OWASP Top 10), Network PenTesting, Practice Platforms (TryHackMe, HackTheBox), and Tools (Nmap, Burp Suite, Metasploit, Wireshark, SQLmap, John the Ripper).

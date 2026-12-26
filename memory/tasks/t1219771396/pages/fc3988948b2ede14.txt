@@ -1,0 +1,45 @@
+## Download
+Available for Windows , Linux , and macOS .
+
+## Which download do I need?
+We detect your OS automatically. You just need to make sure the processor shown in the selected download matches your device:
+Installer
+Suitable for
+Windows (x64)
+Most Windows devices
+Windows (ARM)
+Windows devices with ARM processors
+macOS (Apple silicon)
+Macs with Apple silicon chips (e.g. Apple M1)
+macOS (Intel)
+Macs with Intel processors
+Linux (x64)
+Most Linux systems
+Linux (ARM)
+ARM64 Linux systems
+JAR
+Custom Java installations
+
+## Still not sure?
+- On Windows, Windows (x64) is the correct installer for most Windows devices. To confirm, open Settings > System > About and check if System type shows x64-based processor or ARM-based processor.
+- On Mac, open About This Mac and check whether your device is using Apple silicon (Apple M1 or newer) or Intel.
+- On Linux, run uname -m . If this returns x86_64 , select Linux (x64) . For aarch64 or arm64 , select Linux (ARM) .
+2026.12.4 . Released 16 Dec 2026. Release notes
+
+## Checksums
+
+## All platforms
+
+## How do I install Burp Suite?
+Burp Suite uses a single installer for both Community Edition and Professional.
+During installation, you're prompted to choose an edition:
+- Community Edition : Our core manual testing toolkit. Ideal for learning and hands-on
+                        testing.
+- Professional : The gold standard toolkit for penetration testers. Built for efficient,
+                        automated testing, and advanced workflows.
+If you're upgrading from an earlier version of Burp Suite, your configuration is migrated
+                    automatically, so you can continue working without interruption.
+Having trouble installing Burp Suite? Contact our support team at support@portswigger.net .
+Note: We updated the Burp Suite installer in version 2026.4 to use a single installer for all
+                    editions. If your automation or scripts reference earlier installers or their file paths, you’ll
+                    need to update them.

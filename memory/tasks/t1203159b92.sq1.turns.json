@@ -1,0 +1,287 @@
+[
+ {
+  "role": "user",
+  "text": "[RESEARCH GOAL] Research major global ocean conservation organizations, their primary initiatives, and recent achievements.\n[THE PLAN]\n  1. What are the major global ocean conservation organizations?\n  2. What are the primary initiatives and recent achievements of Oceana and Ocean Conservancy?\n  3. What are the key programs and recent successes of WWF marine and Mission Blue?\n\n[NOW: QUESTION 1] What are the major global ocean conservation organizations?\nSuggested searches: major global ocean conservation organizations; top marine conservation NGOs worldwide\nTime for this question: about 2.6 minutes, 30 rounds."
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_6357778474457882598",
+    "name": "search_web",
+    "args": {
+     "query": "major global ocean conservation organizations"
+    },
+    "sig": "EqQBCqEBAVjVB3t0D5u8r1Twm9iFSZkdoX3ocuw/8sT+0z2Y+SD/C1LbvrCRGNK9Pk08ntwnxbKCpfdFEK+82byn8QK+vVXSSYBI7uLKhhdpxD0howiz9xQHBHxGxbAXv3WCvu/aMWW7OoWiC2oIn3tZAFJTQyhJTAzEoyYo2sweRpXbnV9NdhVHUROx2N7wdFZ0MAydSNxYRipuocL2vaMsfpWN0lo="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_6357778474457882598",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: major global ocean conservation organizations\n1. Marine conservation - Wikipedia\n   https://en.wikipedia.org/wiki/Marine_conservation\n   Marine conservation, also known as ocean conservation, is the protection and preservation of ecosystems in oceans and seas through planned management in order to prevent the over-exploitation of these marine resources.\n2. The Ocean | MarineBio\n   https://www.marinebio.org/oceans/\n   Our ocean covers 72% (and rising) of this small planet and is home to most of the globe's biomass, or living matter, and biodiversity. Learn more about the science involved in understanding marine life and its ocean habitat.\n3. Sea Shepherd Global\n   https://www.seashepherdglobal.org/\n   Sea Shepherd is an international, non-profit marine conservation organization that engages in direct action campaigns to defend wildlife, and conserve and protect the world’s ocean from illegal exploitation and environmental destruction.\n4. OCEARCH - Protect our Sharks. Protect our oceans.\n   https://www.ocearch.org/\n   Join our global effort to return the oceans to balance and abundance—your support makes discovery and conservation possible.- Lorie Singleton Peters. \"Thank you so much for what you are doing. Education is key to conservation\".\n5. UNESCO - The Ocean We Need for the Future We Want\n   https://www.ioc.unesco.org/\n   The Intergovernmental Oceanographic Commission (IOC) of UNESCO is the UN’s lead body for ocean science, promoting international cooperation to strengthen the management, sustainable use, and resilience of the ocean.\n6. Homepage - Ocean Conservancy\n   https://oceanconservancy.org/\n   Ocean Conservancy is a U.S.-based organization that works globally to protect the ocean. We work on protecting biodiversity, advancing climate solutions and preventing ocean plastics. Together, we are securing a healthy ocean and a thriving planet, forever and for everyone.\n7. Pacific Whale Foundation | Whale Conservation Organization\n   https://pacificwhale.org/\n   Nonprofit Pacific Whale Foundation works to protect the ocean and marine life through science and advocacy and inspire environmental stewardship.Our impact around the globe. Research. education. conservation.\n8. OUTRIGGER Resorts & Hotels Ignites Global Ocean Conservation...\n   https://www.travelandtourworld.com/news/article/oeirxx3b0qet/\n   World Ocean Month Celebrated Through Hands-On Conservation. World Ocean Month was observed throughout June by OUTRIGGER Resorts & Hotels with a broad range of environmental initiatives that extended well beyond awareness campaigns.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_13589009513747460485",
+    "name": "search_web",
+    "args": {
+     "query": "top marine conservation NGOs worldwide global ocean organizations"
+    },
+    "sig": "EqQBCqEBAVjVB3u77Q90vpjKW53+irVM/K1enD1WzwRM2vFuiqqZZx5spuc/t4oGqXT9xX2Vv35anXKYGTHnTfDR/zRICYKLjaU3fvmH3HYUtto3EsSRAyUpRbaDMITG+DjmR8LTlbpCknKLfXK2jWdm7pM5nLEMVDPMStdX0BcPYJd4r1KLJhwk5CeBImWWbQ/c7/Xuagx+egesNZpc/frNauQdtCU="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_13589009513747460485",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: top marine conservation NGOs worldwide global ocean organizations\n1. Marine conservation - Wikipedia\n   https://en.wikipedia.org/wiki/Marine_conservation\n   There are marine conservation non-governmental organizations throughout the world that focus on funding conservation efforts, educating the public and stakeholders, and lobbying for conservation law and policy. Examples of these include\n2. Top NGOs Protecting Beaches and Coastlines Around the World...\n   https://maritimeducation.com/top-ngos-protecting-beaches-and-coastlines-around-the-world/\n   Ocean Conservancy, founded in 1972, is among the largest and longest-established global ocean protection organizations, working to reduce human impact on ocean ecosystems through evidence-based policy advocacy, sustainable fisheries work, and climate-focused initiatives.\n3. Sea Shepherd Global\n   https://www.seashepherdglobal.org/?form=XCCAXFJQ\n   Sea Shepherd is an international, non-profit marine conservation organization that engages in direct action campaigns to defend wildlife, and conserve and protect the world’s ocean from illegal exploitation and environmental destruction.\n4. Global Marine Conservation Efforts\n   https://www.numberanalytics.com/blog/global-marine-conservation-efforts-international-organizations\n   Explore the global efforts in marine conservation, the challenges faced, and the successes achieved by international organizations working to protect the world's oceans.\n5. Count OceanActionID Title Lead entity Lead entity type Partners SDGs...\n   https://sdgs.un.org/sites/default/files/documents/15916Ocean_Commitments_Full.xlsx\n   Non-Governmental Organizations (NGOs): Conservation International* (lead entity); Monterey Bay Aquarium*; Environmental Defense Fund*; Fair Trade USA*; Fishwise*; Ocean Outcomes*; Sustainable Fisheries Partnership*; Global Aquaculture Alliance*; International Pole and...\n6. Marine Biology, Ocean Life & Conservation | MarineBio\n   https://www.marinebio.org/\n   Discover marine biology through engaging articles, videos, and conservation insights at MarineBio.org—your friendly guide to ocean science and protection.\n7. Deep Blue Conservancy | Protecting Marine Life Through Science...\n   https://deepblueconservancy.org/\n   Our mission is to advance marine conservation through data-driven research, responsible tourism, and collaboration with local and global partners. We work to better understand ocean ecosystems and promote solutions that protect species and coastal communities alike.\n8. Our Approach - Oceankind\n   https://oceankind.org/approach/\n   Globally, our conservation portfolio is centered around efforts to reduce overfishing, establish protected areas and other habitat safeguards, and reduce pollution.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_5653613326781338646",
+    "name": "search_web",
+    "args": {
+     "query": "major international ocean conservation organizations WWF Mission Blue Oceana"
+    },
+    "sig": "EqQBCqEBAVjVB3vcXRPRURc/o6CVjUL0v+6eweCT9H+WpMmHUFbo+dapnQL6Tc2UdRgXjrccNib3Oehmy38cyc9olXjSXsQXU6dNhAc3A3yn2ZCFoD/fxdvyVjCA3gBT6vd1FybWVPUHeJ/XolRZY30IVk7Tu2nVfvmpgQyQ57B7xTRCdpPbEd/6DllNI2xadFeGak2e9N3hPDNpvAzq6BEYTXImynw="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_5653613326781338646",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: major international ocean conservation organizations WWF Mission Blue Oceana\n1. Oceans | WWF\n   https://wwf.panda.org/discover/oceans/\n   From tropical reefs to polar seas, WWF and partners conserve and restore priority ocean habitats. Together, we work to build networks of marine protected areas, ensuring they represent diverse habitats, are effectively managed, and are integrated into sustainably managed seascapes. Read more.\n2. OCEANS - WWF\n   https://www.wwfca.org/en/our_work/oceans/\n   Our aim is that important fisheries and ocean ecosystems are productive and resilient, and improve livelihoods and biodiversity. All life on Earth depends on a healthy ocean. Billions of us rely on it for food, livelihoods and many other services.\n3. Oceana | Protecting the World's Oceans\n   https://oceana.org/\n   Oceana is the largest international advocacy organization focused solely on ocean conservation. Oceana’s mission is to protect and restore our oceans. We lead strategic, directed campaigns that achieve measurable outcomes for the oceans.\n4. Oceans: Healthy Seas Benefit People, Planet, Prosperity | WWF\n   https://www.worldwildlife.org/our-work/oceans/\n   At WWF, we take an integrated approach to ocean conservation. We protect and restore the seascapes that matter the most across the globe. We make blue food systems more sustainable and resilient. And we engage markets and deploy capital towards a nature-positive ocean economy.\n5. Our Impact - Mission Blue\n   https://missionblue.org/get-involved/our-impact/\n   Sep 21, 2026 · Explore stories about the people, science, and solutions driving real progress to protect and restore the ocean.\n6. Partnerships - Mission Blue\n   https://missionblue.org/partnerships/\n   At the heart of a dynamic global movement for ocean protection, Mission Blue® convenes leading institutions, innovators, funders, and grassroots champions to drive coordinated action.\n7. 9 Marine Conservation Organisations to Follow in 2026 -\n   https://ecooceanescapes.com/2432/marine-organisations-to-follow/\n   Jan 12, 2026 · Discover 9 marine conservation organisations to follow in 2026, all of which are prioritising the long-term health of our underwater ecosystems. Our oceans are a life force on this planet. Marine species account for more than 90% of all life on Earth, yet they face grave threats that \n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_17157015184972496114",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://oceana.org/"
+    },
+    "sig": "EqQBCqEBAVjVB3t4dfSZ4iMxdLzvj4bD8+bjdli9w9z0TEI0Xab7wU4AuOqLj8JWSI2fSlmztyiL6WcqRsTPh/CVkRYJbpoIjT30G8+0gIOgYYI8ul2dRa9YgCnQmxqs6swV/xWvGq/qxcgKILlnnsCYO2mb4HKmF5U7WQq7eDaQI9oHnhbmgw+vxcTwcDchlu711QUMEK4cjgaYoJdojkeF0aUz8lM="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_17157015184972496114",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://oceana.org/\nTITLE: Oceana | Protecting the World's Oceans\n\n## OUR OCEANS NEED YOU TODAY\nYour donation helps Oceana protect the oceans that sustain us all.\n\n## OCEANA MAGAZINE\nCatch up on Oceana news and feature stories from around the world.\n\n## KEEP SINGLE-USE PLASTIC OUT OF THE 2028 OLYMPIC GAMES\nThe LA28 Olympic and Paralympic Games could leave behind millions of single-use cups, bottles, and containers. Tell organizers and sponsors to commit to reuse!\n\n## OCEANA MAGAZINE\nCelebrating 25 years of Oceana campaigns!\n\n## JOIN THE TIDE\nJoin Oceana’s monthly giving community, The Tide, by starting a monthly donation to protect the oceans\n\n## BECOME A WAVEMAKER\nSign up today to get updates and action alerts from Oceana, the world’s largest international organization dedicated to saving the world’s oceans.\n\n## WHO WE ARE\nOceana is the largest international advocacy organization focused solely on ocean conservation. Oceana’s mission is to protect and restore our oceans.\n\n## OUR APPROACH\nWe lead strategic, directed campaigns that achieve measurable outcomes for the oceans. Oceana leverages law, science, grassroots activism, advocacy, and strategic communications to win policy change around the world.\n\n## OUR IMPACT\nWe have won more than 350 victories and protected over 4 million square miles of ocean.\n\n## Latest Updates\n\n## Post\nMaking Waves: 25 Years of Oceana’s Victories\n\n## Post\nSupporter Spotlight: Fiona O’Callaghan\n\n## Post\nHow the Oceans Got Their Names\n\n## Post\n5 Facts About Ocean Animals That Sound Fake But Are Real\n\n## Press Release\nAlexandra Cousteau and Chile’s Ministry of Foreign Affairs Reaffirm Their Commitment to Protecting the High Seas\n\n## New Analysis\n\n## Offshore Drilling Fuels the Climate Crisis and Threatens the Economy\n\n## New Poll\n\n## American Voters Want to End Illegal Fishing & Seafood Fraud\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_888204254844824091",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://oceanconservancy.org/"
+    },
+    "sig": "EqQBCqEBAVjVB3us+bsdY8SIp1OV9YHjPX50FJvkQ7kG7o4V+UyXqubqOhyscgm3NtPGvCZbfQSu263TKKYBQn9XRe1wOBfmlYn1P92bSO5dvQ4qVkib4Iy690d6KtKx0yyq7keZbaTZ0y9z3gkAsFqbufcu3xr7b0lt3P0aYYRSEl4eWPidk9qLiq0yiXV/zUHvwZ0o8be6wgIn7gPyxnpE4zshewc="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_888204254844824091",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://oceanconservancy.org/\nTITLE: Homepage - Ocean Conservancy\n\n## A healthy ocean and a thriving planet, forever and for everyone.\nWe couldn’t do our work without you.\n\n## Spotlight\nEvery year, millions of people choose to give back during the holiday season. Giving Tuesday and year-end giving offer opportunities to support the causes that matter the most to you—and help create meaningful change before a new year begins.\nOur annual Photo Contest is officially wrapped—and wow, you delivered! Thank you for keeping our ocean in focus during National Ocean Month and inspiring us with your creativity. Now it’s time to meet the favorites.\nEvery single piece of plastic kept out of the ocean can help protect a life. The Wildlife Impact Calculator translates award-winning science into something personal and powerful. Enter your actions, no matter where you are, and see the real, quantified impact on wildlife.\nA healthy ocean is our “MVP”. By protecting it, we protect the things that bring us together like sports, entertainment and fandom.\nEvery year, millions of people choose to give back during the holiday season. Giving Tuesday and year-end giving offer opportunities to support the causes that matter the most to you—and help create meaningful change before a new year begins.\nOur annual Photo Contest is officially wrapped—and wow, you delivered! Thank you for keeping our ocean in focus during National Ocean Month and inspiring us with your creativity. Now it’s time to meet the favorites.\nEvery single piece of plastic kept out of the ocean can help protect a life. The Wildlife Impact Calculator translates award-winning science into something personal and powerful. Enter your actions, no matter where you are, and see the real, quantified impact on wildlife.\nA healthy ocean is our “MVP”. By protecting it, we protect the things that bring us together like sports, entertainment and fandom.\n\n## Our Work\nOur ocean produces half the world’s oxygen, absorbs 90% of the excess heat from climate change and supports millions of species and billions of people. Our ocean is truly awesome—but it is not invincible. Ocean Conservancy is a U.S.-based organization that works globally to protect the ocean. We work on protecting biodiversity, advancing climate solutions and preventing ocean plastics . Together, we are securing a healthy ocean and a thriving planet, forever and for everyone.\n\n## News\nEl Niño is adding to the heat, but scientists say human-caused warming is pushing our ocean past the breaking point\nU.S. fisheries face an uncertain future\nThe true likelihood of a real-life Whalefall\n\n## News\n\n## Get Involved\nLove the ocean? Turn your passion into impact. Explore urgent actions you can take right now to protect marine life and defend our ocean’s future.\nJoin us this season to clean up your local beach, lake, park or neighborhood.\nGrow your career and be on the frontlines of ocean conservation.\n\n## Donate\n\n## Corporate Support\nTogether, we can create lasting solutions for a healthier planet and thriving communities.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_10352722772374657886",
+    "name": "record_finding",
+    "args": {
+     "claim": "Oceana is the largest international advocacy organization focused solely on ocean conservation, utilizing law, science, and advocacy to win policy changes.",
+     "source_url": "https://oceana.org/",
+     "stance": "supports",
+     "source_title": "Oceana | Protecting the World's Oceans",
+     "quote": "Oceana is the largest international advocacy organization focused solely on ocean conservation. Oceana’s mission is to protect and restore our oceans. We lead strategic, directed campaigns that achieve measurable outcomes for the oceans. Oceana leverages law, science, grassroots activism, advocacy, and strategic communications to win policy change around the world."
+    },
+    "sig": "EqQBCqEBAVjVB3t2VTyNpLsafbQdvdkHHl23fsSFAMelGDytBSN5KifSgXUhycb+ig8GGapkcV333UZVE/nQPNHYHAuCDMuHI/WwE2Mzq4mpbYu28ahXis6sZk0nPf+V/ByspM106oBCiokKC3KV53aP82zHV2xkEWkAUmXBta9KZUIFkVkmPKJ0ENqc/f3UCp+CjsZILpxDJ6kPU/IHFCzC1zKC0fM="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_10352722772374657886",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=1 quote_check=partial"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_6755093497571246670",
+    "name": "record_finding",
+    "args": {
+     "claim": "Ocean Conservancy is a prominent global organization working to protect the ocean from today's greatest global challenges, focusing on biodiversity, climate solutions, and preventing ocean plastics.",
+     "source_url": "https://oceanconservancy.org/",
+     "quote": "Ocean Conservancy is a U.S.-based organization that works globally to protect the ocean. We work on protecting biodiversity, advancing climate solutions and preventing ocean plastics. Together, we are securing a healthy ocean and a thriving planet, forever and for everyone.",
+     "source_title": "Homepage - Ocean Conservancy",
+     "stance": "supports"
+    },
+    "sig": "EqQBCqEBAVjVB3tE3SJ9hIBdVflT9hIokqBBk1EQwWECOXRI/MyLeuX7zB/W0EJYBvarwRY5ggONinyI31NocfC6BlIMiZgIxd+5afayGiTcw+Gg3DncyFjYb9M/poZP7e3ZqKzyewEKoqv553t2JqT6oAnRylNmjdcCidJEcjBC7Ri2LHa6ccaQ6SntA9SM08HRGjxF1u2bq4hwwwt65PBSffT01dk="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_6755093497571246670",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=2 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_8804151429676045229",
+    "name": "record_finding",
+    "args": {
+     "source_title": "Oceans | WWF",
+     "quote": "From tropical reefs to polar seas, WWF and partners conserve and restore priority ocean habitats. Together, we work to build networks of marine protected areas, ensuring they represent diverse habitats, are effectively managed, and are integrated into sustainably managed seascapes.",
+     "claim": "WWF (World Wide Fund for Nature) works globally to protect and restore priority ocean habitats, build networks of marine protected areas, and promote sustainable blue food systems.",
+     "source_url": "https://wwf.panda.org/discover/oceans/",
+     "stance": "supports"
+    },
+    "sig": "EqQBCqEBAVjVB3to81QW2X+9hpRiOXHV8vhoGnapP6RZMVTixt7JEI94nbKYVzMsycG2U0e0Dx7pMf6VcMbUvtywrplKXqvFVX7MfY4xXMcC0SVQVKWbIEgon/oxfGc51DXf3UbquVgTOaDyiQKD2GeM3xaQjFnFBz95xRcGjMRqgDCsZnhcE2Ze7eInQTnA/g7SHxV901uijKL2covZH545V1kfhmc="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_8804151429676045229",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=3 quote_check=missing -- That quote is not on the page. Copy the exact words from the page, or this finding counts as unverified."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_16743973201669248894",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://wwf.panda.org/discover/oceans/"
+    },
+    "sig": "EqQBCqEBAVjVB3sJt/Rv0d0DWbaI0GTzJSdIc23pcbF5KOmP81C+1H4wvhtgNBIoH6V0/Vv+ed13Q9GkaFy4Nf20Inkcl/ZNJYuSUN5CYQEvuw/Dk0o1m4v1G/tnNCr71Em0OT/1t+1FaiNIbGvea0M6d8BhkzQws8QRUSs/a2rnZBc6edb/XhMv9LmhyHZlNU2uevbADse8k6mL8MkpF49vMmXd4vk="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_16743973201669248894",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://wwf.panda.org/discover/oceans/\nTITLE: Oceans | WWF\n\nThe WWF is run at a local level by the following offices...\n- WWF Global\n- Adria\n- Argentina\n- Armenia\n- AsiaPacific\n- Australia\n- Austria\n- Azerbaijan\n- Belgium\n- Bhutan\n- Bolivia\n- Borneo\n- Brazil\n- Bulgaria\n- Cambodia\n- Cameroon\n- Canada\n- Caucasus\n- Central African Republic\n- Central America\n- Central Asia\n- Chile\n- China\n- Colombia\n- Croatia\n- Democratic Republic of the Congo\n- Denmark\n- Ecuador\n- European Policy Office\n- Finland\n- France\n- Gabon\n- Germany\n- Greater Mekong\n- Greece\n- Guianas\n- Hong Kong SAR\n- Hungary\n- India\n- Indonesia\n- Italy\n- Japan\n- Kenya\n- Korea\n- Laos\n- Latvia\n- Madagascar\n- Malaysia\n- Mediterranean\n- Mexico\n- Mongolia\n- Mozambique\n- Myanmar\n- Namibia\n- Nepal\n- Netherlands\n- New Zealand\n- North Africa\n- Norway\n- Pakistan\n- Papua New Guinea\n- Paraguay\n- Peru\n- Philippines\n- Poland\n- Portugal\n- Regional Office Africa\n- Romania\n- Senegal\n- Serbia\n- Singapore\n- Slovakia\n- Slovenia\n- South Africa\n- South Pacific\n- Spain\n- Suriname\n- Sweden\n- Switzerland\n- Tanzania\n- Thailand\n- Turkey\n- Uganda\n- Ukraine\n- United Arab Emirates\n- United Kingdom\n- United States\n- Vietnam\n- Zambia\n- Zimbabwe\n- Discover\n- Oceans Ocean Habitats Ocean Species Sustainable fisheries Coastal Communities Ocean Finance Ocean and Climate Ocean Policy Ocean Pollution Ocean News\n- Ocean Habitats\n- Ocean Species\n- Sustainable fisheries\n- Coastal Communities\n- Ocean Finance\n- Ocean and Climate\n- Ocean Policy\n- Ocean Pollution\n- Ocean News\nOcean conservation at WWF\nThe ocean is the defining characteristic of our blue planet. It is a vital part of the natural systems that support all life on Earth – supplying oxygen, regulating the climate, feeding billions of people. It is also home to a wondrous array of wild species, from tiny plankton to the biggest creature that’s ever existed – the blue whale – and millions more we have yet to discover. But our ocean faces formidable pressures from overfishing, pollution, habitat loss and climate change. It doesn’t need to be this way. WWF’s ocean conservation team is working to secure productive and resilient ocean ecosystems, sustaining people and nature.\nThe ocean is the defining characteristic of our blue planet. It is a vital part of the natural systems that support all life on Earth – supplying oxygen, regulating the climate, feeding billions of people.\nIt is also home to a wondrous array of wild species, from tiny plankton to the biggest creature that’s ever existed – the blue whale – and millions more we have yet to discover.\nBut our ocean faces formidable pressures from overfishing, pollution, habitat loss and climate change.\nIt doesn’t need to be this way. WWF’s ocean conservation team is working to secure productive and resilient ocean ecosystems, sustaining people and nature.\nCommunity-led conservation\nGovernance and policy\nMarkets and partnerships\nSustainable ocean finance\nResilient Ocean Habitats\nSustainable fisheries\nOcean species conservation\nMarine pollution\nOcean and Climate\nOcean and Climate\nWHO WE ARE\n©  © WWF / Tanya PETERSEN\nWWF'S OCEAN TEAM United by our passion for the ocean, the WWF Oceans Practice is a community of more than 550 marine conservation experts working across 60 countries. We work with partners and communities to halt and reverse the loss of marine species and habitats. OUR VISION Productive and resilient ocean ecosystems, sustaining people and nature.\n\n## WWF'S OCEAN TEAM\nUnited by our passion for the ocean, the WWF Oceans Practice is a community of more than 550 marine conservation experts working across 60 countries. We work with partners and communities to halt and reverse the loss of marine species and habitats.\n\n## OUR VISION\nProductive and resilient ocean ecosystems, sustaining people and nature.\nTURNING THE TIDE FOR OUR OCEAN This decade must be the turning point where we recognize the value of nature, place it on the path to recovery and transform our world to one where people and nature thrive. By working together, we can turn the tide toward a healthier and more productive ocean, using proven tools that allow marine species and ecosystems to recover over time: protection and restoration of ocean habitats, science-based fisheries management, community-led conservation, and targeted species conservation measures. From 2017-2022, WWF and our many partners worldwide helped deliver hundreds of marine conservation wins around the world, contributing to international efforts to halt and reverse the decline of nature in our ocean. Read our Impact Report.\nThis decade must be the turning point where we recognize the value of nature, place it on the path to recovery and transform our world to one where people and nature thrive.\nBy working together, we can turn the tide toward a healthier and more productive ocean, using proven tools that allow marine species and ecosystems to recover over time: protection and restoration of ocean habitats, science-based fisheries management, community-led conservation, and targeted species conservation measures.\nFrom 2017-2022, WWF and our many partners worldwide helped deliver hundreds of marine conservation wins around the world, contributing to international efforts to halt and reverse the decline of nature in our ocean. Read our Impact Report.\n1010\ncoastal communities supported by WWF teams\n143\nnew marine protected and conserved areas\n153\nmarine protected and conserved areas under improved management\n87 million\nhectares under community management supported by WWF\n677 million\nhectares of new marine protected and conserved areas\n274 million\nhectares of marine protected areas under improved management\n46\nbycatch mitigation measures\n98\nspecies conservation measures\n98\nsustainable ocean policy and management commitments\n44\nfisheries improvement partnerships\n41\nfisheries management measures\n115\nfisheries policy improvements\nPosted on 11 Nov 2026\nBBNJ COP1: Turning ambition into action for ocean conservation\nPosted on 19 Oct 2026\nBeyond the Percentage: Delivering 30x30 in the ocean\nProtecting 30% of the ocean by 2030 is only the beginning. WWF's new report explores what it will take to turn ambition into ...\nPosted on 08 Sept 2026\nIATTC Adopts Landmark Management Procedure for Pacific Bluefin Tuna\nBy adopting a Management Procedure for Pacific bluefin tuna, IATTC has set an important precedent for science-based fisheries ...\nPosted on 03 Sept 2026\nAdvancing Sustainable Fisheries and Resilient Aquatic Food Systems: Joint NGO Recommendation for COFI 37\nNGOs call for urgent action to rebuild fisheries, strengthen ocean governance and support coastal communities.\nPosted on 03 Aug 2026\nCountries put science and precaution above race to start deep seabed mining\nMore member states of the International Seabed Authority announced support for a precautionary pause or moratorium during its ...\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_2625694844948894324",
+    "name": "record_finding",
+    "args": {
+     "quote": "WWF'S OCEAN TEAM United by our passion for the ocean, the WWF Oceans Practice is a community of more than 550 marine conservation experts working across 60 countries. We work with partners and communities to halt and reverse the loss of marine species and habitats.",
+     "source_url": "https://wwf.panda.org/discover/oceans/",
+     "claim": "WWF Oceans Practice consists of over 550 marine conservation experts across 60 countries working to halt and reverse the loss of marine species and habitats.",
+     "stance": "supports",
+     "source_title": "Oceans | WWF"
+    },
+    "sig": "EqQBCqEBAVjVB3tqsCpSsVDEtBHi9DxMFHxz+x2sctxbxuoVkEz6bpYu5gaG2VxLCWLo59ZsM2zXFpV4QB+6BXvwrD/9ClnKATMlQBLmqZdGBoxearDwzJms5V17GXT9ucRxUn8ZqMg+UUKROLJG0h/kVsROEJV7hspExsWO+ylU10xedxY1MmxbQTOW94RBosCXBz2fpPbHfSBsYN+WDN/Zm8mlCNY="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_2625694844948894324",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=3 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_2125008525829473548",
+    "name": "subquestion_done",
+    "args": {
+     "summary": "Major global ocean conservation organizations include Oceana (the largest international advocacy group solely focused on ocean conservation), Ocean Conservancy (focusing on biodiversity, climate, and plastics), WWF (World Wide Fund for Nature, with an extensive global oceans team working across 60 countries), and Mission Blue.",
+     "confidence": "high"
+    },
+    "sig": "EqQBCqEBAVjVB3sKNvNmq2nxiBP8y76/Nwj+N+MF2fkSLLgncMDi/sSdtcIEHAfXCvaZaYlh2aQZZQrZGYqECoUJrDiPQMT0tOe6mm6amN3XWfyYBE5QzXl7WgFgB227CU0Vfykvsyh+BRLpynYwcqkm04SDihbLTIffSvfsnlgdSdlwdfBzQvMDPv7gxvNmck4SJWqPyxKqsTys1S5NFVRTYGrYHFQ="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_2125008525829473548",
+    "name": "subquestion_done",
+    "result": "status=done action=subquestion_done question=1"
+   }
+  ]
+ }
+]

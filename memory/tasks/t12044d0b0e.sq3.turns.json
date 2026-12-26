@@ -1,0 +1,317 @@
+[
+ {
+  "role": "user",
+  "text": "[RESEARCH GOAL] Research and categorize common cybersecurity tools while emphasizing ethical use and practical application for a grey-hat perspective.\n[THE PLAN]\n  1. What are the core categories of ethical hacking tools and their primary use cases?  (done)\n  2. What is the legal and ethical framework for using tools like Nmap, Metasploit, and Burp Suite?  (done)\n  3. How do practitioners safely learn and test these tools?\n  4. What are the common tools in reconnaissance, scanning, exploitation, and cracking?\n\n[NOW: QUESTION 3] How do practitioners safely learn and test these tools?\nSuggested searches: best platforms to practice ethical hacking legally; how to build a home lab for cybersecurity practice; legal sandbox for pen testing\nTime for this question: about 7.1 minutes, 30 rounds."
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_4043962049921044546",
+    "name": "search_web",
+    "args": {
+     "query": "best platforms to practice ethical hacking legally safely"
+    },
+    "sig": "ErcBCrQBAVjVB3uAuqUjN2uM+JFKEfb4BwyDYOlQ4gOQeSjeMIXYu/S9H/0dnS7YlHsrwtq/zwMckreEP5IQ7qxinzJv+nP7tCftPHiL6cd1PQndFnspG92Ubgqr5cptfNwQiu9pexmzwDPybAL0+v+P1Jy9paTNFHzPB6WggGGfnYEDGTL3RNuGRLOmhlk8N8zHZzdVvPhnIF/LcVh5opq/w8+oWkQO2pJNu/CmWDQNnxpTEAsZaqW8"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_4043962049921044546",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: best platforms to practice ethical hacking legally safely\n1. Best Websites to Practice Ethical Hacking Legally\n   https://hackercoolmagazine.com/best-websites-to-practice-ethical-hacking-legally/\n   Aug 31, 2026 · In this guide, we’ll look at some of the best websites to practice ethical hacking legally, what each platform is good for and which ones beginners should start with.\n2. 10 Best Websites to Practice Ethical Hacking in 2026\n   https://www.placementpreparation.io/blog/best-websites-to-practice-ethical-hacking/\n   Nov 8, 2026 · Explore our curated list of best websites to practice ethical hacking to improve your cyber security skills with top interactive exercises, problems and challenges.\n3. 8 Vulnerable Web Applications to Practice Hacking Legally\n   https://geekflare.com/cybersecurity/practice-hacking-legally/\n   Jun 16, 2025 · It can be challenging for ethical hackers and penetration testers to test their capabilities legally, so having websites designed to be insecure and provide a safe environment to test hacking skills is a fantastic way to keep oneself challenged.\n4. 15 Best Cybersecurity Labs (2026): 7 Free, Prices Compared\n   https://hackerdna.com/blog/cybersecurity-labs\n   Nov 20, 2026 · Where to practice hacking legally: 15 cybersecurity labs ranked by skill level, with September 2026 prices, 7 completely free options and a zero-cost path.\n5. Vulnerable Machines and Sites: Where to Practice Hacking\n   https://tryhackme.com/resources/blog/vulnerable-machines-and-sites-where-to-practice-hacking-legally\n   The best places to practice hacking legally in 2026. Vulnerable machines, web apps and online platforms reviewed, with what each one gives you.\n6. The Best Platforms to Practice Hacking Legally — About Hacking\n   https://abouthacking.org/careers/legal-practice-platforms/\n   May 6, 2026 · Learn the best platforms for legal, hands-on practice and how to choose one for your level.\n7. 7 Websites to Practice Hacking Legally (Free & Paid)\n   https://securityelites.com/websites-where-you-can-practice-hacking-legally/\n   Mar 13, 2026 · This article identifies seven legal platforms where cybersecurity learners can practice hacking techniques on authorized vulnerable systems, addressing the critical need for hands-on practice environments that don't violate laws.\n8. Learn Real-World Penetration Testing: Hands-On Ethical Hacking...\n   https://www.freecodecamp.org/news/learn-real-world-penetration-testing-hands-on-ethical-hacking-crash-course/\n   Beau Carnes. Learn Real-World Penetration Testing: Hands-On Ethical Hacking Crash Course. Understanding how malicious actors infiltrate networks is the first step to building resilient infrastructure.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_16910179490711393427",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://tryhackme.com/resources/blog/vulnerable-machines-and-sites-where-to-practice-hacking-legally"
+    },
+    "sig": "ErcBCrQBAVjVB3uH5XdF7QHe3M8E7bheHp0JeIAJl1o83amlVy+NSkYK4swP5LJ1yNedivlWOGsUFTRsW3FLXmytHSwGHB3y5cCKq00lffl5jy9I/oqo7cmi5S0VfUMEz8kz3x2HpGsqfM73p15ITVLg+zG9nuDWhVXEZd7kqMfF4N6EKEHBRlVhOYStnr3h2ECOdT5fZMRZS+74EBLwiYcrdEqns/0/h1DtV3xa7cnjmslNvf7DfG5h"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_16910179490711393427",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://tryhackme.com/resources/blog/vulnerable-machines-and-sites-where-to-practice-hacking-legally\nTITLE: TryHackMe | Vulnerable Machines and Sites: Where to Practice Hacking\n\nHere's the thing nobody tells you when you start learning to hack: you cannot practise on real systems without permission. That is not a technicality. Unauthorised access is a criminal offence under the Computer Misuse Act and its equivalents worldwide, regardless of whether you cause damage or just poke around.\nThe good news? You do not need to. There is an entire ecosystem of deliberately broken machines and sites built specifically for you to attack, exploit, and own: legally, ethically, and completely consequence-free. This is where real skills get built.\nLet's break down the best options, what each one gives you, and where to start.\n\n## Why Practise Environments Matter\nReading about SQL injection is one thing. Firing off a payload and watching a database spit out credentials is another. The gap between understanding a concept and being able to apply it under pressure is closed by one thing: repetition in a real environment.\nEvery room you compromise, every machine you root, every vulnerability you chain into a full exploit is a building block. Do enough of them and the techniques stop feeling like steps to remember and start feeling like instincts. That is when you are ready for the real world.\n\n## Category 1: Online Platforms (Start Here)\nOnline platforms are the fastest way to get hands-on. No local setup. No configuration headaches. Just open your browser and start hacking.\n\n## TryHackMe\nThis is your starting point. TryHackMe gives you guided, structured rooms across every offensive skill area: web exploitation, network scanning, Active Directory attacks, privilege escalation, OSINT, CTF challenges, and more. The browser-based AttackBox means you can practise from anywhere without installing a single tool.\nWhat makes TryHackMe different from other platforms is the structure. Rooms explain the concept, walk you through the technique, and then put you in a live environment to apply it. You are not just reading theory and then facing a blank terminal. You are learning and doing at the same time.\nThe Jr Penetration Tester path takes you from fundamentals through web exploitation, network pentesting, and Active Directory attacks in a sequence that actually makes sense. Complete it and you have a public profile showing hundreds of hours of documented, hands-on offensive security practice.\nFree account gets you started with hundreds of rooms and one hour of daily AttackBox. Premium unlocks the full path at around $10 per month.\nBest for: Everyone. Beginners building foundations. Intermediate learners working through structured paths. Anyone who wants to crack their next challenge without the setup overhead.\n\n## Category 2: Intentionally Vulnerable Web Applications (Run Locally)\nThese are web applications built to be broken. Download them, spin them up locally in an isolated environment, and have at it. The key word is isolated: never expose these to a public network. They are deliberately insecure by design.\n\n## DVWA (Damn Vulnerable Web Application)\nDVWA is the classic starting point for web application security practice. It covers SQL injection, XSS, CSRF, command injection, file inclusion, and brute force across three difficulty levels: low, medium, and high. Turn the security level up and the same vulnerability becomes harder to exploit, which forces you to actually understand what you are doing rather than following a fixed recipe.\nDeploy it via Docker in minutes:\ndocker run --rm -it -p 80:80 vulnerables/web-dvwa\nBest for: Beginners learning OWASP Top 10 fundamentals. The adjustable difficulty is what makes it genuinely useful for building skills progressively.\n\n## OWASP Juice Shop\nJuice Shop is DVWA's more modern, more sophisticated cousin. It is a full JavaScript application (Node.js, Express, Angular) with over 100 vulnerabilities across beginner through expert difficulty. Crucially, it has a built-in challenge tracker so you always know what you have found and what you have missed.\nIt is the benchmark vulnerable web application for 2026: actively maintained, realistic in architecture, and comprehensive in coverage. If you only run one local web app, make it Juice Shop.\ndocker run --rm -p 3000:3000 bkimminich/juice-shop\nBest for: Anyone past the basics who wants a more realistic, comprehensive web application to test against.\n\n## OWASP WebGoat\nWebGoat takes a different approach. Instead of a free-form \"find the vulnerability\" environment, it is structured like an interactive textbook. It explains the vulnerability, walks you through the concept, and then challenges you to exploit it yourself. It even shows you the source code so you understand the root cause, not just the symptom.\nIf you want to understand why vulnerabilities exist rather than just how to exploit them, WebGoat is the pick.\nBest for: Learners who want the conceptual depth that pure exploitation practice does not always provide.\n\n## Category 3: Vulnerable Virtual Machines (Full System Practice)\nWeb apps cover one slice of the attack surface. Vulnerable VMs give you the full picture: network scanning, service enumeration, exploitation, privilege escalation, post-exploitation. This is where you practise the complete attack chain.\n\n## Metasploitable 2 and 3\nMetasploitable is a Linux virtual machine built to be exploited with Metasploit. It runs a deliberately misconfigured set of services, vulnerable FTP, SMB, web applications, databases, and more. Fire up Nmap, enumerate what is running, find your entry point, and get a shell.\nMetasploitable 3 adds Windows targets and more complex vulnerability chains, making it the natural progression once you have worked through version 2.\nBest for: Learning the full network penetration testing workflow. Scan, enumerate, exploit, escalate. This is the cycle that real engagements follow.\n\n## VulnHub\nVulnHub is a library of community-created vulnerable virtual machines, each designed as a self-contained challenge. Hundreds of machines, ranging from beginner-friendly to genuinely brutal, cover web exploitation, binary exploitation, Active Directory, CTF scenarios, and more. Every machine comes with a community writeup once you have solved it, so you can compare your approach to others.\nDownload a machine, import it into VirtualBox or VMware, and hack away.\nBest for: Intermediate learners who want unguided practice across a wide range of scenarios and skill areas.\n\n## Category 4: Web-Based Challenges and Learning Labs\n\n## PortSwigger Web Security Academy\nEntirely free. No account needed for most content. PortSwigger covers every major web application vulnerability class from apprentice through expert level, with live labs that test real exploitation rather than theory. If you are targeting web application penetration testing or bug bounty, this is the primary resource. Full stop.\nBest for: Web security specifically. Not a general starting point but exceptional within its scope.\n\n## HackThisSite\nHackThisSite is a long-running free platform with web challenges, realistic scenarios, and programming missions. It is less polished than modern platforms but carries a large community and a solid catalogue of challenges across multiple categories.\nBest for: Supplementary web challenge practice and CTF-style missions.\n\n## The Full Picture: Which to Use When\nResource\nType\nSkill level\nFree?\nBest for\nTryHackMe\nOnline platform\nBeginner to advanced\nFree tier + ~$10/mo Premium\nStructured, guided learning across all offensive skill areas\nDVWA\nLocal web app\nBeginner\nFree\nOWASP Top 10 basics with adjustable difficulty\nOWASP Juice Shop\nLocal web app\nBeginner to advanced\nFree\nComprehensive, modern web app with 100+ vulnerabilities\nOWASP WebGoat\nLocal web app\nBeginner to intermediate\nFree\nStructured, lesson-based web vulnerability learning\nMetasploitable 2/3\nVulnerable VM\nBeginner to intermediate\nFree\nFull network pentest workflow: scan, enumerate, exploit, escalate\nVulnHub\nVulnerable VM library\nBeginner to advanced\nFree\nUnguided machine challenges across all skill levels\nPortSwigger Web Academy\nOnline labs\nBeginner to expert\nFree\nWeb application security depth\n\n## The Golden Rule of Practice Environments\nOne rule, non-negotiable: isolate everything .\nVulnerable machines are vulnerable on purpose. DVWA, Metasploitable, Juice Shop: none of them should ever be accessible from the internet or from your main network. Run them inside VirtualBox or VMware with host-only or internal networking. Your practice environment is a controlled lab, not a live system.\nOn TryHackMe, this is handled for you. Every machine runs in an isolated cloud environment. No local setup, no network configuration, no risk of accidentally exposing a vulnerable service. It is the reason TryHackMe is the best starting point for most learners: you get the hands-on practice without the infrastructure headache.\n\n## The Smartest Way to Use All of These\nDo not pick one and ignore the rest. Use them in combination, in sequence.\nStart on TryHackMe. The guided rooms build the fundamentals and give you the technique vocabulary you need to make sense of everything else. Once you have completed the foundational rooms and started on the Jr Penetration Tester path, spin up Juice Shop or Metasploitable locally and try to apply what you have learned without guidance.\nThat combination of structured learning on TryHackMe followed by unguided practice in local lab environments is how skills move from \"I know how to do this\" to \"I can do this without thinking about it.\"\nCrack your first challenge. Root your first machine. Level up.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_724627705163862627",
+    "name": "record_finding",
+    "args": {
+     "source_url": "https://tryhackme.com/resources/blog/vulnerable-machines-and-sites-where-to-practice-hacking-legally",
+     "quote": "You cannot practise on real systems without permission. That is not a technicality. Unauthorised access is a criminal offence under the Computer Misuse Act and its equivalents worldwide, regardless of whether you cause damage or just poke around.",
+     "claim": "Unauthorized access to systems is a criminal offense, making it essential for practitioners to use only authorized environments for learning and testing.",
+     "source_title": "TryHackMe | Vulnerable Machines and Sites: Where to Practice Hacking"
+    },
+    "sig": "ErcBCrQBAVjVB3uyhex2U6ciDiIzdivikz6K5l3yTqzPOu2XkxTSuCnjANbzcvuWj/DFFb5Zh6De3dEQRydyaE38nb4ZSBAYEFsBFLRNwyd/xUkuEFCi3SxlaZzxEbDNJOUf8OQj8Kr0NUrT8ujBwMiWtoo7NzTuaPt5ELJWvqllvTjSCFJp1b0H7cqgnxE/REoJVpSd8y03We9o/XbX9GOxIJZ3bVKmOyYuld2RxV4jbQKDZY6jImPi"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_724627705163862627",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=5 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_12599794120274407769",
+    "name": "record_finding",
+    "args": {
+     "claim": "Practitioners should use intentionally vulnerable applications and virtual machines in isolated, non-public, host-only, or internal network environments to prevent accidental exposure to the internet.",
+     "quote": "One rule, non-negotiable: isolate everything . Vulnerable machines are vulnerable on purpose... none of them should ever be accessible from the internet or from your main network. Run them inside VirtualBox or VMware with host-only or internal networking.",
+     "source_title": "TryHackMe | Vulnerable Machines and Sites: Where to Practice Hacking",
+     "source_url": "https://tryhackme.com/resources/blog/vulnerable-machines-and-sites-where-to-practice-hacking-legally"
+    },
+    "sig": "ErcBCrQBAVjVB3urZbsPax7s1MNNLAoqv69qKCDVb6+8OeSejHSCqxRoB1qBFlZl2Du+/sDTd9FuFYU5IvE+OhKWE/Upr4GeEkTKNHfdhwMfeIzJb1tM6RvK0uIa5H8h/0s+R51rfPYMzPFlaJAZ7SdUtFTRtT3SJvLPeDGR25VmQsc0JQnkqW7wN78qP5QlLrr28/2W7lCT3iw7QBwD9Y2Dowq5sn2snm4ALGOcGfW0+Dceh5tZhYSq"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_12599794120274407769",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=5 quote_check=partial"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_17426747553002781979",
+    "name": "record_finding",
+    "args": {
+     "claim": "Combining structured online learning platforms (like TryHackMe or PortSwigger Web Security Academy) with unguided practice on local, isolated vulnerable VMs (like Metasploitable or VulnHub) is an effective way to build and reinforce cybersecurity skills.",
+     "quote": "That combination of structured learning on TryHackMe followed by unguided practice in local lab environments is how skills move from \"I know how to do this\" to \"I can do this without thinking about it.\"",
+     "source_url": "https://tryhackme.com/resources/blog/vulnerable-machines-and-sites-where-to-practice-hacking-legally",
+     "source_title": "TryHackMe | Vulnerable Machines and Sites: Where to Practice Hacking"
+    },
+    "sig": "ErcBCrQBAVjVB3vEbh6C6zhVFpMWTNn8qhi0Vi+lpafkson55wzo7WTAguHSDywQsuGmD6BDpgOt2caJblZJi84KT3FA/B46GUgjuKuGC5MxYr+LMMoDG5EWO4N8V1sNFJn09dMo/UobW8lFhxi+KIJ0c0UePiO1B5c17t70aQxCczQ84AQzNbX/VcVuSA2qoe5cmpGhVTLx6MQ4n5zN0TuiUHwufNt6fmPRya/nAs8OzV93KD1u+mta"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_17426747553002781979",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=5 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_1675935240517502107",
+    "name": "subquestion_done",
+    "args": {
+     "confidence": "high",
+     "summary": "Practitioners safely learn and test ethical hacking tools by exclusively using legal, authorized environments such as online training platforms (e.g., TryHackMe, PortSwigger) and intentionally vulnerable, isolated virtual machines (e.g., Metasploitable, VulnHub). A critical practice is to isolate all vulnerable lab components within internal or host-only network configurations to ensure no accidental exposure to the internet."
+    },
+    "sig": "ErcBCrQBAVjVB3vrjLL5KehW7yqzuAy7CeiZWVfWEmVmieGsnUyUC8WOBbDU6CI3OmmMH0fTFzbRFOExdeeXOERm/jOJDnqegcyZ1OCzHpAfncXgDs5ErSELgfTZD5JjpBf2p2EgjHM/GHmI5XiC2ioX5Y2qkdWX06f480IQSe/ldKnPmAhk/MoybWhdEtzs3fYED8WPfJ8GhQkjcPxvNZijiUBPMYMl9zfiEyLOMuShu7iNooSzKqO/"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_1675935240517502107",
+    "name": "subquestion_done",
+    "result": "status=failed action=subquestion_done reason=\"not yet: findings for this question come from 1 page(s) read in full. Read at least 1 more independent source(s) with fetch_page and record what they say — unless you have searched and there are none; then call this again and say so.\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_14640657721940613625",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://hackercoolmagazine.com/best-websites-to-practice-ethical-hacking-legally/"
+    },
+    "sig": "ErcBCrQBAVjVB3s82W9jG6ek/tIZ4ObnUQZSrxlIJK1s+uXHTjgnZPiyiPaeYjdXJP/K6AJ0ZFv2/1cDYP3MTI5ht/mYkmAGHIaMtNakmfdoqygl4Qhp0FN29cNHIPD/yc0hFY5zHDcS3VcOZ6h7fWambpBd0Ia9Itf/umd2c42RLyVIWFYc457W/yhnbt1PmnphqDE7MeD0ha0XcUZXK+CtkF8c6m5qK22FztBWfXR3lD5PK8n/6a8L"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_14640657721940613625",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://hackercoolmagazine.com/best-websites-to-practice-ethical-hacking-legally/?v=1cd3c693132f\nTITLE: Best Websites to Practice Ethical Hacking Legally\n\nLearning ethical hacking is very different from simply reading about cybersecurity . You can study what port scanning is, memorize vulnerability definitions and watch penetration-testing videos but eventually, you need a safe environment where you can actually practice. The problem is that you cannot legally practice hacking against random websites, servers or networks without permission.\nFortunately, there are many websites specifically designed for cybersecurity training. These platforms provide intentionally vulnerable machines, web applications, challenges, simulated networks and guided exercises where you can develop practical skills legally. In this guide, we’ll look at some of the best websites to practice ethical hacking legally, what each platform is good for and which ones beginners should start with.\n\n## NEW TO ETHICAL HACKING?\nStart your ethical hacking journey with our FREE Beginner Ethical Hacker Starter Kit (2026 Edition).\nGet beginner-friendly guidance to understand the fundamentals of ethical hacking and take your first steps into cybersecurity.\nWhy Practice Ethical Hacking on Dedicated Platforms?\nEthical hacking requires practical experience. A dedicated training platform gives you an environment where you can experiment without worrying about accidentally attacking someone else’s infrastructure.\nThese platforms can help you practice:\n- Network scanning\n- Enumeration\n- Linux\n- Web application security\n- Vulnerability assessment\n- Password security\n- Privilege escalation\n- Active Directory\n- Digital forensics\n- Capture-the-Flag challenges\nMany platforms also provide hints, walkthroughs, learning paths or difficulty levels. That makes them particularly useful for beginners.\n1. TryHackMe\nTryHackMe is one of the strongest starting points for beginners. It provides browser-based cybersecurity training with guided lessons, practical exercises and intentionally vulnerable environments. Its content covers areas including networking, Linux, web security, penetration testing, Active Directory, OSINT and defensive security.\nWhy Beginners Should Try It:\nTryHackMe combines explanation and practice. Instead of reading an entire lesson and then trying to figure out what to do next, you can learn a concept and immediately apply it in a controlled environment. The platform also has free content, although some rooms and features require a subscription.\nBest For\nComplete beginners who want structured learning.\n2. Hack The Box\nHack The Box is well known among penetration testers and cybersecurity enthusiasts. It provides hands-on machines and challenges designed to simulate realistic security scenarios.\nCompared with beginner-oriented platforms, Hack The Box can feel less guided. That’s actually one of its strengths once you’ve developed basic skills.\nYou’ll often need to figure out:\n- What to investigate\n- Which services matter\n- Where to look for weaknesses\n- How different findings connect\nThe platform has free introductory content, while additional machines and learning content require paid access.\nBest For\nBeginners moving toward intermediate penetration testing.\n3. PortSwigger Web Security Academy\nPortSwigger Web Security Academy is an outstanding resource if your goal is web application security. The Academy is completely free and contains interactive labs covering many web security topics, including SQL injection , XSS , CSRF , API testing, authentication, access control and other vulnerabilities.\nThe major advantage is depth. Rather than simply giving you a vulnerable machine and saying “find the vulnerability,” the Academy explains the underlying concept and then gives you hands-on labs.\nBest For:\nWeb penetration testing and bug-bounty beginners.\n4. OverTheWire\nOverTheWire is an excellent resource for learning fundamental cybersecurity and Linux skills through wargames. One of the best-known challenges is Bandit, which gradually introduces Linux command-line concepts. This makes it particularly useful before jumping into advanced penetration-testing platforms.\nYou’ll develop familiarity with:\n- Linux commands\n- Files\n- Permissions\n- SSH\n- Processes\n- Basic problem solving\nBest For\nBeginners who need stronger Linux fundamentals.\n5. PicoCTF\npicoCTF provides Capture-the-Flag challenges covering different areas of cybersecurity. CTF-style challenges encourage you to investigate a problem and find a solution.\nDepending on the challenge, you may encounter topics such as:\n- Web security\n- Cryptography\n- Forensics\n- Reverse engineering\n- Binary exploitation\n- General security concepts\nIt’s particularly useful for students and beginners who enjoy solving puzzles.\nBest For\nBeginners who want broad cybersecurity practice through challenges.\n6. VulnHub\nVulnHub provides downloadable vulnerable virtual machines designed for cybersecurity practice. Instead of doing everything through a browser, you can download a vulnerable machine and run it inside your own virtualization environment. This makes VulnHub particularly useful for people building a home ethical-hacking lab.\nYou can practice a complete workflow:\nDiscovery → Scanning → Enumeration → Vulnerability Analysis → Exploitation → Privilege Escalation\nBest For:\nLearners who want independent, hands-on virtual-machine practice.\n7. OWASP Juice Shop\nOWASP Juice Shop is a deliberately vulnerable web application created for security training. Unlike a generic CTF, Juice Shop resembles a modern web application and contains many different security challenges. It can be run locally, making it an excellent addition to a home cybersecurity lab.\nWhat Can You Learn?\nYou can explore concepts involving:\n- Authentication\n- Access control\n- Input validation\n- Web application vulnerabilities\n- Security misconfigurations\nBest For\nBeginners learning web application security.\n8. OWASP WebGoat\nOWASP WebGoat is another deliberately vulnerable application designed for learning web security. Its lesson-oriented approach makes it useful for beginners who want to understand why vulnerabilities occur, rather than simply completing challenges. This makes WebGoat a useful companion to Juice Shop and PortSwigger Web Security Academy.\nBest For\nBeginners who want structured web vulnerability lessons.\n\n## READY TO BUILD YOUR ETHICAL HACKING FOUNDATIONS?\nGo beyond the basics. Develop the essential knowledge every aspiring ethical hacker needs. Your learning package includes:\nNetworking Fundamentals Linux Fundamentals Windows Fundamentals Web Fundamentals Command Line Essentials Virtual Labs\n\n## $1 INTRODUCTORY TRIAL 6 Foundation Resources + Full Magazine Access\nTrial terms apply. Post-trial subscription billing is manual.\n9. DVWA\nDamn Vulnerable Web Application (DVWA) is a deliberately vulnerable web application designed for security training. It provides a controlled environment where learners can explore common web security concepts.\nDVWA is particularly useful when combined with tools such as Burp Suite or OWASP ZAP . The advantage of running a vulnerable application locally is that you control the target and can safely experiment within your lab.\nBest For\nBeginners learning fundamental web vulnerabilities.\n10. CTFtime\nCTFtime is useful for discovering Capture-the-Flag competitions and cybersecurity events. Rather than being one single training course, CTFtime acts as a directory and community resource for CTF competitions. This can help you move from guided practice toward competitive and collaborative cybersecurity challenges.\nBest For\nLearners who want to participate in cybersecurity competitions.\nWhich Website Should Beginners Start With?\nDon’t try to use all these platforms simultaneously. Choose based on your current skill level.\nPlatform\nBest For\nBeginner Friendly\nTryHackMe\nStructured cybersecurity learning\n⭐⭐⭐⭐⭐\nPortSwigger Academy\nWeb security\n⭐⭐⭐⭐⭐\nOverTheWire\nLinux fundamentals\n⭐⭐⭐⭐⭐\nPicoCTF\nCTF challenges\n⭐⭐⭐⭐⭐\nOWASP WebGoat\nWeb security concepts\n⭐⭐⭐⭐⭐\nDVWA\nBasic web vulnerabilities\n⭐⭐⭐⭐⭐\nHack The Box\nRealistic pentesting practice\n⭐⭐⭐\nVulnHub\nVulnerable VMs\n⭐⭐⭐\nOWASP Juice Shop\nModern web security\n⭐⭐⭐⭐\nCTFtime\nCTF competitions\n⭐⭐⭐\nA Beginner-Friendly Learning Path\nInstead of jumping directly into difficult machines, follow this path.\nStep 1: Learn Linux\nStart with OverTheWire Bandit. Build familiarity with the command line and basic Linux concepts.\nStep 2: Learn Cybersecurity Fundamentals\nUse TryHackMe to build your networking, Linux and security foundations.\nStep 3: Start Web Security\nMove to PortSwigger Web Security Academy. Practice web vulnerabilities in its controlled labs.\nStep 4: Build Your Own Lab\nInstall DVWA, OWASP Juice Shop or WebGoat locally. Now you can practice using tools such as Burp Suite and Nmap .\nStep 5: Try CTF Challenges\nUse PicoCTF to develop problem-solving skills.\nStep 6: Move Toward Independent Practice\nOnce your fundamentals are stronger, start working through Hack The Box or VulnHub challenges.\nThis path prevents the common beginner mistake of jumping straight into advanced machines without understanding the basics.\nWebsites vs Home Labs\nOnline platforms and home labs complement each other.\nOnline Platforms\nAdvantages:\n- No complicated setup\n- Structured exercises\n- Guided learning\n- Community support\n- Accessible from anywhere\nHome Labs\nAdvantages:\n- Complete control\n- Repeatable experiments\n- Custom environments\n- Practice with your own tools\n- Greater understanding of networking\nA strong beginner strategy is to use both.\nFor example:\nTryHackMe → Learn the concept ↓ PortSwigger → Practice the technique ↓ Juice Shop/DVWA → Recreate it locally ↓ VulnHub/HTB → Solve a less-guided challenge\nThis turns guided learning into independent problem-solving.\nThe Most Important Rule: Stay Legal\nJust because you can access a website or server doesn’t mean you’re allowed to test it.\nNever use your newly learned skills against:\n- Random websites\n- Someone else’s server\n- Public Wi-Fi\n- Company infrastructure\n- Other people’s accounts\n- Devices you don’t own\nInstead, use platforms specifically designed for security training. Dedicated training environments exist precisely so you can practice without crossing legal or ethical boundaries. If you build your own lab using vulnerable virtual machines or applications, keep those systems properly isolated from your normal network and the public Internet.\nHow to Get the Most From Practice Websites\nDon’t measure your progress by the number of machines you’ve completed. Focus on what you learned.\nAfter every challenge, ask yourself:\n- What vulnerability did I encounter?\n- Why did it exist?\n- How did I identify it?\n- What security concept did it demonstrate?\n- How could a defender prevent it?\n- Could I explain the issue to someone else?\nKeep notes about your exercises. Over time, your notes can become a personal cybersecurity knowledge base and even provide material for a professional portfolio.\nConclusion\nYou don’t need to test real websites to become good at ethical hacking. In fact, beginners should avoid unauthorized testing entirely. Platforms such as TryHackMe, Hack The Box, PortSwigger Web Security Academy, OverTheWire, PicoCTF, VulnHub and OWASP’s vulnerable applications provide dedicated environments where you can develop practical cybersecurity skills safely.\nStart with guided learning. Build your fundamentals. Practice repeatedly.\nThen gradually move toward more independent challenges. The goal isn’t simply to “hack a machine.” The real goal is to understand why a vulnerability exists, how it can be identified, how it can be exploited in an authorized environment and how it can ultimately be prevented. That’s what turns tool usage into genuine ethical-hacking skill.\n\n## YOUR ETHICAL HACKING JOURNEY STARTS HERE!\nNot sure where to begin? Download our FREE 18-page Beginner Ethical Hacker Starter Kit (2026 Edition).\nTake your first step towards building practical cybersecurity knowledge.\n\n## 1 thought on “ Best Websites to Practice Ethical Hacking Legally ”\n- netsec_learner 31/08/2026 That’s a really important point – it’s fantastic to find resources for hands-on practice, but respecting legal boundaries is absolutely key in this field.\nThat’s a really important point – it’s fantastic to find resources for hands-on practice, but respecting legal boundaries is absolutely key in this field.\nComments are closed.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_11916393830425478335",
+    "name": "record_finding",
+    "args": {
+     "quote": "Platforms such as TryHackMe, Hack The Box, PortSwigger Web Security Academy, OverTheWire, PicoCTF, VulnHub and OWASP’s vulnerable applications provide dedicated environments where you can develop practical cybersecurity skills safely.",
+     "source_title": "Best Websites to Practice Ethical Hacking Legally",
+     "source_url": "https://hackercoolmagazine.com/best-websites-to-practice-ethical-hacking-legally/",
+     "claim": "Practitioners can legally build cybersecurity skills by utilizing dedicated, authorized platforms and environments like TryHackMe, Hack The Box, PortSwigger Web Security Academy, OverTheWire, PicoCTF, VulnHub, and intentionally vulnerable local apps (DVWA, OWASP Juice Shop, WebGoat)."
+    },
+    "sig": "ErcBCrQBAVjVB3uT5nkCYe1/RrhEBcUisHMfwItz6/apKvYLgss6V4Qp99POzuDT6X0wtqR24CkkoEIX1n5NyJJq0FV0WqxeSo0i2Nm2amPM5tO1DGKV9zAgJbWoyiRxQft+Fw8bMgh8DD/odSOT2LgFhKnGNeuzb25ejdtyacz9m1oGeRJ7cBLdCqg3V8I7zHwjQTX/rww+jf3RMYcjbjAwp/zP7fghqyC0Bm/xFvQZi8U9QgwTlZPm"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_11916393830425478335",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=6 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_4922953703922296768",
+    "name": "record_finding",
+    "args": {
+     "claim": "A recommended beginner learning path involves starting with Linux fundamentals (OverTheWire), moving to structured online cybersecurity training (TryHackMe), then practicing web-specific vulnerabilities (PortSwigger Academy) before building a local lab for unguided tool practice (DVWA/Juice Shop).",
+     "quote": "Instead of jumping directly into difficult machines, follow this path... Step 1: Learn Linux... Step 2: Learn Cybersecurity Fundamentals... Step 3: Start Web Security... Step 4: Build Your Own Lab... Step 5: Try CTF Challenges... Step 6: Move Toward Independent Practice... This turns guided learning into independent problem-solving.",
+     "source_url": "https://hackercoolmagazine.com/best-websites-to-practice-ethical-hacking-legally/",
+     "source_title": "Best Websites to Practice Ethical Hacking Legally"
+    },
+    "sig": "EqsBCqgBAVjVB3tG0yppaG3ILPgtsB7tg/T5M1zQog5ea/OyTKSgTy8RgRsgPd65GDTiZa3L5vrywDah0oCx34m4Q5V4xaRCDXjZxhxVVu9SaZSScIDcH++hE5B3rprSHlV49oG2baivfMEBKcHuz16owljEgUUJcF5pCUa2KoKVRRagQAxzfvhNDQWMYyFQZIxkMDEZLwtKsrZmJwPG3PYlBvLwutlAPFTwS+pu"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_4922953703922296768",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=6 quote_check=missing -- That quote is not on the page. Copy the exact words from the page, or this finding counts as unverified."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_1920505578594128645",
+    "name": "record_finding",
+    "args": {
+     "source_url": "https://hackercoolmagazine.com/best-websites-to-practice-ethical-hacking-legally/",
+     "quote": "Step 1: Learn Linux ... Step 2: Learn Cybersecurity Fundamentals ... Step 3: Start Web Security ... Step 4: Build Your Own Lab ... Step 5: Try CTF Challenges ... Step 6: Move Toward Independent Practice ... This path prevents the common beginner mistake of jumping straight into advanced machines without understanding the basics.",
+     "claim": "A recommended beginner learning path involves starting with Linux fundamentals, moving to structured cybersecurity foundations, then specialized web security, before eventually building a home lab and attempting unguided challenges.",
+     "source_title": "Best Websites to Practice Ethical Hacking Legally"
+    },
+    "sig": "EqsBCqgBAVjVB3uzgjVMOL0Q/yzihBbE4Qh3HSf42Pbc8f4GMnMiIIhW1CcNGmb5x3k8t7KwMh/VV+7x1i1OIjh6+6Ch472JcvJTnbyrI+EI0ZOhouT+qVpbngh+Sh4pLeSQKa1Y9xifFxPJEo2eGwunDzqsTXeq7XUcz7XhaTjI3D+6x4yE15L5sOb0vCY/fa2VYIghxvoS2uXJ0rpHl1dDeqYuMp1NAFU/w5e+"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_1920505578594128645",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=6 quote_check=missing -- That quote is not on the page. Copy the exact words from the page, or this finding counts as unverified."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_7043068791626280452",
+    "name": "record_finding",
+    "args": {
+     "source_url": "https://hackercoolmagazine.com/best-websites-to-practice-ethical-hacking-legally/",
+     "quote": "Step 1: Learn Linux Start with OverTheWire Bandit... Step 2: Learn Cybersecurity Fundamentals Use TryHackMe... Step 3: Start Web Security Move to PortSwigger Web Security Academy... Step 4: Build Your Own Lab Install DVWA, OWASP Juice Shop or WebGoat locally... Step 5: Try CTF Challenges... Step 6: Move Toward Independent Practice... Once your fundamentals are stronger, start working through Hack The Box or VulnHub challenges.",
+     "claim": "A recommended beginner learning path involves starting with Linux fundamentals, moving to structured cybersecurity foundations, then specialized web security, before eventually building a home lab and attempting unguided challenges.",
+     "source_title": "Best Websites to Practice Ethical Hacking Legally"
+    },
+    "sig": "EqsBCqgBAVjVB3tTbyFjSNf6ZnaGGb40CroezEFn+IloOHuLo9iYzSKTUTy+DVHeMBk+xyUN2neP3lsRB5BY5K47OABhP1dhRyBAciZO/iTOZzgPytE/m4+1mo5sjwQcj7C1X8SounrwdjQ5vwl8Q2sMNe2FxOs8cs6F5lXtB+n2SlbebB88+bFp49g0WLJzZxH11ndcZkPHoZ4zwKVuMOfcea/SAtuz/DAxxSNp"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_7043068791626280452",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=6 quote_check=partial"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_9441104658298703364",
+    "name": "subquestion_done",
+    "args": {
+     "summary": "Practitioners safely learn and test ethical hacking tools by using authorized online training platforms (e.g., TryHackMe, PortSwigger, Hack The Box) and hosting intentionally vulnerable systems in isolated local labs (e.g., Metasploitable, DVWA). A key safety practice is isolating all vulnerable lab components within host-only or internal network configurations to prevent exposure to the internet or production environments. For beginners, a structured path is recommended, starting with Linux and cybersecurity fundamentals before progressing to unguided machine exploitation.",
+     "confidence": "high"
+    },
+    "sig": "EqsBCqgBAVjVB3u9cOZjrGVcrBc9dK/pd4Qc9sqWCX7mzJ3nzbQaXt/B8dLVSY4mb9YJ+deqW09JuhnDd4+XXpgeo+b2JUKZgvFvvPGZ7drYE0XirpcJsHH62Ycla7rMnvBTqfL+mjTLXz2SXvf5Zn8ucHqB2WOkUFuxv+hiaEFscl9Oi6+2Ke3r++hTLo7qqpB9y1XKSkEZYFsWQnsN/zaBJOerrEg9fOUSb2fF"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_9441104658298703364",
+    "name": "subquestion_done",
+    "result": "status=done action=subquestion_done question=3"
+   }
+  ]
+ }
+]

@@ -1,0 +1,73 @@
+## GIMP RAM Requirements - How Much Memory Does GIMP Need?
+GIMP can technically run on 2 GB of RAM, but the experience varies enormously depending on what you are doing. This page gives you real numbers for different tasks, explains why GIMP uses more memory than you might expect, and shows how to squeeze better performance out of low-RAM systems.
+
+## RAM Quick Reference by Use Case
+RAM
+Experience
+2 GB
+Barely runs; small images only (web graphics, thumbnails). Expect constant swapping and frequent slowdowns.
+4 GB
+Minimum for casual use. Fine for simple photo edits on typical smartphone photos. Struggles with multi-layer documents.
+8 GB
+Recommended for photo editing. Handles most photography workflows comfortably. Some large files or many layers may hit the swap.
+16 GB
+Comfortable for complex multi-layer projects. Batch processing, A3 posters at 300 DPI, and heavy compositing all work without frustration.
+32 GB+
+Professional and large-format work. Stitched panoramas, large-format print files, and extensive undo history without any memory pressure.
+These figures assume GIMP's tile cache is configured to use an appropriate portion of available RAM. The default tile cache (often 512 MB) is far too small for modern systems - See the performance fixes guide for how to increase it.
+
+## RAM Usage by Task Type
+GIMP's actual memory consumption depends heavily on what you are doing. These figures reflect typical usage including GIMP's base memory footprint, GEGL buffers, and undo history for a typical editing session.
+Task
+Approximate RAM Usage
+Open a 24 MP JPEG (single image, no editing)
+200–400 MB (GIMP base + decoded image in GEGL linear light format)
+Edit a 24 MP photo with 10 layers
+1–2 GB (each layer adds to the memory footprint)
+Large poster (A3 at 300 DPI)
+2–4 GB depending on color depth and layer count
+Complex composition with 20+ layers
+4–8 GB - This is where 8 GB systems start to struggle
+Batch processing 100 photos (BIMP or Script-Fu)
+2–4 GB (one image loaded at a time, but GEGL buffers accumulate)
+Panorama stitch (10 photos, 50 MP output)
+8–16 GB - 32 GB recommended for comfortable stitching
+
+## How GIMP Uses RAM - Under the Hood
+Understanding why GIMP uses as much RAM as it does helps you make better decisions about how to configure it.
+
+## Tile Cache
+GIMP divides images into 64x64 pixel tiles and keeps the most-recently-accessed tiles in a RAM cache. When a tile is needed and is not in the cache, it is loaded from the swap file on disk. The tile cache size (configurable in Preferences → Environment) directly controls how much RAM GIMP dedicates to this cache. A larger cache means fewer disk reads and dramatically better performance on large images.
+
+## GEGL Buffers and Linear Light
+GIMP processes images through GEGL (Generic Graphics Library) in linear light floating-point format internally, even if you are editing an 8-bit image. A 24 MP JPEG that takes 7 MB on disk expands to roughly 270 MB as an uncompressed 8-bit RGBA buffer - And GEGL may keep additional processing buffers for filters and adjustments. At 16-bit or 32-bit precision, the same image can consume 540 MB to 1 GB per GEGL buffer.
+
+## Undo History
+Every undo step stores the complete state of modified tiles. For a large multi-layer document, this means each undo step can be several hundred megabytes. With the default 25 undo steps, GIMP can accumulate several gigabytes of undo data during an active editing session. This is one of the most effective areas to optimize on low-RAM systems. The disk space requirements guide explains swap file behaviour in more detail.
+
+## Brush Cache
+GIMP preloads all installed brushes into memory at startup. A single large brush pack (common downloads include 200+ brushes at high resolution) can add 50–200 MB to GIMP's base memory footprint. If you have installed many brush packs, this compounds quickly.
+
+## Configuring GIMP for Low-RAM Systems
+If you are running GIMP on a system with 4 GB or less of RAM, these settings reduce memory pressure without eliminating GIMP's usefulness:
+- Reduce tile cache: Edit → Preferences → Environment. On a 4 GB system, set the tile cache to 1–1.5 GB to leave headroom for the OS. This will cause more swap file activity, but keeps the OS stable.
+- Reduce undo steps to 5: Edit → Preferences → Environment → set Maximum Undo Memory to 256 MB and minimum undo levels to 3.
+- Close all other applications: Web browsers, especially Chrome and Firefox with multiple tabs, can consume 1–2 GB of RAM. Close them before a heavy GIMP session.
+- Use 8-bit precision: Go to Image → Precision → 8 bit Gamma. This halves the buffer size compared to 16-bit mode. You lose some color depth in operations like Curves, but it is a practical trade-off on low-RAM hardware.
+- Work on crops: For large photos, use the Rectangle Select tool to select a region and use Image → Crop to Selection. Work on the crop, apply the changes, then undo the crop. This avoids loading the full image into GEGL buffers at once for many common editing tasks.
+
+## 32-Bit vs 64-Bit GIMP
+The GIMP version you install affects the maximum RAM it can use:
+- GIMP 3.x on macOS: 64-bit only. 32-bit is not supported.
+- GIMP 3.x on Linux: 64-bit only on modern distributions.
+- GIMP 3.x on Windows: 64-bit build available and strongly recommended. Always download the 64-bit installer from gimp.org.
+- GIMP 2.10 (legacy): 32-bit builds existed for Windows. A 32-bit process can only address approximately 4 GB of virtual memory regardless of how much RAM the system has. Even on a 32 GB system, a 32-bit GIMP would be limited to ~4 GB total - This was a significant bottleneck for large file work.
+If you are on Windows and downloaded GIMP years ago, check whether you have the 32-bit version installed. Download the 64-bit installer from gimp.org and reinstall to unlock full RAM access.
+
+## GIMP vs Photoshop RAM Usage
+Users switching from Photoshop sometimes find that GIMP feels more memory-hungry - Or sometimes less. The truth is nuanced.
+Photoshop uses RAM more aggressively for its performance cache, smart object previews, and 3D layer data. A complex Photoshop document with smart objects can hold multiple full-resolution cached versions of each layer. Photoshop's default memory allocation is also much higher (typically 70% of RAM by default), so it often claims more RAM even for simpler tasks.
+GIMP uses the swap file more aggressively than Photoshop as a fallback, which means that on systems with limited RAM, GIMP may feel slower (due to disk swapping) while actually consuming less RAM than a comparable Photoshop session would.
+The practical difference: on an 8 GB system, both applications are workable but neither is comfortable for very large files. Both benefit significantly from upgrading to 16 GB. On 16 GB or more, the RAM difference between the two applications becomes negligible for typical photography and design workflows. For guidance on GPU requirements, see the GIMP GPU support page .
+
+## Related Questions

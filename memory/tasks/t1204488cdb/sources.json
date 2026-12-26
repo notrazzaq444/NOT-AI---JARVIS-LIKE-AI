@@ -1,0 +1,44 @@
+{
+ "https://www.avast.com/c-hacker-types": {
+  "n": 1,
+  "url": "https://www.avast.com/c-hacker-types",
+  "title": "Hacker Types: Black Hat, White Hat, Gray Hat & More",
+  "read": true,
+  "page": "261ea879dd2ace15.txt"
+ },
+ "https://www.geeksforgeeks.org/what-is-a-hacker": {
+  "n": 2,
+  "url": "https://www.geeksforgeeks.org/what-is-a-hacker/",
+  "title": "Hackers and Their Types - GeeksforGeeks",
+  "read": true,
+  "page": "d06bbc60b8ad7dec.txt"
+ },
+ "https://nexsonit.com/tutorials/ethical-hacking-terminologies": {
+  "n": 3,
+  "url": "https://nexsonit.com/tutorials/ethical-hacking-terminologies",
+  "title": "Ethical Hacking Terminologies - Cybersecurity Glossary | Nexson IT Academy",
+  "read": true,
+  "page": "1ae6fe0890d4404a.txt"
+ },
+ "https://www.paloaltonetworks.com/cyberpedia/what-is-mitre-attack": {
+  "n": 4,
+  "url": "https://www.paloaltonetworks.com/cyberpedia/what-is-mitre-attack",
+  "title": "What Is MITRE ATT&CK Framework? - Palo Alto Networks",
+  "read": true,
+  "page": "a0f63aa91341dbbd.txt"
+ },
+ "https://netalith.com/blogs/ethical-hacking/5-phases-of-ethical-hacking-pentesting-methodology-guide": {
+  "n": 5,
+  "url": "https://netalith.com/blogs/ethical-hacking/5-phases-of-ethical-hacking-pentesting-methodology-guide",
+  "title": "The 5 Essential Ethical Hacking Phases: A Professional Pentesting Guide",
+  "read": true,
+  "page": "c546344e249c68f5.txt"
+ },
+ "https://qualysec.com/penetration-testing-execution-standard": {
+  "n": 6,
+  "url": "https://qualysec.com/penetration-testing-execution-standard/",
+  "title": "Penetration Testing Execution Standard (PTES): 2026 Framework",
+  "read": true,
+  "page": "75a530c4c3b245e5.txt"
+ }
+}

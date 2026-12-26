@@ -1,0 +1,217 @@
+## What Is Hacking? Basics, Types and How to Start (2026)
+- Twitter
+- LinkedIn
+- Facebook
+- Reddit
+- Copy link
+- What Is Hacking?
+- A Brief History of Hacking
+- Types of Hackers: White, Black, and Gray Hat White Hat Hackers Black Hat Hackers Gray Hat Hackers Other Color Codes You Will Hear
+- White Hat Hackers
+- Black Hat Hackers
+- Gray Hat Hackers
+- Other Color Codes You Will Hear
+- The 5 Phases of a Hacker's Methodology Phase 1: Reconnaissance Phase 2: Scanning and Enumeration Phase 3: Exploitation Phase 4: Privilege Escalation Phase 5: Persistence and Covering Tracks
+- Phase 1: Reconnaissance
+- Phase 2: Scanning and Enumeration
+- Phase 3: Exploitation
+- Phase 4: Privilege Escalation
+- Phase 5: Persistence and Covering Tracks
+- Categories of Hacking by Target Web Application Hacking Network Hacking System Hacking and Privilege Escalation Wireless and Mobile Hacking Social Engineering
+- Web Application Hacking
+- Network Hacking
+- System Hacking and Privilege Escalation
+- Wireless and Mobile Hacking
+- Social Engineering
+- Common Hacking Tools Nmap Burp Suite Metasploit and Msfvenom Hashcat and John the Ripper Tools to Avoid
+- Nmap
+- Burp Suite
+- Metasploit and Msfvenom
+- Hashcat and John the Ripper
+- Tools to Avoid
+- Is Hacking Legal? Authorization and the CFAA
+- How to Learn Hacking Build the Foundation Pick a Specialty and Drill It Practice on Sandboxed Targets Get a Certification When You Are Ready
+- Build the Foundation
+- Pick a Specialty and Drill It
+- Practice on Sandboxed Targets
+- Get a Certification When You Are Ready
+- Frequently Asked Questions
+- Your Next Steps
+A teenager types a single apostrophe into a website's login form and gets back a database error. A penetration tester does exactly the same thing on Monday morning and bills the client for it. Same keystroke, same bug: one is a crime, the other is a job. That gap is what this guide is about: what hacking actually is in 2026, the five phases professionals follow, the laws that draw the line, and how to learn it legally. Rather try it than read about it? HackerDNA's free Capture the Flag 101 lab gets you to your first flag in the browser in a few minutes.
+Most articles on hacking are either dry corporate definitions or breathless news pieces. This one is for people who want to understand the thing well enough to do it, legally: the types of hackers, the methodology, the tools that matter and the legal lines that separate a job offer from a criminal charge.
+TL;DR: Hacking means finding and using unintended behavior in software, hardware, or systems. Ethical (white hat) hackers do this with permission to improve security. Real attackers follow a five-phase methodology: reconnaissance, scanning, exploitation, privilege escalation, and persistence. Learning hacking legally requires sandboxed labs, not production targets.
+In this guide:
+- What Is Hacking?
+- A Brief History of Hacking
+- Types of Hackers: White, Black, and Gray Hat
+- The 5 Phases of a Hacker's Methodology
+- Categories of Hacking by Target
+- Common Hacking Tools
+- Is Hacking Legal? Authorization and the CFAA
+- How to Learn Hacking
+- Frequently Asked Questions
+
+## What Is Hacking?
+What is hacking? Hacking is the practice of identifying weaknesses in computer systems and using them to gain access, control, or information that the system was not designed to provide. The act itself is morally neutral. Whether a specific instance of hacking is criminal, legal, or beneficial depends entirely on authorization and intent.
+The word originally described any creative or unorthodox solution to a technical problem. Over decades, popular usage narrowed it to mean breaking into computers. Both definitions still apply in practice. A developer who writes a clever one-line shell pipeline to parse a log file is "hacking" in the original sense. A criminal who exploits a SQL injection bug to steal a customer database is "hacking" in the modern sense. Cybersecurity professionals use the term for both, and context makes the meaning clear.
+It is not a niche problem. Verizon's 2026 Data Breach Investigations Report analyzed more than 22,000 confirmed breaches, and for the first time the most common way in was exploiting a software vulnerability (31% of initial access), ahead of stolen credentials and phishing. In other words, a large share of real breaches start with the same techniques ethical hackers practice every day.
+Three things distinguish hacking from regular software use. First, the target system is not behaving the way an attacker wants, so the attacker manipulates input or environment to change that behavior. Second, the techniques involve understanding how a system was implemented, not just how it was documented. Third, hackers test their assumptions against the system and adapt based on what the system does. That last part, the iterative loop of hypothesis and verification, is what separates a skilled hacker from someone who just runs automated tools.
+
+## A Brief History of Hacking
+The word "hacker" was first used in its modern technical sense at MIT in the late 1950s, inside the Tech Model Railroad Club. Members described elegant solutions to wiring problems as "hacks". When MIT students gained access to early time-sharing computers in the 1960s, they brought the word with them. A "hack" became any clever, unauthorized, or unorthodox use of a system.
+The most famous early story comes from phone phreaking rather than computers. In 1971 an Esquire article made John Draper, nicknamed "Captain Crunch", notorious for a trick phreakers had discovered: a toy whistle from a Cap'n Crunch cereal box produced a 2600 Hz tone that AT&T's long-distance network used for internal signaling, letting a caller seize the line and make free calls. The phreaking era proved that a determined amateur who understood a system more deeply than its operators could bend it.
+The 1980s and 1990s saw hacking move from telephone systems to internet-connected computers. The 1988 Morris Worm infected roughly 10% of all internet-connected machines at the time, prompting the creation of the first Computer Emergency Response Team (CERT) at Carnegie Mellon. The 1990s introduced public-facing exploits, hacker conventions like DEF CON (founded 1993), and the first commercial penetration testing services.
+By the 2000s, hacking had split in two. On one side, organized criminal groups and state actors industrialized attacks against banks, retailers and government agencies. On the other, an ecosystem of legitimate security work grew up around bug bounty programs, certifications and consulting firms. ISC2's 2024 Cybersecurity Workforce Study put the global security workforce at about 5.5 million people, with an estimated gap of 4.8 million unfilled roles.
+
+## Types of Hackers: White, Black, and Gray Hat
+The cybersecurity industry uses a color-coded shorthand for hacker ethics. The categories matter because they map directly to legality, employment, and how the rest of the world treats your work. For a deeper breakdown of each role, read our companion article on white hat vs. black hat hackers .
+
+## White Hat Hackers
+White hat hackers, also called ethical hackers or penetration testers, work with explicit permission from system owners to find vulnerabilities before criminals do. They sign contracts, follow defined scopes, and report findings privately. Their work is fully legal. Most white hats are employed as penetration testers, application security engineers, or bug bounty researchers.
+A typical day for a white hat might involve testing a banking application for authentication flaws, writing a report explaining what was found, and walking developers through the fix. The pay reflects the skill: experienced penetration testers in the US routinely earn six figures, and our penetration tester salary guide breaks the numbers down by level, with sources. If that is the path you want, our penetration tester roadmap lays out the steps.
+
+## Black Hat Hackers
+Black hat hackers attack systems without authorization, for personal gain, political motive, or sabotage. They are the criminals. Their tools are often identical to those used by white hats, but their lack of permission turns the same actions into felonies under laws like the US Computer Fraud and Abuse Act.
+Black hat operations range from individual fraudsters running phishing kits to ransomware-as-a-service groups with corporate structures. IBM's 2025 Cost of a Data Breach Report put the global average cost of a breach at $4.44 million, and $10.22 million in the United States.
+
+## Gray Hat Hackers
+Gray hat hackers occupy the legally murky middle ground. They often access systems without permission but disclose what they find rather than exploiting it. Some publish vulnerabilities publicly without coordinating with the affected vendor. Others quietly notify the owner and walk away.
+Gray hat activity is still illegal in most jurisdictions, even when the intent is benevolent. Several well-known cases have ended in prosecutions where the hacker thought they were doing the right thing. If you find yourself in this category, structured bug bounty programs offer the same satisfaction with legal cover.
+
+## Other Color Codes You Will Hear
+Red team, blue team, and purple team describe roles inside organizations rather than ethical alignment. Red teams simulate adversaries against their own employer's systems. Blue teams defend. Purple teams coordinate between the two. Green hat refers to beginners learning the craft. Script kiddies, a less flattering term, are people who run pre-built attack tools without understanding the underlying mechanics.
+
+## The 5 Phases of a Hacker's Methodology
+Every professional engagement follows a methodology, and the order matters because each phase produces information that feeds the next. The five phases below are adapted from the model taught in EC-Council's Certified Ethical Hacker course (reconnaissance, scanning, gaining access, maintaining access, covering tracks), with privilege escalation split out because that is where so much of the real work happens. Each phase maps onto tactics in the MITRE ATT&CK framework . For a stage-by-stage view of a real intrusion, see our cyber kill chain guide.
+
+## Phase 1: Reconnaissance
+Reconnaissance is the information-gathering phase. The attacker, or the authorized tester acting as one, learns as much as possible about the target before sending a single probe. Passive reconnaissance uses public sources: WHOIS records, DNS data, GitHub repositories, employee LinkedIn profiles, leaked credentials from past breaches. Active reconnaissance touches the target directly with low-noise probes like DNS queries and basic port scans.
+In practice, recon often determines whether the engagement succeeds. An attacker who finds a forgotten staging server with default credentials in the recon phase has already won, before any exploit code runs.
+
+## Phase 2: Scanning and Enumeration
+Scanning maps the target's attack surface. Nmap and similar tools identify open ports, running services, software versions, and operating systems. A command like nmap -sV -p- target.example enumerates every TCP port and attempts to identify the service running on each. Enumeration goes deeper, querying each service for usernames, share names, and configuration details.
+For a web application, enumeration includes content discovery (finding hidden directories and endpoints), parameter discovery, and API mapping. Tools like Gobuster, ffuf, and Burp Suite's site map do the heavy lifting.
+
+## Phase 3: Exploitation
+Exploitation is the moment the attacker uses a discovered vulnerability to gain access or perform unauthorized actions. The exploit can be a public CVE with available proof-of-concept code, a custom payload for an unpatched application, or a logic flaw chained from multiple smaller bugs. Successful exploitation usually produces some form of access: a shell on the system, an authenticated session in the application, or readable data that should have been protected.
+Modern exploitation rarely relies on novel zero-days aimed at you specifically. Most real intrusions begin with known vulnerabilities that were not patched in time, weak or stolen credentials, or social engineering. The 2026 DBIR found that organizations took a median of 43 days to fix a vulnerability already known to be exploited in the wild, a very comfortable window for an attacker.
+
+## Phase 4: Privilege Escalation
+Initial access is rarely enough. A web shell running as the www-data user can read web files but cannot dump the database. The attacker escalates privileges to gain root, administrator, or domain-admin level access. Linux privilege escalation often exploits misconfigured SUID binaries, sudo permissions, or kernel vulnerabilities. Windows privilege escalation targets unquoted service paths, token impersonation, or Active Directory misconfigurations.
+This phase is where careful enumeration in earlier phases pays off. Knowing exactly what binaries are installed, which scheduled tasks run as root, and what credentials are stored in environment variables turns a low-privilege foothold into full system control.
+
+## Phase 5: Persistence and Covering Tracks
+The final phase ensures continued access and evades incident response. Persistence mechanisms include scheduled tasks, registry run keys, modified startup scripts, and backdoored authentication modules. Covering tracks means clearing log entries, modifying timestamps, and removing telemetry artifacts.
+In legal engagements, white hat testers stop at the proof-of-concept stage. They document that persistence and log cleanup were possible without actually deploying them. The goal of an authorized test is to demonstrate impact, not to leave the client with a real compromise to clean up.
+
+## Categories of Hacking by Target
+Hacking specializations diverge sharply by what is being attacked. The five categories below cover the vast majority of professional security work, and each maps to a distinct learning path.
+
+## Web Application Hacking
+Web hacking targets web-facing applications, APIs, and the infrastructure behind them. The OWASP Top 10 catalogs the most common vulnerability classes: broken access control, injection (including SQL injection and command injection), cryptographic failures, insecure design, and security misconfiguration. Web hacking is the highest-value entry point into modern organizations because most companies expose web applications to the internet.
+Working web hackers spend their days inside Burp Suite. Start with our SQL injection tutorial to see the methodology in action, then move into the structured lessons in HackerDNA's Web Attacks course .
+
+## Network Hacking
+Network hacking targets the protocols, services, and infrastructure that connect systems. The work covers port scanning, service exploitation, lateral movement between machines, and Active Directory attacks in enterprise environments. Network hackers need fluency with Nmap, Wireshark, Metasploit, and an understanding of how protocols like SMB, LDAP, Kerberos, and NTLM actually work.
+The career path here often leads into internal penetration testing or red team operations. Our Network Penetration Testing course covers the foundation, and our web application penetration testing guide shows how the methodology overlaps with web work.
+
+## System Hacking and Privilege Escalation
+System hacking focuses on individual hosts after initial access has been obtained. The work is largely about understanding the target operating system in depth: how processes run, where credentials are cached, what services are misconfigured, and how to chain those misconfigurations into root or administrator access.
+Most CTF (Capture The Flag) challenges focus heavily on this phase because it teaches deep Linux and Windows internals.
+
+## Wireless and Mobile Hacking
+Wireless hacking targets Wi-Fi, Bluetooth, and other radio protocols. WPA2 and WPA3 cracking with tools like aircrack-ng and hashcat is one specialty. Bluetooth attacks against IoT devices is another. Mobile hacking covers Android and iOS application analysis, runtime instrumentation with Frida, and reverse engineering of native libraries.
+These specialties pay well but require significant tooling investment (radio equipment, rooted test devices) compared to web hacking, which only needs a browser.
+
+## Social Engineering
+Social engineering hacks people rather than software. The category covers phishing, pretexting, vishing (voice phishing) and physical entry techniques. It works: the 2025 Verizon DBIR found a human element, such as a click on a phishing link or a misused credential, in roughly 60% of breaches.
+Pure social engineering is a niche specialty. Most penetration testers integrate basic phishing scenarios into broader engagements rather than focusing exclusively on the discipline.
+
+## Common Hacking Tools
+The tools below are the ones working hackers actually use. You do not need 40 tools to be effective. You need five or six and deep familiarity with each. For a longer list with use cases, see our roundup of penetration testing tools .
+
+## Nmap
+Nmap is the default network scanner. It identifies open ports, fingerprints services and operating systems, and runs scripts that probe for specific vulnerabilities. Almost every engagement starts with an Nmap scan, even when the rest of the toolchain differs. Our Nmap cheat sheet covers the flags worth memorizing.
+
+## Burp Suite
+Burp Suite is the intercepting proxy at the center of every web app engagement. Community Edition is free and handles 80% of typical workflow. Professional Edition adds an automated scanner and full-speed Intruder. New to Burp? Work through our Burp Suite tutorial first.
+
+## Metasploit and Msfvenom
+Metasploit Framework provides hundreds of pre-built exploits, post-exploitation modules, and payload generators. Msfvenom, the standalone payload generator, creates custom shellcode for delivering reverse shells across platforms. Our Msfvenom cheat sheet documents the syntax patterns you will actually use.
+
+## Hashcat and John the Ripper
+Password cracking happens after a hash is obtained, either from a database dump, a captured network handshake, or local credential storage. Hashcat uses GPU acceleration for speed against modern hash formats. John the Ripper remains useful for smaller jobs and CPU-only environments. HackerDNA's Password Cracking course and our hash cracking guide walk through both.
+
+## Tools to Avoid
+Skip DirBuster: the Java GUI is slow next to Gobuster or ffuf and has barely been maintained in years. Treat Nikto as a quick first pass rather than a verdict, because its output is noisy and full of generic findings on modern web apps. For automated web scanning, Burp Suite Professional's scanner or a dedicated commercial scanner gives far more usable results.
+
+## Is Hacking Legal? Authorization and the CFAA
+Critical reminder: Hacking without explicit written authorization from the system owner is a criminal offense in virtually every country. In the United States, the Computer Fraud and Abuse Act (CFAA, 18 U.S.C. 1030) carries prison terms from one to 10 years for most first offenses, depending on what was accessed and the damage done, and up to 20 years for repeat offenses. The United Kingdom uses the Computer Misuse Act 1990, and the European Union's Directive 2013/40/EU sets the baseline for member states. Verbal permission is not sufficient evidence in court. Get the authorization in writing, signed by someone with authority to grant it.
+The legality of any specific act depends on three factors: who owns the target, what authorization you have, and what you do with what you find. Testing your own laptop is legal. Testing a friend's laptop with their verbal permission might still expose you to charges if they later change their mind. Testing a company's production system, even one with obvious flaws, without a signed scope document is almost always a felony.
+Authorized hacking happens in three legal venues. The first is paid penetration testing under a signed Statement of Work that defines scope, timing, and methodology. The second is bug bounty programs run by companies like HackerOne, Bugcrowd, and Intigriti, where participants agree to platform terms of service that authorize testing within defined rules. The third is sandboxed practice environments, like CTF platforms and lab providers, where the targets are owned by the platform and explicitly available for attack.
+Responsible disclosure is the principle that guides white hat reporting. When you find a vulnerability in a system you are authorized to test, document it, notify the owner privately, and give them reasonable time to fix the issue before disclosing publicly. Most coordinated disclosure timelines run 90 days. For vulnerabilities found outside an active engagement, check the target's /.well-known/security.txt file for their disclosure policy.
+Two practical safeguards keep you legal. First, never test anything you do not own or have written permission to access. Second, when you have permission, stay strictly within the documented scope. The fastest way to lose a security career is to discover something interesting outside your scope and decide to "just check" whether it is exploitable.
+
+## How to Learn Hacking
+Hacking is a craft. It is learned through structured practice, not through reading alone. The roadmap below is the one most working pentesters followed in some variation. For more depth on the learning journey, see our companion piece on how hackers learn to hack .
+
+## Build the Foundation
+You need working knowledge of three things before you can hack effectively: networking (TCP/IP, DNS, HTTP), operating systems (Linux command line and Windows fundamentals), and at least one scripting language (Python is the standard). The Network+ certification curriculum covers the networking piece adequately if you prefer structured study. For Linux, start with the command line itself: our Kali Linux commands guide covers the thirty you will use daily. Once Kali is installed, our guide to updating Kali Linux keeps it from breaking on you mid-lab.
+
+## Pick a Specialty and Drill It
+Hacking is too broad to learn evenly. Most working pentesters specialize in either web applications or network and Active Directory. Web is faster to get into because you only need a browser and Burp Suite. Network and AD require more tooling and benefit from a home lab setup.
+Whichever direction you pick, the learning pattern is the same: read about a vulnerability class, then exploit it in a lab, then write up what you learned, then move on. Theory without hands-on lab time does not produce competent hackers.
+
+## Practice on Sandboxed Targets
+You cannot legally practice on production systems, so you need targets that are explicitly authorized for attack. Four options work well. CTF challenges are curated puzzles, often time-limited, that build specific skills: see our guide to CTF challenges for beginners . Hacking games turn the same skills into short sessions you can fit into a lunch break, and our list of hacking games that teach real skills sorts the useful ones from the toys. Always-on training labs like HackerDNA keep vulnerable applications and machines available around the clock. And once you have the fundamentals, bug bounty programs let you test real production systems within strict rules of engagement.
+
+## Get a Certification When You Are Ready
+Certifications are not the goal, but they help with hiring. OffSec's OSCP (awarded as OSCP+ since November 2024) is the most recognized hands-on penetration testing certification: a 23 hour 45 minute practical exam against three standalone machines and a three-machine Active Directory set, followed by 24 hours to write the report. Our OSCP preparation guide covers the prep approach.
+
+## Frequently Asked Questions
+
+## Can I learn hacking on my own?
+Yes. Most working penetration testers are self-taught with structured help from online courses, lab platforms, and CTF events. Formal degrees are useful but not required. The hiring path values demonstrated skill (CTF rankings, bug bounty disclosures, lab completions) more than diplomas in security roles.
+
+## How long does it take to learn hacking?
+Reaching a junior penetration tester level typically takes 12 to 18 months of consistent study and practice, assuming five to ten hours per week. Reaching senior level takes another three to five years of professional engagements. The skill ceiling is effectively infinite, which is part of the appeal.
+
+## What is the difference between hacking and ethical hacking?
+Ethical hacking is hacking performed with explicit written authorization, within a defined scope, for the purpose of improving security. The techniques are identical to malicious hacking. The legal and ethical status differs entirely based on permission and intent.
+
+## Do I need to know how to code to hack?
+You need to read code fluently. You do not need to be a strong programmer in the software-engineering sense. Most working pentesters can write small scripts in Python or Bash to automate repetitive tasks, modify public exploit code, and understand application source code well enough to find vulnerabilities. The bar is "comfortable reading any language, able to write simple scripts in one or two."
+
+## What programming language should I learn first for hacking?
+Python. The ecosystem of security tooling is heavily Python-based, and the language is approachable for beginners. JavaScript becomes important for web hacking. Bash scripting is essential for Linux work. C is useful for binary exploitation and reverse engineering but is rarely needed for web or network testing.
+
+## Is hacking a good career in 2026?
+Yes, with a caveat. ISC2's 2024 workforce study estimated a global gap of 4.8 million unfilled cybersecurity roles, and penetration testing remains one of the most sought-after specialties. Entry-level roles are competitive, though, so a portfolio of hands-on work matters more than ever. For more detail, see our breakdown of whether cybersecurity is a good career .
+
+## Is it illegal to look at a website's source code?
+No. Viewing client-side source code (HTML, CSS, JavaScript) sent to your browser by a public website is legal in every jurisdiction. The legal line is crossed when you actively probe the server, attempt authentication bypasses, or send malicious payloads. Reading the source code your browser already received is not hacking.
+
+## What is the easiest way to start hacking today?
+Open a free account on a sandboxed learning platform, pick a beginner lab and follow the guided steps. On HackerDNA, the Capture the Flag 101 lab gets you your first flag in minutes, and Learning Lab 102 follows with your first real scan and root shell. Both are free and run in the browser.
+
+## Your Next Steps
+Hacking, the actual skill, is a long apprenticeship in how systems break. Reading a guide like this one is the easy part. The work happens in labs, where you read about a vulnerability, exploit it yourself, fail a few times, and finally understand why the bug exists and how to find others like it. There is no shortcut to that part. There is also no substitute for it.
+Start with Capture the Flag 101 if you have never done a single lab. Move into the Hacking 101 course once the basics click. From there, specialize: web applications, network and Active Directory, or one of the other categories above. Each has its own courses and labs on HackerDNA.
+You can start on HackerDNA's free tier with no credit card and no local setup. Open a browser, pick a lab and start hacking, the legal kind.
+
+## HackerDNA Team
+Written by the HackerDNA team - cybersecurity professionals building hands-on hacking labs and educational content to help you develop real-world security skills.
+
+## Ready to put this into practice?
+Stop reading, start hacking. Real machines, in your browser, free.
+
+## Related Articles
+Cybersecurity Basics 16 min
+
+## Kali Linux Commands: A Beginner's Cheat Sheet (2026)
+Cybersecurity Basics 17 min
+
+## Threat Hunting: What It Is and How to Run a Real Hunt (2026)
+Cybersecurity Basics 16 min
+
+## Buffer Overflow Explained: How the Attack Works (2026)

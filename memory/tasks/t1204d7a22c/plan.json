@@ -1,0 +1,52 @@
+{
+ "goal": "Determine the content category and online reputation of the TikTok creator 'C9 UZAIR' (@c9uzair), specifically regarding cybersecurity activities.",
+ "language": "Hinglish",
+ "complete": "A detailed profile of C9 UZAIR, identifying their primary content genre (cybersecurity, hacking, or otherwise), assessment of whether their activities are ethical or malicious, and an overview of their public online presence and reputation.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What kind of videos does C9 UZAIR post on TikTok?",
+   "queries": [
+    "C9 UZAIR TikTok content",
+    "what does @c9uzair post on TikTok",
+    "C9 UZAIR cyber security hacking"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "Is C9 UZAIR's content educational/ethical or does it involve malicious hacking?",
+   "queries": [
+    "is C9 UZAIR a hacker",
+    "C9 UZAIR ethical hacking reputation",
+    "does C9 UZAIR promote illegal activities"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What is the general public sentiment or reputation of C9 UZAIR?",
+   "queries": [
+    "C9 UZAIR controversy",
+    "C9 UZAIR reddit discussion",
+    "C9 UZAIR social media reputation"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

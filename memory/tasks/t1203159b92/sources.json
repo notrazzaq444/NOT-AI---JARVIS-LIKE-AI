@@ -1,0 +1,65 @@
+{
+ "https://oceana.org": {
+  "n": 1,
+  "url": "https://oceana.org/",
+  "title": "Oceana | Protecting the World's Oceans",
+  "read": true,
+  "page": "228e8767d3d99fda.txt"
+ },
+ "https://oceanconservancy.org": {
+  "n": 2,
+  "url": "https://oceanconservancy.org/",
+  "title": "Homepage - Ocean Conservancy",
+  "read": true,
+  "page": "c712a553c98fc070.txt"
+ },
+ "https://wwf.panda.org/discover/oceans": {
+  "n": 3,
+  "url": "https://wwf.panda.org/discover/oceans/",
+  "title": "Oceans | WWF",
+  "read": true,
+  "page": "8873b0c86e0c6da7.txt"
+ },
+ "https://oceana.org/campaigns": {
+  "n": 4,
+  "url": "https://oceana.org/campaigns/",
+  "title": "Oceana Campaigns | Oceana",
+  "read": true,
+  "page": "d0dc3f25301a1f4e.txt"
+ },
+ "https://oceanconservancy.org/story/ocean-wins": {
+  "n": 5,
+  "url": "https://oceanconservancy.org/story/ocean-wins/",
+  "title": "Ocean Wins - Ocean Conservancy",
+  "read": true,
+  "page": "89b1b07c4b04835f.txt"
+ },
+ "https://www.worldwildlife.org/initiatives/oceans": {
+  "n": 6,
+  "url": "https://www.worldwildlife.org/initiatives/oceans/",
+  "title": "Ocean and Marine Wildlife Conservation Initiatives | World Wildlife Fund",
+  "read": false,
+  "page": ""
+ },
+ "https://mezha.net/eng/news/acce92db_sylvia_earle_and": {
+  "n": 7,
+  "url": "https://mezha.net/eng/news/acce92db_sylvia_earle_and/",
+  "title": "Sylvia Earle and Titouan Bernicot outline five ways to save the ocean | Межа",
+  "read": true,
+  "page": "801f478720136479.txt"
+ },
+ "https://mezha.net/eng/bukvy/acce92db_sylvia_earle_and": {
+  "n": 7,
+  "url": "https://mezha.net/eng/news/acce92db_sylvia_earle_and/",
+  "title": "Sylvia Earle and Titouan Bernicot outline five ways to save the ocean | Межа",
+  "read": true,
+  "page": "801f478720136479.txt"
+ },
+ "https://missionblue.org/hope-spots": {
+  "n": 8,
+  "url": "https://missionblue.org/hope-spots/",
+  "title": "Hope Spots® - Mission Blue",
+  "read": false,
+  "page": ""
+ }
+}

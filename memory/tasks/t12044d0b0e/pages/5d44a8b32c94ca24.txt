@@ -1,0 +1,54 @@
+- The core legal principle
+- How to stay firmly on the right side
+The single most important thing to understand about hacking is that the line between security research
+and a crime is authorization â not skill, not intent, not whether damage occurs. Accessing a
+system without permission is illegal in most jurisdictions, full stop. This article covers the legal
+principles every practitioner must internalize before touching a single tool.
+
+## The core legal principle #
+Laws around the world â the US Computer Fraud and Abuse Act, the UK Computer Misuse Act, and their
+equivalents â criminalize unauthorized access to computer systems. The critical points:
+- Permission is the deciding factor. The same action is lawful with authorization and unlawful
+without it.
+- Intent does not create authorization. âI only wanted to helpâ or âI was going to report itâ is
+not a defense.
+- No damage is still a crime. Merely accessing without permission can be an offense, even if you
+changed nothing.
+This is why ethical hacking is defined by written permission and a penetration test begins with a signed scope.
+
+## How to stay firmly on the right side #
+Do
+Donât
+Test systems you own
+Test anyone elseâs without permission
+Use legal practice platforms
+âJust tryâ something on a live site
+Get written authorization
+Rely on verbal or assumed permission
+Stay within an agreed scope
+Wander outside a bug bountyâs rules
+Follow responsible disclosure
+Publish or exploit what you find
+The law is the boundary that makes a security career possible. Learn to practice inside it from the Careers & Practice hub .
+
+## Frequently asked questions #
+Accessing a computer system without authorization is illegal in most countries, regardless of intent or whether damage occurs. Laws like the US Computer Fraud and Abuse Act and the UK Computer Misuse Act criminalize unauthorized access. The same technical actions are lawful with permission and unlawful without it â authorization is the deciding factor.
+Yes. Even well-intentioned testing of systems you do not own or lack written permission to test can be a criminal offense, and "I was just curious" or "I was going to report it" is not a legal defense. Good intentions do not create authorization. Always get explicit written permission, or use systems built for legal practice.
+
+## Sources & further reading
+- US DOJ â Computer Fraud and Abuse Act www.justice.gov
+- UK â Computer Misuse Act www.legislation.gov.uk
+
+## Related articles
+
+## Ethics and Responsible Behavior in Hacking
+Skill without ethics is a liability. Learn the ethical principles that define a real security professional, and why they protect you as much as others.
+Nov 26, 2026 Â· 2 min read
+
+## What Is Ethical Hacking?
+Ethical hacking uses attacker skills legally, to find and fix weaknesses before criminals do. Learn what makes hacking ethical, legal, and defensible.
+May 3, 2026 Â· 1 min read
+
+## What Are Business Logic Vulnerabilities?
+Business logic flaws break the rules of how an app should work, without any classic bug. Learn why scanners miss them and how to think like an abuser.
+Dec 1, 2026 Â· 2 min read

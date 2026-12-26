@@ -1,0 +1,71 @@
+{
+ "id": "t1220499eba",
+ "agent": "general",
+ "title": "Find reliable resources, roadmaps, and popular tools (with descript…",
+ "task": "Find reliable resources, roadmaps, and popular tools (with descriptions and common use cases) for learning grey hat hacking. Focus on beginner-friendly but comprehensive guides.",
+ "origin": "desk",
+ "deliver": "voice",
+ "status": "done",
+ "created": 1797786936.807371,
+ "started": 1797786937.1522164,
+ "finished": 1797787006.727931,
+ "not_before": 0.0,
+ "budget": {
+  "minutes": 30,
+  "rounds": 40
+ },
+ "used": {
+  "rounds": 6,
+  "seconds": 69.5
+ },
+ "attempts": 0,
+ "quota_until": 0.0,
+ "wrap_up": false,
+ "notes_in": [],
+ "events": [
+  {
+   "t": 1797786936.8907468,
+   "kind": "state",
+   "text": "queued"
+  },
+  {
+   "t": 1797786937.1542182,
+   "kind": "state",
+   "text": "running"
+  },
+  {
+   "t": 1797786949.4116821,
+   "kind": "tool",
+   "text": "search_web grey hat hacking roadmap resources beginner tools"
+  },
+  {
+   "t": 1797786962.5168822,
+   "kind": "tool",
+   "text": "search_web roadmap sh cybersecurity ethical hacking"
+  },
+  {
+   "t": 1797786975.094445,
+   "kind": "tool",
+   "text": "notes add"
+  },
+  {
+   "t": 1797786981.7223067,
+   "kind": "tool",
+   "text": "search_web best beginner friendly ethical hacking books platforms 2026"
+  },
+  {
+   "t": 1797786997.2335954,
+   "kind": "tool",
+   "text": "notes add"
+  },
+  {
+   "t": 1797787006.800768,
+   "kind": "state",
+   "text": "done"
+  }
+ ],
+ "files": [],
+ "result": "Grey hat hacking bridges white hat security research and unauthorized access. It typically involves exploring systems, discovering vulnerabilities, and often disclosing them (sometimes publicly or without prior permission) to improve security or raise awareness. \n\nBOSS, yahan ek comprehensive, beginner-friendly guide di gayi hai jisme reliable roadmaps, learning resources, aur popular tools with descriptions aur common use cases shaamil hain.\n\n---\n\n### Phase 1: The Grey Hat Learning Roadmap (Step-by-Step)\n\nA structured roadmap to take you from absolute zero to a capable security researcher:\n\n1. **IT & Networking Fundamentals**\n   * *What to learn:* TCP/IP stack, DNS, HTTP/HTTPS, routing, subnets, and how packets move across the internet.\n   * *Why:* You cannot break what you do not understand.\n2. **Operating Systems & Command Line (Linux & Windows)**\n   * *What to learn:* Linux (Ubuntu/Kali/Debian) terminal commands, file permissions, process management, and basic Windows administration.\n   * *Why:* Most security tooling and servers run on Linux.\n3. **Core Programming / Scripting**\n   * *What to learn:* **Python** (for writing automation scripts and exploits), **Bash/Shell scripting** (for task automation), and basic **JavaScript/HTML** (for web application analysis).\n4. **Security Concepts & Vulnerability Classes**\n   * *What to learn:* The **OWASP Top 10** (for web vulnerabilities like SQL Injection, XSS, CSRF), buffer overflows, privilege escalation, and network misconfigurations.\n5. **Hands-On Practice & CTFs (Capture The Flag)**\n   * *What to learn:* Practicing on safe, legal simulation labs to test tools and techniques.\n\n---\n\n### Phase 2: Reliable Resources & Platforms\n\n#### **Interactive Practice Platforms (Learn by Doing)**\n* **[TryHackMe](https://tryhackme.com/)** *(Beginner-Friendly)*: Guided, room-based labs covering everything from Linux basics to advanced web hacking and offensive pentesting.\n* **[Hack The Box (HTB)](https://www.hackthebox.com/)** *(Intermediate to Advanced)*: Realistic target machines and pro-labs to test your hacking skills against simulated real-world infrastructure.\n* **[PortSwigger Web Security Academy](https://portswigger.net/web-security)** *(Free & World-Class)*: Created by the makers of Burp Suite, this is the absolute gold standard for learning web application hacking from scratch.\n\n#### **Curated Roadmaps & Guides**\n* **[Roadmap.sh Cyber Security Guide](https://roadmap.sh/cyber-security)**: A community-driven, visual step-by-step path to becoming a security professional.\n* **[GitHub - Sundowndev/Hacker Roadmap](https://github.com/sundowndev/hacker-roadmap)**: An open-source collection of pentesting tools, resources, and references for amateur hackers.\n\n---\n\n### Phase 3: Popular Tools, Descriptions, and Use Cases\n\nYeh tools grey hat researchers, penetration testers, and bug bounty hunters ke arsenal ka core hissa hain:\n\n| Tool Name | Description | Common Use Cases |\n| :--- | :--- | :--- |\n| **Nmap** (Network Mapper) | The industry-standard open-source network discovery and security auditing tool. | • Scanning a network to find live hosts.<br>• Discovering open ports and running services.<br>• Operating system and service version detection. |\n| **Burp Suite** | An integrated platform for performing security testing of web applications. | • Intercepting, viewing, and modifying HTTP/HTTPS traffic between browser and target.<br>• Fuzzing input fields to find SQLi or XSS vulnerabilities.<br>• Automated vulnerability scanning of web apps. |\n| **Metasploit Framework** | A comprehensive penetration testing platform that makes finding, exploiting, and validating vulnerabilities easier. | • Developing and executing exploit code against a target system.<br>• Post-exploitation tasks (gathering system info, escalating privileges). |\n| **Wireshark** | The world’s foremost and widely-used network protocol analyzer. | • Capturing live packet data on a network.<br>• Troubleshooting network issues and inspecting cleartext credentials or traffic anomalies. |\n| **SQLmap** | An open-source penetration testing tool that automates the process of detecting and exploiting SQL injection flaws. | • Identifying database types and versions on vulnerable web targets.<br>• Extracting database tables, user credentials, and dumping contents. |\n| **John the Ripper** | A fast password cracker designed to detect weak Unix/Linux passwords (and many other hash types). | • Brute-forcing or dictionary-attacking password hashes obtained during an engagement. |\n| **Gobuster / Dirsearch** | Fast directory and file busting tools written in Go/Python. | • Brute-forcing hidden directories, admin panels, and backup files on web servers. |\n\n---\n\n### Ethical & Legal Disclaimer for Grey Hat Learners\nGrey hat hackers operate in a legal grey area—often finding vulnerabilities without malicious intent, but also without prior explicit permission. Always ensure you practice exclusively on **authorized labs, CTFs, or through official Bug Bounty programs** (like HackerOne or Bugcrowd) to keep your research legal and constructive.",
+ "report": "D:\\Projects\\NOT\\reports\\2026-12-20-find-reliable-resources-roadmaps-and-pop-t1220499eba.md",
+ "error": ""
+}

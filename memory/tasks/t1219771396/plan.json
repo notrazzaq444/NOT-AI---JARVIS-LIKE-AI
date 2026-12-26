@@ -1,0 +1,68 @@
+{
+ "goal": "Research popular and effective ethical hacking and penetration testing tools, including network scanning, vulnerability assessment, password cracking, and pentesting software, with descriptions and authentic download links, formatted for WhatsApp.",
+ "language": "English",
+ "complete": "A well-structured WhatsApp-formatted guide addressed to BOSS containing top ethical hacking tools categorized by network scanning, vulnerability assessment, password cracking, and penetration testing, along with clear descriptions and official/authentic download URLs.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What are the standard network scanning and packet analysis tools and their official download sources?",
+   "queries": [
+    "nmap official download link website",
+    "wireshark official download website",
+    "masscan github official repository"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What are the primary vulnerability assessment tools and their official download sources?",
+   "queries": [
+    "openvas greenbone official download link",
+    "tenable nessus official download page",
+    "nikto vulnerability scanner github official"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What are the most popular password auditing and cracking tools and their official download sources?",
+   "queries": [
+    "hashcat official website download",
+    "john the ripper openwall official download",
+    "thc hydra github official repository"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "What are the essential penetration testing and web application assessment frameworks and their official download links?",
+   "queries": [
+    "metasploit framework official download rapid7",
+    "burp suite portswigger official download link",
+    "owasp zap official download website",
+    "sqlmap official website github"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}
